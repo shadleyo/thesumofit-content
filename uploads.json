@@ -488,7 +488,7 @@
     "sources": "FIA, Formula1.com, NBC News, Al Jazeera, Autosport, The Big Lead. Lead changes in the 2026 race are from one live report (Autosport); positions flagged as illustrative."
   },
   "YoroRed": {
-    "status": "built 2026-11-23; found live in the 'Sport, by the numbers' YouTube playlist on 2026-11-26 (Windsor.ai read) — publish date and TikTok status not recorded",
+    "status": "built 2026-11-23; found live in the 'Sport, by the numbers' YouTube playlist on 2026-11-26 (Windsor.ai read) \u2014 publish date and TikTok status not recorded",
     "youtube": "tCMFCQTZIUM",
     "youtube_published": null,
     "tiktok_published": null,
@@ -504,17 +504,17 @@
     "tiktok_published": "2026-11-25",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #11 (board.tsx, football-box pitch)",
-    "sources": "NL Times, TuFutbolero/Mundo Deportivo, Goal, beIN SPORTS, 101 Great Goals, LaLiga match centre, IFAB VAR protocol (cross-verified foul on Mijnans, VAR on-field review, booking, Perišić 32', 0-1 HT, 5-1). Archivo VAR's backing is single-sourced via Goal and labelled as one account; award minute 28'-30' shown as disputed. Positions illustrative."
+    "sources": "NL Times, TuFutbolero/Mundo Deportivo, Goal, beIN SPORTS, 101 Great Goals, LaLiga match centre, IFAB VAR protocol (cross-verified foul on Mijnans, VAR on-field review, booking, Peri\u0161i\u0107 32', 0-1 HT, 5-1). Archivo VAR's backing is single-sourced via Goal and labelled as one account; award minute 28'-30' shown as disputed. Positions illustrative."
   },
   "GyokeresHandball": {
     "status": "built 2026-11-26, NOT published: scheduled cloud run had no browser (Chrome tools unavailable). Windsor.ai YouTube upload_video is connected to The Sum of It (UCLoGSs8IWyo6DT0hv8HVlLQ) but needs a public video URL, and this session can't create GitHub releases to host one.",
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
-    "title": "Gyökeres handball at the Emirates: unnaturally bigger, or just a hit?",
+    "title": "Gy\u00f6keres handball at the Emirates: unnaturally bigger, or just a hit?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #12 (board.tsx, football-box pitch)",
-    "sources": "Goal, Football Insider, Britbrief, Roundtable, africasoccer, getfootballnewsgermany, sportsnewsreport, FA Laws of the Game 2026/27 Law 12 (cross-verified: ball hit Gyökeres' arm from a second-half corner, referee Mariani played on with no on-field review, Kovač quote, Beier 55', 1-1, table). Whether VAR checked is disputed and shown as disputed; Hackett and Ittrich penalty verdicts are one report each. Positions illustrative.",
+    "sources": "Goal, Football Insider, Britbrief, Roundtable, africasoccer, getfootballnewsgermany, sportsnewsreport, FA Laws of the Game 2026/27 Law 12 (cross-verified: ball hit Gy\u00f6keres' arm from a second-half corner, referee Mariani played on with no on-field review, Kova\u010d quote, Beier 55', 1-1, table). Whether VAR checked is disputed and shown as disputed; Hackett and Ittrich penalty verdicts are one report each. Positions illustrative.",
     "metadata": "metadata/GyokeresHandball.json"
   },
   "DorguKeeper": {
@@ -536,7 +536,7 @@
     "title": "Lyon's late penalty, taken away by VAR: ball first, or foul?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #14 (board.tsx, football-box pitch)",
-    "sources": "lyonfoot, Foot Mercato, Orange Sports, Footeo, Maxifoot, stephanelarue, IFAB VAR protocol (cross-verified: 0-0, Openda down between two defenders late on, referee Gishamer pointed to the spot then reversed after VAR, early Lyon goal ruled out for a foul on the keeper, late Lillestrøm red cancelled, Lyon 8 points, Bacher quote). The reason for the reversal is one report (Foot Mercato); the coach's 'very light' touch is one report (Orange); foul-or-not disputed (officials vs Lyon); minute 88'/89'/90' and position 14th/15th differ by report. Positions illustrative.",
+    "sources": "lyonfoot, Foot Mercato, Orange Sports, Footeo, Maxifoot, stephanelarue, IFAB VAR protocol (cross-verified: 0-0, Openda down between two defenders late on, referee Gishamer pointed to the spot then reversed after VAR, early Lyon goal ruled out for a foul on the keeper, late Lillestr\u00f8m red cancelled, Lyon 8 points, Bacher quote). The reason for the reversal is one report (Foot Mercato); the coach's 'very light' touch is one report (Orange); foul-or-not disputed (officials vs Lyon); minute 88'/89'/90' and position 14th/15th differ by report. Positions illustrative.",
     "metadata": "metadata/OpendaPenalty.json"
   },
   "ColesYellow": {
@@ -549,5 +549,16 @@
     "format": "tactic board #15 (board.tsx, rugby pitch, black theme)",
     "sources": "Sky Sports, ESPN (PA), The Telegraph via Yahoo Sports, World Rugby head contact process (2021 guideline). Cross-verified: Coles yellow for a high tackle on Holland in the first half, NZ 7-3 at the time, 10-3 HT, 26-8 FT, referee Gardner, Pollock yellow (offside), Barrett yellow late, England 12 penalties. Contact severity disputed (head-on-head / clash of heads / glancing blow). Bunker review keeping yellow and the 'late change of direction' mitigation: one report (Telegraph live blog). Positions illustrative.",
     "metadata": "metadata/ColesYellow.json"
+  },
+  "ArendseHipDrop": {
+    "status": "published",
+    "youtube": "9jGhA2fzxB0",
+    "youtube_published": "2026-11-29",
+    "tiktok_published": "2026-11-29",
+    "title": "The new hip-drop law's first big test: right call, or too light?",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #16 (board.tsx, rugby pitch, pitch theme)",
+    "sources": "vftt.co.za + RugbyPass Springboks player ratings (Nations Championship final 2026), cross-verified with Yahoo Sports/Newswav on the Arendse red card specifically. Final 40-34 France, HT 20-3 France. Arendse (SA) yellow on the field (referee Karl Dickson) for a hip-drop tackle on Bielle-Biarrey, upgraded in the bunker by foul play review officer Richard Kelly to a 20-minute red. World Rugby chair Brett Robinson quote on the new law used verbatim. Hip-drop law's exact law number/effective date not found in any source, so neither is stated. One SA try scorer disputed between reports and left unnamed. No quotes on the card itself (Erasmus or otherwise) found despite targeted searches; none used. Positions illustrative.",
+    "metadata": "metadata/ArendseHipDrop.json"
   }
 }
