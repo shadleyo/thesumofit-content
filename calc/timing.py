@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"DupontTears": [
+  ("full time twickenham", ["full time twickenham", "france have just", "then antoine dupont"]),
+  ("second half dupont",  ["second half dupont", "south africa score", "then charles ollivons"]),
+  ("etzebeth charges down", ["etzebeth charges down", "manie libbok puts", "thirty-four thirty-three", "a minute to"]),
+  ("france down to",      ["france down to", "find one more", "dupont himself comes"]),
+  ("theo attissogbe finishes", ["theo attissogbe finishes", "thomas ramos converts", "forty thirty-four", "twice in a"]),
+  ("at the whistle",      ["at the whistle", "dupont holds both", "and mimes crying"]),
+  ("who its aimed",       ["who its aimed", "south african fans", "one wrote online", "dupont is such", "siya kolisi would"]),
+  ("four seconds of",     ["four seconds of", "after a final", "theatre or disrespect", "you be the", "subscribe for the"]),
+],
 "ArendseHipDrop": [
   ("a brand new",        ["brand new law", "its first real", "heres the hipdrop"]),
   ("twickenham the",     ["twickenham the", "france lead", "twenty three at"]),

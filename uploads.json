@@ -560,5 +560,16 @@
     "format": "tactic board #16 (board.tsx, rugby pitch, pitch theme)",
     "sources": "vftt.co.za + RugbyPass Springboks player ratings (Nations Championship final 2026), cross-verified with Yahoo Sports/Newswav on the Arendse red card specifically. Final 40-34 France, HT 20-3 France. Arendse (SA) yellow on the field (referee Karl Dickson) for a hip-drop tackle on Bielle-Biarrey, upgraded in the bunker by foul play review officer Richard Kelly to a 20-minute red. World Rugby chair Brett Robinson quote on the new law used verbatim. Hip-drop law's exact law number/effective date not found in any source, so neither is stated. One SA try scorer disputed between reports and left unnamed. No quotes on the card itself (Erasmus or otherwise) found despite targeted searches; none used. Positions illustrative.",
     "metadata": "metadata/ArendseHipDrop.json"
+  },
+  "DupontTears": {
+    "status": "published",
+    "youtube": "RYN5oY_q6rI",
+    "youtube_published": "2026-11-29",
+    "tiktok_published": "2026-11-29",
+    "title": "Dupont's full-time tears celebration: theatre, or disrespect?",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #17 (board.tsx, rugby pitch, pitch theme)",
+    "sources": "balls.ie 'Antoine Dupont Controversial Gesture At Full Time Enrages South African Fans' is the only report found describing the gesture: Dupont 'holding both fists underneath his eyes and imitating somebody crying' at full time, with the article explicit that 'it was not immediately clear who the gesture was directed towards.' Etzebeth is named in the same report only for a charge-down on Maxime Lucu that set up Libbok's go-ahead kick — the video marks any Etzebeth/gesture link as disputed, not confirmed. Match chronology (Attissogbe/Gailleton tries, HT 20-3, Dupont's yellow for stopping Feinberg-Mngomezulu's chip kick, Etzebeth's try during the bin, Ollivon's try, the charge-down/Libbok lead change, Dupont's late break, Attissogbe's 85th-minute winner, Ramos conversion, 40-34 final) cross-verified against RugbyPass and RTE match reports. The quoted fan reaction ('Dupont is such an arrogant person... Siya Kolisi would never behave like that!') is directly quoted in balls.ie from a social-media post; the poster is a private individual and is not named here. Positions illustrative.",
+    "metadata": "metadata/DupontTears.json"
   }
 }
