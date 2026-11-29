@@ -540,10 +540,10 @@
     "metadata": "metadata/OpendaPenalty.json"
   },
   "ColesYellow": {
-    "status": "built 2026-11-29, NOT published: scheduled cloud run had no browser (Chrome tools unavailable)",
-    "youtube": null,
-    "youtube_published": null,
-    "tiktok_published": null,
+    "status": "published",
+    "youtube": "xmWPFnzKmzM",
+    "youtube_published": "2026-11-29",
+    "tiktok_published": "2026-11-29",
     "title": "Alex Coles: head on head, but only yellow. Right call?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #15 (board.tsx, rugby pitch, black theme)",
