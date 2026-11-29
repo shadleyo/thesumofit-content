@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"ColesYellow": [
+  ("head on head but only", ["head on", "but only", "heres how"]),
+  ("twickenham",         ["twickenham", "new zealand lead", "six minutes", "coles tackles"]),
+  ("how bad",            ["how bad", "sky sports", "the telegraph", "a glancing"]),
+  ("referee angus",      ["referee angus", "one report", "and kept", "the mitigation"]),
+  ("world rugbys",       ["world rugbys", "head contact foul", "foul play", "how dangerous", "and any", "a sudden"]),
+  ("later henry",        ["later henry", "then new", "england concede", "steve borthwick"]),
+  ("ten three at",       ["ten three", "twentysix eight", "one week"]),
+  ("head on head but a", ["head on head but a", "yellow or", "you be the", "subscribe for"]),
+],
 "OpendaPenalty": [
   ("in lyon the",        ["in lyon", "then var", "heres how"]),
   ("nilnil against",     ["nilnil against", "substitute", "between two", "and goes down"]),
