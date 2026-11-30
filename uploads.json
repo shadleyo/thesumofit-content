@@ -571,5 +571,16 @@
     "format": "tactic board #17 (board.tsx, rugby pitch, pitch theme)",
     "sources": "balls.ie 'Antoine Dupont Controversial Gesture At Full Time Enrages South African Fans' is the only report found describing the gesture: Dupont 'holding both fists underneath his eyes and imitating somebody crying' at full time, with the article explicit that 'it was not immediately clear who the gesture was directed towards.' Etzebeth is named in the same report only for a charge-down on Maxime Lucu that set up Libbok's go-ahead kick — the video marks any Etzebeth/gesture link as disputed, not confirmed. Match chronology (Attissogbe/Gailleton tries, HT 20-3, Dupont's yellow for stopping Feinberg-Mngomezulu's chip kick, Etzebeth's try during the bin, Ollivon's try, the charge-down/Libbok lead change, Dupont's late break, Attissogbe's 85th-minute winner, Ramos conversion, 40-34 final) cross-verified against RugbyPass and RTE match reports. The quoted fan reaction ('Dupont is such an arrogant person... Siya Kolisi would never behave like that!') is directly quoted in balls.ie from a social-media post; the poster is a private individual and is not named here. Positions illustrative.",
     "metadata": "metadata/DupontTears.json"
+  },
+  "GyokeresTuckedIn": {
+    "status": "built 2026-11-30, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper and OpendaPenalty. Metadata ready; the rendered mp4 lived only in this run's container (re-render with ./render-sum.sh GyokeresTuckedIn).",
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "title": "Gyökeres' arm vs Man City: \"tucked in\", or a blocked goal?",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #18 (board.tsx, football-box pitch)",
+    "sources": "Reuters (Dawn), AFP (Al Jazeera, theScore), EFE (La Patilla), The Independent and Mirror (AOL), Futbol Chronicle (Yahoo), Sky Sports, Premier League Match Centre (as quoted by Mirror and Yahoo), FA Laws of the Game 2026/27 Law 12. Cross-verified: stoppage-time Gvardiol header struck Gyökeres, no penalty, referee Brooks, VAR England, Match Centre quotes, Neville 'shocker of a decision', Maresca apology remark, City writing to Pro Ref, 2-2, Arsenal six points clear. Disputed: minute (96'/97'), which hand. Right-then-left hand account: one report (Independent). Positions illustrative.",
+    "metadata": "metadata/GyokeresTuckedIn.json"
   }
 }

@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"GyokeresTuckedIn": [
+  ("arsenal against",    ["arsenal against", "deep in", "a header", "heres how"]),
+  ("two all at",         ["two all", "city push", "josko gvardiol", "the ball strikes"]),
+  ("referee john",       ["referee john", "var darren", "and backs", "play goes"]),
+  ("the premier leagues", ["the premier", "the referee", "i dont think", "the var", "tucked in"]),
+  ("under law twelve",   ["under law", "not every", "its an offence", "unnaturally"]),
+  ("but which hand",     ["but which", "one report", "then his left", "gary neville", "a shocker"]),
+  ("enzo maresca",       ["enzo maresca", "wait for", "the club is", "a full"]),
+  ("two all arsenal",    ["two all", "arsenal stay", "one header", "tucked in or", "you be the", "subscribe for"]),
+],
 "DupontTears": [
   ("full time twickenham", ["full time twickenham", "france have just", "then antoine dupont"]),
   ("second half dupont",  ["second half dupont", "south africa score", "then charles ollivons"]),
