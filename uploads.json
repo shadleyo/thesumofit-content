@@ -569,7 +569,7 @@
     "title": "Dupont's full-time tears celebration: theatre, or disrespect?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #17 (board.tsx, rugby pitch, pitch theme)",
-    "sources": "balls.ie 'Antoine Dupont Controversial Gesture At Full Time Enrages South African Fans' is the only report found describing the gesture: Dupont 'holding both fists underneath his eyes and imitating somebody crying' at full time, with the article explicit that 'it was not immediately clear who the gesture was directed towards.' Etzebeth is named in the same report only for a charge-down on Maxime Lucu that set up Libbok's go-ahead kick — the video marks any Etzebeth/gesture link as disputed, not confirmed. Match chronology (Attissogbe/Gailleton tries, HT 20-3, Dupont's yellow for stopping Feinberg-Mngomezulu's chip kick, Etzebeth's try during the bin, Ollivon's try, the charge-down/Libbok lead change, Dupont's late break, Attissogbe's 85th-minute winner, Ramos conversion, 40-34 final) cross-verified against RugbyPass and RTE match reports. The quoted fan reaction ('Dupont is such an arrogant person... Siya Kolisi would never behave like that!') is directly quoted in balls.ie from a social-media post; the poster is a private individual and is not named here. Positions illustrative.",
+    "sources": "balls.ie 'Antoine Dupont Controversial Gesture At Full Time Enrages South African Fans' is the only report found describing the gesture: Dupont 'holding both fists underneath his eyes and imitating somebody crying' at full time, with the article explicit that 'it was not immediately clear who the gesture was directed towards.' Etzebeth is named in the same report only for a charge-down on Maxime Lucu that set up Libbok's go-ahead kick \u2014 the video marks any Etzebeth/gesture link as disputed, not confirmed. Match chronology (Attissogbe/Gailleton tries, HT 20-3, Dupont's yellow for stopping Feinberg-Mngomezulu's chip kick, Etzebeth's try during the bin, Ollivon's try, the charge-down/Libbok lead change, Dupont's late break, Attissogbe's 85th-minute winner, Ramos conversion, 40-34 final) cross-verified against RugbyPass and RTE match reports. The quoted fan reaction ('Dupont is such an arrogant person... Siya Kolisi would never behave like that!') is directly quoted in balls.ie from a social-media post; the poster is a private individual and is not named here. Positions illustrative.",
     "metadata": "metadata/DupontTears.json"
   },
   "GyokeresTuckedIn": {
@@ -577,10 +577,19 @@
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
-    "title": "Gyökeres' arm vs Man City: \"tucked in\", or a blocked goal?",
+    "title": "Gy\u00f6keres' arm vs Man City: \"tucked in\", or a blocked goal?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #18 (board.tsx, football-box pitch)",
-    "sources": "Reuters (Dawn), AFP (Al Jazeera, theScore), EFE (La Patilla), The Independent and Mirror (AOL), Futbol Chronicle (Yahoo), Sky Sports, Premier League Match Centre (as quoted by Mirror and Yahoo), FA Laws of the Game 2026/27 Law 12. Cross-verified: stoppage-time Gvardiol header struck Gyökeres, no penalty, referee Brooks, VAR England, Match Centre quotes, Neville 'shocker of a decision', Maresca apology remark, City writing to Pro Ref, 2-2, Arsenal six points clear. Disputed: minute (96'/97'), which hand. Right-then-left hand account: one report (Independent). Positions illustrative.",
+    "sources": "Reuters (Dawn), AFP (Al Jazeera, theScore), EFE (La Patilla), The Independent and Mirror (AOL), Futbol Chronicle (Yahoo), Sky Sports, Premier League Match Centre (as quoted by Mirror and Yahoo), FA Laws of the Game 2026/27 Law 12. Cross-verified: stoppage-time Gvardiol header struck Gy\u00f6keres, no penalty, referee Brooks, VAR England, Match Centre quotes, Neville 'shocker of a decision', Maresca apology remark, City writing to Pro Ref, 2-2, Arsenal six points clear. Disputed: minute (96'/97'), which hand. Right-then-left hand account: one report (Independent). Positions illustrative.",
     "metadata": "metadata/GyokeresTuckedIn.json"
+  },
+  "BellinghamSim": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-02, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper, OpendaPenalty and GyokeresTuckedIn. Metadata ready in metadata/BellinghamSim.json; re-render with ./render-sum.sh BellinghamSim.",
+    "sources": "ESPN, beIN, SuperSport, Futbol Chronicle and OneFootball (Yahoo), Madrid Universal (Yahoo), AfricaSoccer, YSScores, Goal, K24, 101 Great Goals, realmadrid.com, GSFN (Yahoo), IFAB Law 12. Cross-verified: 1-2, penalty given 86' and cancelled after monitor review, second yellow for simulation 88', referee Soto Grado, VAR Figueroa V\u00e1zquez, released audio lines, Madrid's one-angle complaint, Mourinho quotes, ten-match run ended. Disputed: contact (officials vs Bellingham/Mourinho), Alav\u00e9s player identity (Valentini vs Rebbach). Appeal dismissed: one report (COPE via GSFN). Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board"
   }
 }

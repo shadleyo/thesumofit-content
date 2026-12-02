@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"BellinghamSim": [
+  ("real madrid against", ["real madrid", "eighty-six minutes", "jude bellingham goes", "heres how"]),
+  ("the bernabéu",       ["the bernabéu", "alavés lead", "bellingham drives", "an alavés player", "and he goes"]),
+  ("referee césar",      ["referee césar", "points to", "then the var", "to the screen"]),
+  ("the audio is",       ["the audio", "the var the player", "without any", "this is the best", "the referee i will", "show a yellow"]),
+  ("under law twelve",   ["under law", "pretending to", "thats a caution", "already booked", "second yellow"]),
+  ("but was there",      ["but was", "the officials", "bellingham told", "mourinho asks"]),
+  ("real madrid appealed", ["real madrid appealed", "one report"]),
+  ("alavés win two",     ["alavés win", "madrids ten", "one angle", "dive or", "you be the", "subscribe for"]),
+],
 "GyokeresTuckedIn": [
   ("arsenal against",    ["arsenal against", "deep in", "a header", "heres how"]),
   ("two all at",         ["two all", "city push", "josko gvardiol", "the ball strikes"]),
