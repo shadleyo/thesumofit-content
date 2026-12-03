@@ -488,7 +488,7 @@
     "sources": "FIA, Formula1.com, NBC News, Al Jazeera, Autosport, The Big Lead. Lead changes in the 2026 race are from one live report (Autosport); positions flagged as illustrative."
   },
   "YoroRed": {
-    "status": "built 2026-11-23; found live in the 'Sport, by the numbers' YouTube playlist on 2026-11-26 (Windsor.ai read) \u2014 publish date and TikTok status not recorded",
+    "status": "built 2026-11-23; found live in the 'Sport, by the numbers' YouTube playlist on 2026-11-26 (Windsor.ai read) — publish date and TikTok status not recorded",
     "youtube": "tCMFCQTZIUM",
     "youtube_published": null,
     "tiktok_published": null,
@@ -504,17 +504,17 @@
     "tiktok_published": "2026-11-25",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #11 (board.tsx, football-box pitch)",
-    "sources": "NL Times, TuFutbolero/Mundo Deportivo, Goal, beIN SPORTS, 101 Great Goals, LaLiga match centre, IFAB VAR protocol (cross-verified foul on Mijnans, VAR on-field review, booking, Peri\u0161i\u0107 32', 0-1 HT, 5-1). Archivo VAR's backing is single-sourced via Goal and labelled as one account; award minute 28'-30' shown as disputed. Positions illustrative."
+    "sources": "NL Times, TuFutbolero/Mundo Deportivo, Goal, beIN SPORTS, 101 Great Goals, LaLiga match centre, IFAB VAR protocol (cross-verified foul on Mijnans, VAR on-field review, booking, Perišić 32', 0-1 HT, 5-1). Archivo VAR's backing is single-sourced via Goal and labelled as one account; award minute 28'-30' shown as disputed. Positions illustrative."
   },
   "GyokeresHandball": {
     "status": "built 2026-11-26, NOT published: scheduled cloud run had no browser (Chrome tools unavailable). Windsor.ai YouTube upload_video is connected to The Sum of It (UCLoGSs8IWyo6DT0hv8HVlLQ) but needs a public video URL, and this session can't create GitHub releases to host one.",
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
-    "title": "Gy\u00f6keres handball at the Emirates: unnaturally bigger, or just a hit?",
+    "title": "Gyökeres handball at the Emirates: unnaturally bigger, or just a hit?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #12 (board.tsx, football-box pitch)",
-    "sources": "Goal, Football Insider, Britbrief, Roundtable, africasoccer, getfootballnewsgermany, sportsnewsreport, FA Laws of the Game 2026/27 Law 12 (cross-verified: ball hit Gy\u00f6keres' arm from a second-half corner, referee Mariani played on with no on-field review, Kova\u010d quote, Beier 55', 1-1, table). Whether VAR checked is disputed and shown as disputed; Hackett and Ittrich penalty verdicts are one report each. Positions illustrative.",
+    "sources": "Goal, Football Insider, Britbrief, Roundtable, africasoccer, getfootballnewsgermany, sportsnewsreport, FA Laws of the Game 2026/27 Law 12 (cross-verified: ball hit Gyökeres' arm from a second-half corner, referee Mariani played on with no on-field review, Kovač quote, Beier 55', 1-1, table). Whether VAR checked is disputed and shown as disputed; Hackett and Ittrich penalty verdicts are one report each. Positions illustrative.",
     "metadata": "metadata/GyokeresHandball.json"
   },
   "DorguKeeper": {
@@ -536,7 +536,7 @@
     "title": "Lyon's late penalty, taken away by VAR: ball first, or foul?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #14 (board.tsx, football-box pitch)",
-    "sources": "lyonfoot, Foot Mercato, Orange Sports, Footeo, Maxifoot, stephanelarue, IFAB VAR protocol (cross-verified: 0-0, Openda down between two defenders late on, referee Gishamer pointed to the spot then reversed after VAR, early Lyon goal ruled out for a foul on the keeper, late Lillestr\u00f8m red cancelled, Lyon 8 points, Bacher quote). The reason for the reversal is one report (Foot Mercato); the coach's 'very light' touch is one report (Orange); foul-or-not disputed (officials vs Lyon); minute 88'/89'/90' and position 14th/15th differ by report. Positions illustrative.",
+    "sources": "lyonfoot, Foot Mercato, Orange Sports, Footeo, Maxifoot, stephanelarue, IFAB VAR protocol (cross-verified: 0-0, Openda down between two defenders late on, referee Gishamer pointed to the spot then reversed after VAR, early Lyon goal ruled out for a foul on the keeper, late Lillestrøm red cancelled, Lyon 8 points, Bacher quote). The reason for the reversal is one report (Foot Mercato); the coach's 'very light' touch is one report (Orange); foul-or-not disputed (officials vs Lyon); minute 88'/89'/90' and position 14th/15th differ by report. Positions illustrative.",
     "metadata": "metadata/OpendaPenalty.json"
   },
   "ColesYellow": {
@@ -569,7 +569,7 @@
     "title": "Dupont's full-time tears celebration: theatre, or disrespect?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #17 (board.tsx, rugby pitch, pitch theme)",
-    "sources": "balls.ie 'Antoine Dupont Controversial Gesture At Full Time Enrages South African Fans' is the only report found describing the gesture: Dupont 'holding both fists underneath his eyes and imitating somebody crying' at full time, with the article explicit that 'it was not immediately clear who the gesture was directed towards.' Etzebeth is named in the same report only for a charge-down on Maxime Lucu that set up Libbok's go-ahead kick \u2014 the video marks any Etzebeth/gesture link as disputed, not confirmed. Match chronology (Attissogbe/Gailleton tries, HT 20-3, Dupont's yellow for stopping Feinberg-Mngomezulu's chip kick, Etzebeth's try during the bin, Ollivon's try, the charge-down/Libbok lead change, Dupont's late break, Attissogbe's 85th-minute winner, Ramos conversion, 40-34 final) cross-verified against RugbyPass and RTE match reports. The quoted fan reaction ('Dupont is such an arrogant person... Siya Kolisi would never behave like that!') is directly quoted in balls.ie from a social-media post; the poster is a private individual and is not named here. Positions illustrative.",
+    "sources": "balls.ie 'Antoine Dupont Controversial Gesture At Full Time Enrages South African Fans' is the only report found describing the gesture: Dupont 'holding both fists underneath his eyes and imitating somebody crying' at full time, with the article explicit that 'it was not immediately clear who the gesture was directed towards.' Etzebeth is named in the same report only for a charge-down on Maxime Lucu that set up Libbok's go-ahead kick — the video marks any Etzebeth/gesture link as disputed, not confirmed. Match chronology (Attissogbe/Gailleton tries, HT 20-3, Dupont's yellow for stopping Feinberg-Mngomezulu's chip kick, Etzebeth's try during the bin, Ollivon's try, the charge-down/Libbok lead change, Dupont's late break, Attissogbe's 85th-minute winner, Ramos conversion, 40-34 final) cross-verified against RugbyPass and RTE match reports. The quoted fan reaction ('Dupont is such an arrogant person... Siya Kolisi would never behave like that!') is directly quoted in balls.ie from a social-media post; the poster is a private individual and is not named here. Positions illustrative.",
     "metadata": "metadata/DupontTears.json"
   },
   "GyokeresTuckedIn": {
@@ -577,10 +577,10 @@
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
-    "title": "Gy\u00f6keres' arm vs Man City: \"tucked in\", or a blocked goal?",
+    "title": "Gyökeres' arm vs Man City: \"tucked in\", or a blocked goal?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #18 (board.tsx, football-box pitch)",
-    "sources": "Reuters (Dawn), AFP (Al Jazeera, theScore), EFE (La Patilla), The Independent and Mirror (AOL), Futbol Chronicle (Yahoo), Sky Sports, Premier League Match Centre (as quoted by Mirror and Yahoo), FA Laws of the Game 2026/27 Law 12. Cross-verified: stoppage-time Gvardiol header struck Gy\u00f6keres, no penalty, referee Brooks, VAR England, Match Centre quotes, Neville 'shocker of a decision', Maresca apology remark, City writing to Pro Ref, 2-2, Arsenal six points clear. Disputed: minute (96'/97'), which hand. Right-then-left hand account: one report (Independent). Positions illustrative.",
+    "sources": "Reuters (Dawn), AFP (Al Jazeera, theScore), EFE (La Patilla), The Independent and Mirror (AOL), Futbol Chronicle (Yahoo), Sky Sports, Premier League Match Centre (as quoted by Mirror and Yahoo), FA Laws of the Game 2026/27 Law 12. Cross-verified: stoppage-time Gvardiol header struck Gyökeres, no penalty, referee Brooks, VAR England, Match Centre quotes, Neville 'shocker of a decision', Maresca apology remark, City writing to Pro Ref, 2-2, Arsenal six points clear. Disputed: minute (96'/97'), which hand. Right-then-left hand account: one report (Independent). Positions illustrative.",
     "metadata": "metadata/GyokeresTuckedIn.json"
   },
   "BellinghamSim": {
@@ -588,8 +588,17 @@
     "youtube_published": null,
     "tiktok_published": null,
     "status": "built 2026-12-02, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper, OpendaPenalty and GyokeresTuckedIn. Metadata ready in metadata/BellinghamSim.json; re-render with ./render-sum.sh BellinghamSim.",
-    "sources": "ESPN, beIN, SuperSport, Futbol Chronicle and OneFootball (Yahoo), Madrid Universal (Yahoo), AfricaSoccer, YSScores, Goal, K24, 101 Great Goals, realmadrid.com, GSFN (Yahoo), IFAB Law 12. Cross-verified: 1-2, penalty given 86' and cancelled after monitor review, second yellow for simulation 88', referee Soto Grado, VAR Figueroa V\u00e1zquez, released audio lines, Madrid's one-angle complaint, Mourinho quotes, ten-match run ended. Disputed: contact (officials vs Bellingham/Mourinho), Alav\u00e9s player identity (Valentini vs Rebbach). Appeal dismissed: one report (COPE via GSFN). Positions illustrative.",
+    "sources": "ESPN, beIN, SuperSport, Futbol Chronicle and OneFootball (Yahoo), Madrid Universal (Yahoo), AfricaSoccer, YSScores, Goal, K24, 101 Great Goals, realmadrid.com, GSFN (Yahoo), IFAB Law 12. Cross-verified: 1-2, penalty given 86' and cancelled after monitor review, second yellow for simulation 88', referee Soto Grado, VAR Figueroa Vázquez, released audio lines, Madrid's one-angle complaint, Mourinho quotes, ten-match run ended. Disputed: contact (officials vs Bellingham/Mourinho), Alavés player identity (Valentini vs Rebbach). Appeal dismissed: one report (COPE via GSFN). Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board"
+  },
+  "TarkowskiRed": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-03, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper, OpendaPenalty, GyokeresTuckedIn and BellinghamSim. Metadata ready in metadata/TarkowskiRed.json; re-render with ./render-sum.sh TarkowskiRed.",
+    "sources": "KMI Panel Round 11 report, BBC, Sky Sports, Reuters, PA, Sports Mole, ReadEverton (cross-verified yellow upgraded to red, 3:2 votes, 4-0, three-match ban). '23 incidents, only 3-2 split' is from the panel's own report only. Minute differs: panel log 37:16 vs reports 40'. Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "short"
   }
 }
