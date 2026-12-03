@@ -593,10 +593,10 @@
     "format": "tactic board"
   },
   "TarkowskiRed": {
-    "youtube": null,
-    "youtube_published": null,
-    "tiktok_published": null,
-    "status": "built 2026-12-03, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper, OpendaPenalty, GyokeresTuckedIn and BellinghamSim. Metadata ready in metadata/TarkowskiRed.json; re-render with ./render-sum.sh TarkowskiRed.",
+    "youtube": "xn3oa11QnOo",
+    "youtube_published": "2026-12-03",
+    "tiktok_published": "2026-12-03",
+    "status": "published",
     "sources": "KMI Panel Round 11 report, BBC, Sky Sports, Reuters, PA, Sports Mole, ReadEverton (cross-verified yellow upgraded to red, 3:2 votes, 4-0, three-match ban). '23 incidents, only 3-2 split' is from the panel's own report only. Minute differs: panel log 37:16 vs reports 40'. Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "short"
