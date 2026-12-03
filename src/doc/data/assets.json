@@ -1,0 +1,140 @@
+{
+ "p_erasmus": {
+  "file": "doc/img/p_erasmus.jpg",
+  "credit": "Photo: Forever Sports · CC BY 4.0 · Wikimedia Commons"
+ },
+ "p_beaumont": {
+  "file": "doc/img/p_beaumont.jpg",
+  "credit": "Photo: P. Brewer / VOA · Public domain · Wikimedia Commons"
+ },
+ "p_pichot": {
+  "file": "doc/img/p_pichot.jpg",
+  "credit": "Photo: Presidencia.gov.ar · CC BY 2.0 · Wikimedia Commons"
+ },
+ "p_benazzi": {
+  "file": "doc/img/p_benazzi.jpg",
+  "credit": "Photo: Pierre-Yves Beaudouin · CC BY-SA 3.0 · Wikimedia Commons"
+ },
+ "p_gilpin": {
+  "file": "doc/img/p_gilpin.jpg",
+  "credit": "Photo: New Zealand Government, Office of the Governor-General · CC BY 4.0 · Wikimedia Commons"
+ },
+ "p_webb": {
+  "file": "doc/img/p_webb.jpg",
+  "credit": "Photo: Sophie Whitby · CC BY 2.0 · Wikimedia Commons"
+ },
+ "p_alexander": {
+  "file": "doc/img/p_alexander.jpg",
+  "credit": "Photo: US Embassy Johannesburg, South Africa · Public domain · Wikimedia Commons"
+ },
+ "p_mensah": {
+  "file": "doc/img/p_mensah.jpg",
+  "credit": "Photo: MMZANetworx · CC BY-SA 4.0 · Wikimedia Commons"
+ },
+ "p_quesada": {
+  "file": "doc/img/p_quesada.jpg",
+  "credit": "Photo: Stefano Delfrate · CC BY-SA 2.0 · Wikimedia Commons"
+ },
+ "p_mckenzie": {
+  "file": "doc/img/p_mckenzie.jpg",
+  "credit": "Photo: Live at BFN Media · CC0 · Wikimedia Commons"
+ },
+ "l_australia": {
+  "file": "doc/img/l_australia.png",
+  "credit": ""
+ },
+ "l_argentina": {
+  "file": "doc/img/l_argentina.png",
+  "credit": ""
+ },
+ "l_scotland": {
+  "file": "doc/img/l_scotland.png",
+  "credit": ""
+ },
+ "l_england": {
+  "file": "doc/img/l_england.svg",
+  "credit": ""
+ },
+ "l_sixnations": {
+  "file": "doc/img/l_sixnations.png",
+  "credit": ""
+ },
+ "l_rwc": {
+  "file": "doc/img/l_rwc.png",
+  "credit": ""
+ },
+ "l_nationschamp": {
+  "file": "doc/img/l_nationschamp.svg",
+  "credit": ""
+ },
+ "l_oceania": {
+  "file": "doc/img/l_oceania.png",
+  "credit": ""
+ },
+ "x_aviva": {
+  "file": "doc/img/x_aviva.jpg",
+  "credit": "Photo: Tarafuku10 · Public domain · Wikimedia Commons"
+ },
+ "x_twickenham": {
+  "file": "doc/img/x_twickenham.jpg",
+  "credit": "Photo: August Schwerdfeger · CC BY 4.0 · Wikimedia Commons"
+ },
+ "x_scrum1904": {
+  "file": "doc/img/x_scrum1904.jpg",
+  "credit": "Photo: unknown photographer, 1904 · Public domain · Wikimedia Commons"
+ },
+ "x_lineout": {
+  "file": "doc/img/x_lineout.jpg",
+  "credit": "Photo: Milleal2 · CC BY-SA 4.0 · Wikimedia Commons"
+ },
+ "x_scrum": {
+  "file": "doc/img/x_scrum.jpg",
+  "credit": "Photo: PierreSelim · CC BY-SA 3.0 · Wikimedia Commons"
+ },
+ "l_worldrugby": {
+  "file": "doc/img/l_worldrugby.svg",
+  "credit": ""
+ },
+ "l_sarugby": {
+  "file": "doc/img/l_sarugby.svg",
+  "credit": ""
+ },
+ "l_wales": {
+  "file": "doc/img/l_wales.svg",
+  "credit": ""
+ },
+ "l_allblacks": {
+  "file": "doc/img/l_allblacks.svg",
+  "credit": ""
+ },
+ "v_grassroots": {
+  "file": "doc/vid/v_grassroots.mp4",
+  "credit": "Footage: 39652739 / Pixabay",
+  "video": true,
+  "duration": 15
+ },
+ "v_dublin": {
+  "file": "doc/vid/v_dublin.mp4",
+  "credit": "Footage: borystr74 / Pixabay",
+  "video": true,
+  "duration": 20
+ },
+ "v_boardroom": {
+  "file": "doc/vid/v_boardroom.mp4",
+  "credit": "Footage: Openly / Pixabay",
+  "video": true,
+  "duration": 10
+ },
+ "v_files": {
+  "file": "doc/vid/v_files.mp4",
+  "credit": "Footage: MuhammadAhmad10 / Pixabay",
+  "video": true,
+  "duration": 17
+ },
+ "v_grass": {
+  "file": "doc/vid/v_grass.mp4",
+  "credit": "Footage: JustYøu / Pixabay",
+  "video": true,
+  "duration": 28
+ }
+}

@@ -1,7 +1,8 @@
 // "WHO IS WORLD RUGBY?" documentary renderer. Original motion graphics only; driven by a timeline JSON built from the
 // ElevenLabs narration (see /home/claude/wr-doc/build.py). Works at 16:9 and 9:16 (layout adapts to the frame).
 import React from 'react';
-import {AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, Img, Loop, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import assetsJson from './data/assets.json';
 import {geoNaturalEarth1, geoPath} from 'd3-geo';
 import {feature} from 'topojson-client';
 import '@fontsource/fraunces/400.css';
@@ -22,6 +23,17 @@ const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const ease = Easing.bezier(0.22, 1, 0.36, 1);
 
 export type Scene = {start: number; end: number; spec: any; steps: number[]};
+// ---------- licensed assets (photos, logos, footage); see licence_manifest.md ----------
+const A = assetsJson as Record<string, {file: string; credit: string; video?: boolean; duration?: number}>;
+const has = (k?: string) => !!(k && A[k]);
+const PHOTO: Record<string, string> = {'Rassie Erasmus': 'p_erasmus', 'Bill Beaumont': 'p_beaumont', 'Agustín Pichot': 'p_pichot', 'Abdelatif Benazzi': 'p_benazzi', 'Alan Gilpin': 'p_gilpin',
+  'Jonathan Webb': 'p_webb', 'Mark Alexander': 'p_alexander', 'Herbert Mensah': 'p_mensah', 'Gonzalo Quesada': 'p_quesada', 'Gayton McKenzie': 'p_mckenzie'};
+const LOGO: Record<string, string> = {'World Rugby': 'l_worldrugby', 'South Africa': 'l_sarugby', Wales: 'l_wales', 'New Zealand': 'l_allblacks', Australia: 'l_australia', Argentina: 'l_argentina',
+  Scotland: 'l_scotland', England: 'l_england', 'Oceania Rugby': 'l_oceania',
+  'Six Nations': 'l_sixnations', 'Rugby World Cup': 'l_rwc', 'Nations Championship': 'l_nationschamp'};
+const photoFor = (name: string) => { const k = Object.keys(PHOTO).find((n) => name.includes(n)); return k && has(PHOTO[k]) ? PHOTO[k] : undefined; };
+const initials = (n: string) => n.replace(/^Dr /, '').split(' ').filter(Boolean).map((w) => w[0]).slice(0, 2).join('');
+
 export type Timeline = {fps: number; duration: number; frames: number; scenes: Scene[]; words: [string, number, number, string][]; chapters: [number, string][]};
 
 // ---------- helpers ----------
@@ -73,6 +85,48 @@ export const Backdrop: React.FC = () => {
   );
 };
 
+
+// Portrait: licensed photo if we have one, else a monogram (no likeness invented).
+const Portrait: React.FC<{name: string; size: number; ring?: string; o?: number}> = ({name, size, ring = C.line, o = 1}) => {
+  const k = photoFor(name);
+  return <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', flexShrink: 0, border: `${Math.max(2, size / 40)}px solid ${ring}`, background: C.panel, opacity: o,
+    display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+    {k ? <Img src={staticFile(A[k].file)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 22%', filter: 'grayscale(0.15) contrast(1.05)'}} />
+       : <span style={{fontFamily: SERIF, fontWeight: 600, fontSize: size * 0.36, color: C.mute}}>{initials(name)}</span>}
+  </div>;
+};
+const Logo: React.FC<{name: string; h: number; o?: number}> = ({name, h, o = 1}) => {
+  const k = LOGO[name];
+  if (!k || !has(k)) return null;
+  return <div style={{height: h, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(242,237,228,0.94)', borderRadius: h * 0.12, padding: `${h * 0.12}px ${h * 0.22}px`, opacity: o}}>
+    <Img src={staticFile(A[k].file)} style={{height: '100%', maxWidth: h * 3.2, objectFit: 'contain'}} /></div>;
+};
+// Credits for the photos visible in a scene, shown above the source line.
+const PhotoCredits: React.FC<{names: string[]; o?: number}> = ({names, o = 1}) => {
+  const {u, v} = useLayout();
+  const cr = Array.from(new Set(names.map(photoFor).filter(Boolean).map((k) => A[k as string].credit).filter(Boolean)));
+  if (!cr.length) return null;
+  return <div style={{position: 'absolute', left: (v ? 60 : 96) * u, right: (v ? 60 : 96) * u, bottom: (v ? 160 : 92) * u, fontFamily: MONO, fontSize: (v ? 17 : 14) * u, color: C.dim, opacity: o, lineHeight: 1.4}}>{cr.join('  ·  ')}</div>;
+};
+// Full-bleed background: footage (looped) or a still, slow push-in, heavy grade so graphics stay readable.
+export const Bg: React.FC<{bg: any; f: number; dur: number}> = ({bg, f, dur}) => {
+  const {u, v} = useLayout();
+  const k = bg.vid || bg.img;
+  if (!has(k)) return null;
+  const a = A[k];
+  const z = interpolate(f, [0, dur], [1.04, 1.13], clamp);
+  const dim = bg.dim ?? 0.8;
+  const media = a.video
+    ? <Loop durationInFrames={Math.max(60, Math.floor((a.duration ?? 10) * 30) - 3)}><OffthreadVideo src={staticFile(a.file)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Loop>
+    : <Img src={staticFile(a.file)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+  return <AbsoluteFill>
+    <AbsoluteFill style={{transform: `scale(${z})`, filter: 'saturate(0.8)'}}>{media}</AbsoluteFill>
+    <AbsoluteFill style={{background: `linear-gradient(${v ? 180 : 90}deg, rgba(18,18,17,${dim}) 0%, rgba(18,18,17,${dim - 0.22}) 100%)`}} />
+    <div style={{position: 'absolute', right: (v ? 60 : 96) * u, top: (v ? 120 : 44) * u, fontFamily: MONO, fontSize: (v ? 16 : 14) * u, color: C.mute, letterSpacing: 1 * u, textAlign: 'right', opacity: 0.85}}>
+      {bg.illus ? 'ILLUSTRATIVE FOOTAGE · ' : ''}{a.credit}</div>
+  </AbsoluteFill>;
+};
+
 // ---------- scenes ----------
 const Stage: React.FC<{children: React.ReactNode; pad?: number}> = ({children, pad}) => {
   const {u, v} = useLayout();
@@ -84,7 +138,10 @@ const DocCard: React.FC<{c: Ctx}> = ({c}) => {
   const s = c.spec, o = appear(c.f, 0, 22);
   const shift = interpolate(c.f, [0, c.dur], [0, -30 * u], clamp);
   return <Stage>
-    <div style={{alignSelf: 'center', width: (v ? 940 : 1150) * u, background: C.cream, color: '#1a1916', padding: `${54 * u}px ${64 * u}px`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)',
+    <div style={{display: 'flex', flexDirection: v ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', gap: (v ? 40 : 70) * u}}>
+    {s.photoName && <div style={{opacity: o, textAlign: 'center', transform: `translateY(${(1 - o) * 30 * u}px)`}}><Portrait name={s.photoName} size={(v ? 300 : 360) * u} ring={C.gold} />
+      <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 28 * u, color: C.cream, marginTop: 18 * u}}>{s.photoName}</div></div>}
+    <div style={{alignSelf: 'center', width: (v ? 940 : (s.photoName ? 1000 : 1150)) * u, background: C.cream, color: '#1a1916', padding: `${54 * u}px ${64 * u}px`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)',
       transform: `translateY(${(1 - o) * 40 * u + shift}px) rotate(${-0.6 * (1 - o)}deg)`, opacity: o}}>
       <div style={{fontFamily: MONO, fontSize: 22 * u, letterSpacing: 4 * u, color: '#6b6356'}}>{s.date}</div>
       <div style={{fontFamily: SERIF, fontSize: (v ? 52 : 50) * u, lineHeight: 1.15, marginTop: 18 * u, fontWeight: 600}}>{s.head}</div>
@@ -97,6 +154,8 @@ const DocCard: React.FC<{c: Ctx}> = ({c}) => {
       })}
       <div style={{fontFamily: MONO, fontSize: 18 * u, color: '#8b8273', marginTop: 26 * u}}>Retyped extract · original graphic</div>
     </div>
+    </div>
+    {s.photoName && <PhotoCredits names={[s.photoName]} o={o} />}
   </Stage>;
 };
 
@@ -155,12 +214,18 @@ const Quote: React.FC<{c: Ctx}> = ({c}) => {
   const s = c.spec, o = appear(c.f, 0, 22);
   const words = s.q.split(' ');
   const per = Math.max(1.2, Math.min(4, (c.dur * 0.55) / words.length));
+  const who = Object.keys(PHOTO).find((n) => (s.who || '').includes(n));
   return <Stage>
+    <div style={{display: 'flex', flexDirection: v ? 'column' : 'row', alignItems: v ? 'flex-start' : 'center', gap: 70 * u}}>
+    {who && <div style={{opacity: o, transform: `scale(${0.94 + 0.06 * o})`}}><Portrait name={who} size={(v ? 240 : 380) * u} ring={C.gold} /></div>}
+    <div style={{flex: 1}}>
     <div style={{fontFamily: SERIF, fontSize: 200 * u, color: C.gold, lineHeight: 0.6, opacity: o}}>“</div>
     <div style={{fontFamily: SERIF, fontSize: (words.length > 18 ? (v ? 56 : 62) : (v ? 66 : 74)) * u, lineHeight: 1.25, color: C.cream, marginTop: 10 * u}}>
       {words.map((w: string, i: number) => <span key={i} style={{opacity: interpolate(c.f, [6 + i * per, 14 + i * per], [0.18, 1], clamp)}}>{w} </span>)}
     </div>
     <div style={{fontFamily: SANS, fontSize: 30 * u, color: C.mute, marginTop: 40 * u, opacity: appear(c.f, 20)}}>{s.who}</div>
+    </div></div>
+    {who && <PhotoCredits names={[who]} o={o} />}
   </Stage>;
 };
 
@@ -216,7 +281,7 @@ const MapScene: React.FC<{c: Ctx}> = ({c}) => {
       </g>
     </svg>
     <div style={{position: 'absolute', left: (v ? 60 : 120) * u, top: (v ? 230 : 90) * u}}>
-      <Kicker t="World Rugby" o={o} />
+      {has('l_worldrugby') ? <div style={{opacity: o, marginBottom: 14 * u}}><Logo name="World Rugby" h={84 * u} /></div> : <Kicker t="World Rugby" o={o} />}
       <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 92 * u, color: C.cream, opacity: p1}}>{Math.round(interpolate(p1, [0, 1], [0, 135]))} member unions</div>
       <div style={{fontFamily: SANS, fontSize: 26 * u, color: C.mute, opacity: p1, maxWidth: 700 * u, marginTop: 8 * u}}>Shaded: unions with their own Council seat. Map shows geography only, not voting power.</div>
     </div>
@@ -304,6 +369,9 @@ const Chamber: React.FC<{c: Ctx}> = ({c}) => {
       <Kicker t="World Rugby Council" o={pIn} />
       <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 66 * u, color: C.cream, lineHeight: 1.08, marginTop: 18 * u, opacity: label, transform: `translateY(${(1 - label) * 16 * u}px)`}}>{st.label[0]}</div>
       <div style={{fontFamily: SANS, fontSize: 32 * u, color: C.mute, marginTop: 14 * u, opacity: label}}>{st.label[1]}</div>
+      {st.hi && (() => { const owners = Array.from(new Set(SEATS.filter((x) => st.hi!(x)).map((x) => x.owner))); return owners.length <= 11 ? <div style={{display: 'flex', flexWrap: 'wrap', gap: 12 * u, marginTop: 24 * u, opacity: label}}>
+        {owners.map((ow) => LOGO[ow] && has(LOGO[ow]) ? <Logo key={ow} name={ow} h={58 * u} /> : <div key={ow} style={{fontFamily: SANS, fontWeight: 600, fontSize: 21 * u, color: C.cream, border: `${2 * u}px solid ${C.line}`, padding: `${8 * u}px ${12 * u}px`}}>{ow}</div>)}
+      </div> : null; })()}
       {st.colour && !st.hi && !st.grey && <div style={{marginTop: 30 * u, opacity: label}}>
         {[['found', 'Founding unions · 3 each'], ['aij', 'Argentina, Italy, Japan · 3 each'], ['one', 'Other unions · 1 each'], ['region', 'Regions · 2 each']].map(([g, t]) =>
           <div key={g} style={{display: 'flex', alignItems: 'center', gap: 14 * u, fontFamily: SANS, fontSize: 24 * u, color: C.cream, marginBottom: 8 * u}}>
@@ -359,13 +427,14 @@ const Ballot: React.FC<{c: Ctx}> = ({c}) => {
     <div style={{marginTop: 40 * u}}>
       {r.c.map(([name, votes, win]: [string, number, boolean], i: number) => <div key={name + ri} style={{marginBottom: 30 * u}}>
         <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: SANS, fontSize: 36 * u, color: C.cream, opacity: si ? 1 : 0.2}}>
-          <span>{name}{win && p > 0.9 ? <span style={{color: C.gold, fontFamily: MONO, fontSize: 22 * u, marginLeft: 16 * u}}>ELECTED</span> : null}</span>
+          <span style={{display: 'flex', alignItems: 'center', gap: 18 * u}}><Portrait name={name} size={64 * u} ring={win && p > 0.9 ? C.gold : C.line} />{name}{win && p > 0.9 ? <span style={{color: C.gold, fontFamily: MONO, fontSize: 22 * u, marginLeft: 16 * u}}>ELECTED</span> : null}</span>
           <span style={{fontFamily: MONO}}>{Math.round(votes * p)}</span></div>
         <div style={{height: 34 * u, background: '#2a2926', marginTop: 10 * u}}>
           <div style={{height: '100%', width: `${(votes / 52) * 100 * p}%`, background: win ? C.gold : C.mute}} /></div>
       </div>)}
       <div style={{fontFamily: MONO, fontSize: 20 * u, color: C.mute}}>Bar length: share of 52 Council votes</div>
     </div>
+    {si > 0 && <PhotoCredits names={r.c.map((x: any) => x[0])} />}
     {big && <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 90 * u, color: C.gold, marginTop: 30 * u, opacity: appear(c.f, c.steps[rounds.length], 16)}}>Margin: 2 votes</div>}
   </Stage>;
 };
@@ -377,14 +446,18 @@ const People: React.FC<{c: Ctx}> = ({c}) => {
       {c.spec.cards.map(([name, role, bg, route]: string[], i: number) => {
         const p = prog(c, i, 20), lit = i === Math.min(stepNow(c), 2) || (stepNow(c) >= 3);
         return <div key={i} style={{flex: 1, background: C.panel, borderLeft: `${6 * u}px solid ${lit ? C.gold : C.line}`, padding: `${34 * u}px ${32 * u}px`, opacity: p, transform: `translateY(${(1 - p) * 24 * u}px)`}}>
-          <div style={{fontFamily: MONO, fontSize: 22 * u, color: C.gold, letterSpacing: 3 * u}}>{role.toUpperCase()}</div>
-          <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: (v ? 52 : 46) * u, color: C.cream, marginTop: 12 * u}}>{name}</div>
+          <div style={{display: 'flex', alignItems: 'center', gap: 24 * u}}>
+            <Portrait name={name} size={(v ? 120 : 150) * u} ring={lit ? C.gold : C.line} />
+            <div><div style={{fontFamily: MONO, fontSize: 22 * u, color: C.gold, letterSpacing: 3 * u}}>{role.toUpperCase()}</div>
+            <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: (v ? 48 : 42) * u, color: C.cream, marginTop: 8 * u, lineHeight: 1.1}}>{name}</div></div></div>
           <div style={{fontFamily: SANS, fontSize: (v ? 28 : 25) * u, color: C.cream, opacity: 0.85, marginTop: 16 * u, lineHeight: 1.4}}>{bg}</div>
           <div style={{fontFamily: MONO, fontSize: (v ? 22 : 19) * u, color: C.mute, marginTop: 18 * u, lineHeight: 1.4}}>{route}</div>
         </div>;
       })}
     </div>
     <div style={{fontFamily: SANS, fontSize: 30 * u, color: C.cream, marginTop: 40 * u, opacity: prog(c, 3, 16)}}>Chair: casting vote only. Chief executive: no vote.</div>
+    <PhotoCredits names={c.spec.cards.map((x: string[]) => x[0])} />
+    {!photoFor('Brett Robinson') && <div style={{position: 'absolute', right: (v ? 60 : 96) * u, top: (v ? 160 : 90) * u, fontFamily: MONO, fontSize: 15 * u, color: C.dim}}>No freely licensed photo of Brett Robinson was available</div>}
   </Stage>;
 };
 
@@ -406,6 +479,13 @@ const Board: React.FC<{c: Ctx}> = ({c}) => {
       })}
     </div>
     <div style={{fontFamily: SANS, fontSize: 26 * u, color: C.mute, marginTop: 26 * u, opacity: appear(c.f, 30)}}>Seats shown by category. Fans: no seat.</div>
+    {n >= 4 && <div style={{display: 'flex', gap: 40 * u, marginTop: 30 * u, alignItems: 'center'}}>
+      {[['Mark Alexander', 'Leaves after 8 years', 4], ['John Eales', 'Elected 19 Nov 2026', 5], ['Agustín Pichot', 'Elected 19 Nov 2026', 5]].filter((x) => n >= (x[2] as number)).map(([nm, d]) =>
+        <div key={nm as string} style={{display: 'flex', alignItems: 'center', gap: 16 * u, opacity: appear(c.f, c.steps[nm === 'Mark Alexander' ? 3 : 4], 16)}}>
+          <Portrait name={nm as string} size={(v ? 96 : 110) * u} ring={nm === 'Mark Alexander' ? C.mute : C.gold} />
+          <div><div style={{fontFamily: SANS, fontWeight: 600, fontSize: 28 * u, color: C.cream}}>{nm}</div><div style={{fontFamily: MONO, fontSize: 19 * u, color: C.mute}}>{d}</div></div></div>)}
+    </div>}
+    {n >= 4 && <PhotoCredits names={n >= 5 ? ['Mark Alexander', 'Agustín Pichot'] : ['Mark Alexander']} />}
   </Stage>;
 };
 
@@ -450,14 +530,16 @@ const Bars: React.FC<{c: Ctx}> = ({c}) => {
   const {u, v} = useLayout();
   const s = c.spec;
   const max = Math.max(...s.bars.map((b: any) => Math.abs(b[1])));
-  const hgt = (v ? 700 : 430) * u, bw = (v ? 300 : 260) * u;
+  const nb = s.bars.length;
+  const hgt = (v ? 700 : 430) * u, bw = (v ? (nb > 2 ? 190 : 300) : (nb > 2 ? 230 : 260)) * u, gapB = (v ? (nb > 2 ? 40 : 120) : 120) * u;
   const zeroY = s.signed ? hgt * (max / (max + Math.max(...s.bars.map((b: any) => (b[1] < 0 ? -b[1] : 0))))) : hgt;
   const tot = s.signed ? hgt * (1 + Math.max(...s.bars.map((b: any) => (b[1] < 0 ? -b[1] : 0))) / max) : hgt;
   return <Stage>
     <Kicker t={s.title} o={appear(c.f, 0)} />
     <div style={{fontFamily: MONO, fontSize: 22 * u, color: C.mute, marginTop: 10 * u, opacity: appear(c.f, 0)}}>{s.unit} · axis starts at zero</div>
-    <div style={{position: 'relative', height: tot * (s.signed ? 0.8 : 1), marginTop: 130 * u, display: 'flex', gap: 120 * u, paddingLeft: 40 * u}}>
+    <div style={{position: 'relative', height: tot * (s.signed ? 0.8 : 1), marginTop: 130 * u, display: 'flex', gap: gapB, paddingLeft: 40 * u}}>
       <div style={{position: 'absolute', left: 0, right: 0, top: zeroY * (s.signed ? 0.8 : 1), height: 2 * u, background: C.mute}} />
+      {s.logo && LOGO[s.logo] && has(LOGO[s.logo]) ? <div style={{position: 'absolute', right: 0, top: -120 * u, opacity: appear(c.f, 0)}}><Logo name={s.logo} h={(v ? 70 : 64) * u} /></div> : null}
       {s.bars.map(([l, val, note]: [string, number, string], i: number) => {
         const p = prog(c, i + (s.lead ? 1 : 0), 30); const h = (Math.abs(val) / max) * zeroY * (s.signed ? 0.8 : 1) * p; const neg = val < 0;
         const top = neg ? zeroY * (s.signed ? 0.8 : 1) : zeroY * (s.signed ? 0.8 : 1) - h;
@@ -530,7 +612,7 @@ const Stat: React.FC<{c: Ctx}> = ({c}) => {
   </AbsoluteFill>;
 };
 
-const Loop: React.FC<{c: Ctx}> = ({c}) => {
+const LoopScene: React.FC<{c: Ctx}> = ({c}) => {
   const {u, v, W, H} = useLayout();
   const nodes = c.spec.nodes;
   const R = (v ? 330 : 300) * u, cx = W / 2, cy = v ? H * 0.46 : H * 0.5;
@@ -562,13 +644,16 @@ const Flow: React.FC<{c: Ctx}> = ({c}) => {
         const col = kind === 'x' ? C.dim : kind === 'ok' ? C.gold : C.cream;
         return <React.Fragment key={i}>
           {i > 0 && <div style={{fontFamily: SANS, fontSize: 50 * u, color: C.mute, opacity: p, padding: v ? `${6 * u}px 0 ${6 * u}px ${40 * u}px` : `0 ${20 * u}px`}}>{v ? '↓' : '→'}</div>}
-          <div style={{flex: 1, background: C.panel, border: `${3 * u}px solid ${col}`, padding: `${28 * u}px ${26 * u}px`, opacity: p, transform: `translateY(${(1 - p) * 20 * u}px)`, position: 'relative'}}>
+          <div style={{flex: 1, background: C.panel, border: `${3 * u}px solid ${col}`, padding: `${28 * u}px ${26 * u}px`, opacity: p, transform: `translateY(${(1 - p) * 20 * u}px)`, position: 'relative', display: 'flex', gap: 20 * u, alignItems: 'center'}}>
+            {(() => { const per = ['Brett Robinson', 'Alan Gilpin', 'Adam Casselden'].find((x) => (t + ' ' + sub).includes(x)); return per ? <Portrait name={per} size={(v ? 90 : 84) * u} ring={col} o={kind === 'x' ? 0.55 : 1} /> : null; })()}
+            <div>
             <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: (v ? 46 : 38) * u, color: kind === 'x' ? C.mute : C.cream, textDecoration: kind === 'x' ? 'line-through' : 'none'}}>{t}</div>
             {sub && <div style={{fontFamily: MONO, fontSize: (v ? 23 : 20) * u, color: C.mute, marginTop: 10 * u, lineHeight: 1.35}}>{sub}</div>}
-          </div>
+          </div></div>
         </React.Fragment>;
       })}
     </div>
+    <PhotoCredits names={nodes.map((x: string[]) => x[0] + ' ' + x[1])} />
   </Stage>;
 };
 
@@ -601,12 +686,14 @@ const Cases: React.FC<{c: Ctx}> = ({c}) => {
       {c.spec.cards.map(([n, r, s]: string[], i: number) => {
         const p = prog(c, i, 18);
         return <div key={i} style={{flex: 1, background: C.panel, borderTop: `${5 * u}px solid ${i === 0 ? C.gold : C.mute}`, padding: `${30 * u}px`, opacity: p}}>
-          <div style={{fontFamily: MONO, fontSize: 21 * u, color: C.mute, letterSpacing: 2 * u}}>{r.toUpperCase()}</div>
+          <Portrait name={n} size={(v ? 100 : 130) * u} ring={i === 0 ? C.gold : C.line} />
+          <div style={{fontFamily: MONO, fontSize: 21 * u, color: C.mute, letterSpacing: 2 * u, marginTop: 18 * u}}>{r.toUpperCase()}</div>
           <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 46 * u, color: C.cream, marginTop: 10 * u}}>{n}</div>
           <div style={{fontFamily: SANS, fontSize: 30 * u, color: C.gold, marginTop: 14 * u}}>{s}</div></div>;
       })}
     </div>
     <div style={{fontFamily: SERIF, fontStyle: 'italic', fontSize: 46 * u, color: C.cream, marginTop: 50 * u, opacity: prog(c, 3, 18)}}>Not aimed at South Africa.</div>
+    <PhotoCredits names={c.spec.cards.map((x: string[]) => x[0])} />
   </Stage>;
 };
 
@@ -636,7 +723,8 @@ const Teams: React.FC<{c: Ctx}> = ({c}) => {
         const inv = t === 'Fiji' || t === 'Japan';
         const sa = s.sa && t === 'South Africa';
         return <div key={t} style={{background: sa ? C.gold : C.panel, color: sa ? C.bg : C.cream, padding: `${22 * u}px ${10 * u}px`, textAlign: 'center', fontFamily: SANS, fontWeight: 600, fontSize: (v ? 28 : 26) * u,
-          opacity: appear(c.f, i * 2, 14) * (owners && inv ? 0.45 : 1), border: `${2 * u}px solid ${owners && !inv ? C.gold : C.line}`}}>{t}{owners && inv ? <div style={{fontFamily: MONO, fontSize: 16 * u, fontWeight: 400}}>invited</div> : null}</div>;
+          opacity: appear(c.f, i * 2, 14) * (owners && inv ? 0.45 : 1), border: `${2 * u}px solid ${owners && !inv ? C.gold : C.line}`, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10 * u}}>
+          {LOGO[t] && has(LOGO[t]) ? <Logo name={t} h={(v ? 66 : 68) * u} /> : <div style={{height: (v ? 66 : 68) * u}} />}{t}{owners && inv ? <div style={{fontFamily: MONO, fontSize: 16 * u, fontWeight: 400}}>invited</div> : null}</div>;
       })}
     </div>
     <div style={{fontFamily: MONO, fontSize: 24 * u, color: C.gold, letterSpacing: 3 * u, marginTop: 40 * u, opacity: owners ? 0 : prog(c, 1, 16)}}>NO PROMOTION OR RELEGATION BEFORE 2030</div>
@@ -676,7 +764,7 @@ export const EndCredits: React.FC<{c: Ctx; credits: string[]}> = ({c, credits}) 
 };
 
 const REG: Record<string, React.FC<{c: Ctx}>> = {doc: DocCard, question: Question, title: TitleCard, chapter: Chapter, words: Words, quote: Quote, faces: Faces, map: MapScene, chamber: Chamber,
-  criteria: Criteria, split: Split, ballot: Ballot, people: People, board: Board, triad: Triad, empty: Empty, bars: Bars, cycle: Cycle, stats: Stats, stat: Stat, loop: Loop, flow: Flow,
+  criteria: Criteria, split: Split, ballot: Ballot, people: People, board: Board, triad: Triad, empty: Empty, bars: Bars, cycle: Cycle, stats: Stats, stat: Stat, loop: LoopScene, flow: Flow,
   timeline: TimelineScene, cases: Cases, verdict: Verdict, teams: Teams, decide: Decide};
 
 // ---------- captions (burned-in version) ----------
@@ -722,6 +810,7 @@ export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]
   const showSrc = sc.spec.src && !['stats'].includes(sc.spec.scene);
   return <AbsoluteFill style={{background: C.bg}}>
     <Backdrop />
+    {sc.spec.bg && <AbsoluteFill style={{opacity: Math.min(fadeIn, fadeOut)}}><Bg bg={sc.spec.bg} f={f - start} dur={end - start} /></AbsoluteFill>}
     <AbsoluteFill style={{opacity: Math.min(fadeIn, fadeOut)}}>
       {Comp ? <Comp c={c} /> : <EndCredits c={c} credits={credits} />}
       {showSrc && <SourceLabel t={sc.spec.src} o={appear(c.f, 8, 20)} />}
