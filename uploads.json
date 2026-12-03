@@ -600,5 +600,14 @@
     "sources": "KMI Panel Round 11 report, BBC, Sky Sports, Reuters, PA, Sports Mole, ReadEverton (cross-verified yellow upgraded to red, 3:2 votes, 4-0, three-match ban). '23 incidents, only 3-2 split' is from the panel's own report only. Minute differs: panel log 37:16 vs reports 40'. Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "short"
+  },
+  "BrokenLine": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-03 on request, NOT published yet: no browser in this cloud session. Metadata in metadata/BrokenLine.json; re-render with ./render-sum.sh BrokenLine (needs public/audio/BrokenLine.mp3, which is gitignored).",
+    "sources": "Sky Sports, NBC Sports, Mirror, Red Devil Armada, LewLew (cross-verified 2-1, Barnes 30' and 85', Shaw 88', Shaw keeping Barnes onside, Pochettino quote, W1 D5 L7 / 8 pts, 19th, 11 without a win, 1930-31). '25 of 38 relegated' is Sky Sports only, labelled as one source. Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "short"
   }
 }

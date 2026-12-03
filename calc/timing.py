@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"BrokenLine": [
+  ("eight points from",  ["eight points", "and one goal", "manchester uniteds"]),
+  ("newcastle against",  ["newcastle against", "half an hour", "three united", "luke shaw drops", "harvey barnes is"]),
+  ("malick thiaw",       ["malick thiaw", "barnes beats", "near post", "one-nil"]),
+  ("mauricio pochettino",["mauricio", "it was a mistake", "we are not"]),
+  ("barnes scores again",["barnes scores", "shaw heads", "newcastle win"]),
+  ("now the numbers",    ["now the numbers", "one win", "eight points", "nineteenth", "eleven league", "and pochettino"]),
+  ("only once have",     ["only once", "nineteen-thirty", "they went down"]),
+  ("and one stat",       ["and one stat", "of thirty-eight", "twenty-five"]),
+  ("coventry at",        ["coventry at", "a bad run", "you do the sum", "follow for"]),
+],
 "TarkowskiRed": [
   ("three votes to",     ["three votes", "and this time", "backed the red"]),
   ("brentford against",  ["brentford against", "late in", "brentford lead", "james tarkowski", "follows through"]),
