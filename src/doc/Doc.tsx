@@ -629,7 +629,7 @@ const LoopScene: React.FC<{c: Ctx}> = ({c}) => {
       return <div key={i} style={{position: 'absolute', left: cx + Math.cos(a) * R, top: cy + Math.sin(a) * R, transform: 'translate(-50%,-50%)', background: C.bg, border: `${3 * u}px solid ${hl ? C.gold : C.mute}`,
         padding: `${16 * u}px ${28 * u}px`, fontFamily: SERIF, fontWeight: 600, fontSize: 40 * u, color: C.cream, opacity: p, whiteSpace: 'nowrap'}}>{t}</div>;
     })}
-    <div style={{position: 'absolute', left: 0, right: 0, top: cy - 30 * u, textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: 40 * u, color: C.gold, opacity: prog(c, 2, 18)}}>{c.spec.note}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: v ? cy + R + 90 * u : cy - 30 * u, padding: `0 ${60 * u}px`, textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: 40 * u, color: C.gold, opacity: prog(c, 2, 18)}}>{c.spec.note}</div>
   </AbsoluteFill>;
 };
 
