@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"TarkowskiRed": [
+  ("three votes to",     ["three votes", "and this time", "backed the red"]),
+  ("brentford against",  ["brentford against", "late in", "brentford lead", "james tarkowski", "follows through"]),
+  ("referee craig",      ["referee craig", "shows a yellow", "then var", "the yellow becomes"]),
+  ("brentford win",      ["brentford win", "david moyes", "tarkowski gets"]),
+  ("then the fiveperson",["then the", "three say", "speed and", "two say"]),
+  ("under law twelve",   ["under law", "serious foul", "thats a red"]),
+  ("the panel ruled",    ["the panel ruled", "twentythree", "this was the only"]),
+  ("three to two right", ["three to two right", "right call", "you be the panel", "follow for"]),
+],
 "BellinghamSim": [
   ("real madrid against", ["real madrid", "eighty-six minutes", "jude bellingham goes", "heres how"]),
   ("the bernabéu",       ["the bernabéu", "alavés lead", "bellingham drives", "an alavés player", "and he goes"]),

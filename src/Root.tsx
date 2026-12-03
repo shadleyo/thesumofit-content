@@ -41,6 +41,7 @@ import {psvPenalty} from './videos/psvPenalty';
 import {gyokeresHandball} from './videos/gyokeresHandball';
 import {gyokeresTuckedIn} from './videos/gyokeresTuckedIn';
 import {bellinghamSim} from './videos/bellinghamSim';
+import {tarkowskiRed} from './videos/tarkowskiRed';
 import {dorguKeeper} from './videos/dorguKeeper';
 import {opendaPenalty} from './videos/opendaPenalty';
 import {colesYellow} from './videos/colesYellow';
@@ -82,7 +83,7 @@ export const Root: React.FC = () => (
       <Composition key={'S' + r.id} id={'Sum-' + r.id} component={SumVideo} defaultProps={{recipe: {...r, series: SERIES[r.id]}}}
         durationInFrames={sumDuration(r)} fps={30} width={1080} height={1920} />
     ))}
-    {[penaltyTry, arendseOffside, knockOnCall, wieseRed, bogleTel, moodieTouch, boksBackline, verstappenRussell, lakaiSteal, vegasMax, yoroRed, psvPenalty, gyokeresHandball, dorguKeeper, opendaPenalty, colesYellow, arendseHipDrop, dupontTears, gyokeresTuckedIn, bellinghamSim].map((b) => (
+    {[penaltyTry, arendseOffside, knockOnCall, wieseRed, bogleTel, moodieTouch, boksBackline, verstappenRussell, lakaiSteal, vegasMax, yoroRed, psvPenalty, gyokeresHandball, dorguKeeper, opendaPenalty, colesYellow, arendseHipDrop, dupontTears, gyokeresTuckedIn, bellinghamSim, tarkowskiRed].map((b) => (
       <Composition key={'B' + b.id} id={'Sum-' + b.id} component={BoardVideo} defaultProps={{recipe: b}} durationInFrames={boardDuration(b)} fps={30} width={1080} height={1920} />
     ))}
     <Composition id="Wide-Ep1" component={WideVideo} defaultProps={{recipe: ep1}} durationInFrames={wideDuration(ep1)} fps={30} width={1920} height={1080} />
