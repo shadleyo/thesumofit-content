@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"WirtzTouchline": [
+  ("no camera angle",    ["no camera", "so the goal"]),
+  ("liverpool against",  ["liverpool against", "dominik", "touchline", "or does he", "sunderland say it"]),
+  ("then victor",        ["then victor", "florian wirtz", "chips the", "one-nil"]),
+  ("referee lewis",      ["referee lewis", "var checks", "no conclusive", "the goal stands"]),
+  ("under law nine",     ["under law", "the whole ball", "part of it"]),
+  ("the next day",       ["the next day", "howard webb", "not that the", "thats sunderlands"]),
+  ("sunderland equalise",["sunderland equalise", "then bradley", "two-one", "sunderland stay"]),
+  ("their head coach",   ["their head", "watch an angle"]),
+  ("one touchline",      ["one touchline", "zero conclusive", "in or out", "you be the", "follow for"]),
+],
 "BrokenLine": [
   ("eight points from",  ["eight points", "and one goal", "manchester uniteds"]),
   ("newcastle against",  ["newcastle against", "half an hour", "three united", "luke shaw drops", "harvey barnes is"]),
