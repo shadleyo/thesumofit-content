@@ -136,5 +136,153 @@
   "credit": "Footage: JustYøu / Pixabay",
   "video": true,
   "duration": 28
+ },
+ "v_london": {
+  "file": "own/vid/v_london.mp4",
+  "credit": "Footage: DRONESTOCKCLIPS / Pixabay",
+  "video": true,
+  "duration": 6
+ },
+ "v_paris": {
+  "file": "own/vid/v_paris.mp4",
+  "credit": "Footage: Yago_Trillo / Pixabay",
+  "video": true,
+  "duration": 15
+ },
+ "v_auckland": {
+  "file": "own/vid/v_auckland.mp4",
+  "credit": "Footage: Squirrel_photos / Pixabay",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_sydney": {
+  "file": "own/vid/v_sydney.mp4",
+  "credit": "Footage: Vishart35 / Pixabay",
+  "video": true,
+  "duration": 8
+ },
+ "v_chart": {
+  "file": "own/vid/v_chart.mp4",
+  "credit": "Footage: Natures_Embrace / Pixabay",
+  "video": true,
+  "duration": 15
+ },
+ "v_tokyo": {
+  "file": "own/vid/v_tokyo.mp4",
+  "credit": "Footage: MagicTV / Pixabay",
+  "video": true,
+  "duration": 7
+ },
+ "v_dublin2": {
+  "file": "own/vid/v_dublin2.mp4",
+  "credit": "Footage: borystr74 / Pixabay",
+  "video": true,
+  "duration": 20
+ },
+ "v_meeting": {
+  "file": "own/vid/v_meeting.mp4",
+  "credit": "Footage: Life-Of-Vids / Pixabay",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_haka": {
+  "file": "own/vid/v_haka.mp4",
+  "credit": "Footage: Sarah Bennett · CC BY 3.0 · Wikimedia Commons",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_twick": {
+  "file": "own/vid/v_twick.mp4",
+  "credit": "Footage: Jcsantos85 · CC0 · Wikimedia Commons",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_scrum_it": {
+  "file": "own/vid/v_scrum_it.mp4",
+  "credit": "Footage: Superchilum · CC BY-SA 4.0 · Wikimedia Commons",
+  "video": true,
+  "duration": 16.966667
+ },
+ "v_scrum_it2": {
+  "file": "own/vid/v_scrum_it2.mp4",
+  "credit": "Footage: Superchilum · CC BY-SA 4.0 · Wikimedia Commons",
+  "video": true,
+  "duration": 18.366667
+ },
+ "v_top14": {
+  "file": "own/vid/v_top14.mp4",
+  "credit": "Footage: Benoît Prieur · CC0 · Wikimedia Commons",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_prod2": {
+  "file": "own/vid/v_prod2.mp4",
+  "credit": "Footage: Benoît Prieur · CC0 · Wikimedia Commons",
+  "video": true,
+  "duration": 15.5
+ },
+ "v_fiji": {
+  "file": "own/vid/v_fiji.mp4",
+  "credit": "Footage: Strainu · CC BY-SA 3.0 · Wikimedia Commons",
+  "video": true,
+  "duration": 17.3
+ },
+ "v_1938": {
+  "file": "own/vid/v_1938.mp4",
+  "credit": "Footage: Polygoon Hollands Nieuws / Beeld en Geluid, 1938 · Public domain · Wikimedia Commons",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_sevens": {
+  "file": "own/vid/v_sevens.mp4",
+  "credit": "Footage: NaBUru38 · CC BY-SA 4.0 · Wikimedia Commons",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_crowd": {
+  "file": "own/vid/v_crowd.mp4",
+  "credit": "Footage: Touam (Hervé Agnoux) · CC BY-SA 4.0 · Wikimedia Commons",
+  "video": true,
+  "duration": 20.0
+ },
+ "p_trophy2": {
+  "file": "own/img/p_trophy2.jpg",
+  "credit": "Photo: Biglo · CC BY-SA 3.0 · Wikimedia Commons"
+ },
+ "x_murrayfield": {
+  "file": "own/img/x_murrayfield.jpg",
+  "credit": "Photo: Vclaw · CC BY-SA 3.0 · Wikimedia Commons"
+ },
+ "x_principality": {
+  "file": "own/img/x_principality.jpg",
+  "credit": "Photo: Dominic Nelson · CC BY-SA 4.0 · Wikimedia Commons"
+ },
+ "x_olimpico": {
+  "file": "own/img/x_olimpico.jpg",
+  "credit": "Photo: galkiux · Public domain · Wikimedia Commons"
+ },
+ "x_edenpark": {
+  "file": "own/img/x_edenpark.jpg",
+  "credit": "Photo: Kiwi Flickr · CC BY 2.0 · Wikimedia Commons"
+ },
+ "x_ellispark": {
+  "file": "own/img/x_ellispark.jpg",
+  "credit": "Photo: Leglo09 · CC BY-SA 2.0 · Wikimedia Commons"
+ },
+ "x_japannat": {
+  "file": "own/img/x_japannat.jpg",
+  "credit": "Photo: Akonnchiroll · CC BY 4.0 · Wikimedia Commons"
+ },
+ "x_twick_aerial": {
+  "file": "own/img/x_twick_aerial.jpg",
+  "credit": "Photo: brewbooks (cropped by Blackcat) · CC BY-SA 2.0 · Wikimedia Commons"
+ },
+ "p_waugh": {
+  "file": "own/img/p_waugh.jpg",
+  "credit": "Photo: Hpeterswald · CC BY-SA 4.0 · Wikimedia Commons"
+ },
+ "p_durban": {
+  "file": "own/img/p_durban.jpg",
+  "credit": "Photo: Financial Times · CC BY 2.0 · Wikimedia Commons"
  }
 }

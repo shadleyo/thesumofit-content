@@ -3,3 +3,4 @@ out/
 public/audio/*.mp3
 .DS_Store
 public/doc/vid/
+public/own/vid/

@@ -18,15 +18,15 @@ import topo from 'world-atlas/countries-50m.json';
 
 export const C = {bg: '#121211', bg2: '#1B1A18', panel: '#1F1E1B', line: '#34322E', cream: '#F2EDE4', mute: '#9C968B', dim: '#5E5A53',
   gold: '#C9A24A', goldSoft: '#8C7336', green: '#4E9A74', red: '#C25B47', blue: '#5B7FA6'};
-const SERIF = 'Fraunces, Georgia, serif', SANS = 'Inter, Helvetica, Arial, sans-serif', MONO = '"IBM Plex Mono", monospace';
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
+export const SERIF = 'Fraunces, Georgia, serif', SANS = 'Inter, Helvetica, Arial, sans-serif', MONO = '"IBM Plex Mono", monospace';
+export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const ease = Easing.bezier(0.22, 1, 0.36, 1);
 
 export type Scene = {start: number; end: number; spec: any; steps: number[]};
 // ---------- licensed assets (photos, logos, footage); see licence_manifest.md ----------
-const A = assetsJson as Record<string, {file: string; credit: string; video?: boolean; duration?: number}>;
-const has = (k?: string) => !!(k && A[k]);
-const PHOTO: Record<string, string> = {'Rassie Erasmus': 'p_erasmus', 'Bill Beaumont': 'p_beaumont', 'Agustín Pichot': 'p_pichot', 'Abdelatif Benazzi': 'p_benazzi', 'Alan Gilpin': 'p_gilpin',
+export const A = assetsJson as Record<string, {file: string; credit: string; video?: boolean; duration?: number}>;
+export const has = (k?: string) => !!(k && A[k]);
+export const PHOTO: Record<string, string> = {'Phil Waugh': 'p_waugh', 'Rassie Erasmus': 'p_erasmus', 'Bill Beaumont': 'p_beaumont', 'Agustín Pichot': 'p_pichot', 'Abdelatif Benazzi': 'p_benazzi', 'Alan Gilpin': 'p_gilpin',
   'Jonathan Webb': 'p_webb', 'Mark Alexander': 'p_alexander', 'Herbert Mensah': 'p_mensah', 'Gonzalo Quesada': 'p_quesada', 'Gayton McKenzie': 'p_mckenzie'};
 const LOGO: Record<string, string> = {'World Rugby': 'l_worldrugby', 'South Africa': 'l_sarugby', Wales: 'l_wales', 'New Zealand': 'l_allblacks', Australia: 'l_australia', Argentina: 'l_argentina',
   Scotland: 'l_scotland', England: 'l_england', 'Oceania Rugby': 'l_oceania',
@@ -37,19 +37,19 @@ const initials = (n: string) => n.replace(/^Dr /, '').split(' ').filter(Boolean)
 export type Timeline = {fps: number; duration: number; frames: number; scenes: Scene[]; words: [string, number, number, string][]; chapters: [number, string][]};
 
 // ---------- helpers ----------
-const useLayout = () => {
+export const useLayout = () => {
   const {width: W, height: H} = useVideoConfig();
   const v = H > W;
   const u = Math.min(W, H) / 1080;          // unit: 1 at 1080 short edge
   return {W, H, v, u};
 };
-type Ctx = {f: number; fps: number; dur: number; steps: number[]; spec: any};
-const appear = (f: number, at: number, len = 18) => interpolate(f, [at, at + len], [0, 1], {...clamp, easing: ease});
-const stepAt = (c: Ctx, i: number) => (i <= 0 ? 0 : c.steps[i - 1] ?? 1e9);       // frame (local) when reveal i happens
-const prog = (c: Ctx, i: number, len = 18) => appear(c.f, stepAt(c, i), len);
-const stepNow = (c: Ctx) => c.steps.filter((s) => c.f >= s).length;
+export type Ctx = {f: number; fps: number; dur: number; steps: number[]; spec: any};
+export const appear = (f: number, at: number, len = 18) => interpolate(f, [at, at + len], [0, 1], {...clamp, easing: ease});
+export const stepAt = (c: Ctx, i: number) => (i <= 0 ? 0 : c.steps[i - 1] ?? 1e9);       // frame (local) when reveal i happens
+export const prog = (c: Ctx, i: number, len = 18) => appear(c.f, stepAt(c, i), len);
+export const stepNow = (c: Ctx) => c.steps.filter((s) => c.f >= s).length;
 
-const Kicker: React.FC<{t: string; o?: number}> = ({t, o = 1}) => {
+export const Kicker: React.FC<{t: string; o?: number}> = ({t, o = 1}) => {
   const {u} = useLayout();
   return <div style={{fontFamily: MONO, fontSize: 22 * u, letterSpacing: 5 * u, color: C.gold, opacity: o, textTransform: 'uppercase'}}>{t}</div>;
 };
@@ -87,7 +87,7 @@ export const Backdrop: React.FC = () => {
 
 
 // Portrait: licensed photo if we have one, else a monogram (no likeness invented).
-const Portrait: React.FC<{name: string; size: number; ring?: string; o?: number}> = ({name, size, ring = C.line, o = 1}) => {
+export const Portrait: React.FC<{name: string; size: number; ring?: string; o?: number}> = ({name, size, ring = C.line, o = 1}) => {
   const k = photoFor(name);
   return <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', flexShrink: 0, border: `${Math.max(2, size / 40)}px solid ${ring}`, background: C.panel, opacity: o,
     display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
@@ -95,14 +95,14 @@ const Portrait: React.FC<{name: string; size: number; ring?: string; o?: number}
        : <span style={{fontFamily: SERIF, fontWeight: 600, fontSize: size * 0.36, color: C.mute}}>{initials(name)}</span>}
   </div>;
 };
-const Logo: React.FC<{name: string; h: number; o?: number}> = ({name, h, o = 1}) => {
+export const Logo: React.FC<{name: string; h: number; o?: number}> = ({name, h, o = 1}) => {
   const k = LOGO[name];
   if (!k || !has(k)) return null;
   return <div style={{height: h, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(242,237,228,0.94)', borderRadius: h * 0.12, padding: `${h * 0.12}px ${h * 0.22}px`, opacity: o}}>
     <Img src={staticFile(A[k].file)} style={{height: '100%', maxWidth: h * 3.2, objectFit: 'contain'}} /></div>;
 };
 // Credits for the photos visible in a scene, shown above the source line.
-const PhotoCredits: React.FC<{names: string[]; o?: number}> = ({names, o = 1}) => {
+export const PhotoCredits: React.FC<{names: string[]; o?: number}> = ({names, o = 1}) => {
   const {u, v} = useLayout();
   const cr = Array.from(new Set(names.map(photoFor).filter(Boolean).map((k) => A[k as string].credit).filter(Boolean)));
   if (!cr.length) return null;
@@ -128,7 +128,7 @@ export const Bg: React.FC<{bg: any; f: number; dur: number}> = ({bg, f, dur}) =>
 };
 
 // ---------- scenes ----------
-const Stage: React.FC<{children: React.ReactNode; pad?: number}> = ({children, pad}) => {
+export const Stage: React.FC<{children: React.ReactNode; pad?: number}> = ({children, pad}) => {
   const {u, v} = useLayout();
   return <AbsoluteFill style={{padding: `${(v ? 230 : 110) * u}px ${(pad ?? (v ? 60 : 120)) * u}px ${(v ? 330 : 150) * u}px`, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>{children}</AbsoluteFill>;
 };
@@ -176,10 +176,10 @@ export const TitleCard: React.FC<{c: Ctx}> = ({c}) => {
   const {u, v} = useLayout();
   const o = appear(c.f, 4, 26), o2 = appear(c.f, 30, 26), out = interpolate(c.f, [c.dur - 14, c.dur], [1, 0], clamp);
   return <AbsoluteFill style={{display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column', opacity: out}}>
-    <div style={{fontFamily: MONO, fontSize: 24 * u, letterSpacing: 10 * u, color: C.gold, opacity: o2}}>AN INVESTIGATION</div>
+    <div style={{fontFamily: MONO, fontSize: 24 * u, letterSpacing: 10 * u, color: C.gold, opacity: o2}}>{c.spec.kicker ?? 'AN INVESTIGATION'}</div>
     <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: (v ? 140 : 168) * u, lineHeight: 1, color: C.cream, marginTop: 30 * u, textAlign: 'center', opacity: o, letterSpacing: interpolate(o, [0, 1], [18, -2]) * u}}>
-      Who Is{v ? <br /> : ' '}World Rugby?</div>
-    <div style={{fontFamily: SERIF, fontStyle: 'italic', fontSize: (v ? 46 : 46) * u, color: C.mute, marginTop: 30 * u, opacity: o2, textAlign: 'center'}}>The people, power and money behind the game</div>
+      {c.spec.t ? c.spec.t : <>Who Is{v ? <br /> : ' '}World Rugby?</>}</div>
+    <div style={{fontFamily: SERIF, fontStyle: 'italic', fontSize: (v ? 46 : 46) * u, color: C.mute, marginTop: 30 * u, opacity: o2, textAlign: 'center'}}>{c.spec.sub ?? 'The people, power and money behind the game'}</div>
   </AbsoluteFill>;
 };
 
@@ -194,14 +194,14 @@ const Chapter: React.FC<{c: Ctx}> = ({c}) => {
   </AbsoluteFill>;
 };
 
-const Words: React.FC<{c: Ctx}> = ({c}) => {
+export const Words: React.FC<{c: Ctx}> = ({c}) => {
   const {u, v} = useLayout();
   const s = c.spec;
   return <Stage>
     {s.kicker && <Kicker t={s.kicker} o={appear(c.f, 0)} />}
     <div style={{marginTop: 34 * u}}>
       {s.lines.map(([t, tone, size]: [string, string, number], i: number) => {
-        const p = prog(c, i, 20);
+        const p = c.steps.length >= i ? prog(c, i, 20) : appear(c.f, i * 14, 20);
         return <div key={i} style={{fontFamily: SERIF, fontWeight: 600, fontSize: size * u * (v ? 0.92 : 1), lineHeight: 1.12, color: (C as any)[tone] ?? C.cream, opacity: p,
           transform: `translateX(${(1 - p) * -40 * u}px)`, marginBottom: 18 * u}}>{t}</div>;
       })}
@@ -209,7 +209,7 @@ const Words: React.FC<{c: Ctx}> = ({c}) => {
   </Stage>;
 };
 
-const Quote: React.FC<{c: Ctx}> = ({c}) => {
+export const Quote: React.FC<{c: Ctx}> = ({c}) => {
   const {u, v} = useLayout();
   const s = c.spec, o = appear(c.f, 0, 22);
   const words = s.q.split(' ');
@@ -795,7 +795,7 @@ const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
 };
 
 // ---------- the film ----------
-export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]; chapterBar?: boolean}> = ({tl, captions, credits, chapterBar = true}) => {
+export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]; chapterBar?: boolean; extra?: Record<string, React.FC<{c: Ctx}>>; series?: string}> = ({tl, captions, credits, chapterBar = true, extra, series = 'WHO IS WORLD RUGBY?'}) => {
   const f = useCurrentFrame();
   const {u, v} = useLayout();
   const fps = tl.fps;
@@ -804,7 +804,7 @@ export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]
   const sc = tl.scenes[idx < 0 ? tl.scenes.length - 1 : idx];
   const start = Math.round(sc.start * fps), end = Math.round(sc.end * fps);
   const c: Ctx = {f: f - start, fps, dur: end - start, steps: sc.steps.map((s) => Math.round((s - sc.start) * fps)), spec: sc.spec};
-  const Comp = sc.spec.scene === 'end' ? null : REG[sc.spec.scene];
+  const Comp = sc.spec.scene === 'end' ? null : (extra?.[sc.spec.scene] ?? REG[sc.spec.scene]);
   const fadeIn = interpolate(f - start, [0, 10], [0, 1], clamp), fadeOut = interpolate(f, [end - 8, end], [1, 0], clamp);
   const chap = [...tl.chapters].reverse().find((ch) => t >= ch[0]);
   const showSrc = sc.spec.src && !['stats'].includes(sc.spec.scene);
@@ -816,7 +816,7 @@ export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]
       {showSrc && <SourceLabel t={sc.spec.src} o={appear(c.f, 8, 20)} />}
     </AbsoluteFill>
     {chapterBar && chap && !['chapter', 'title', 'end'].includes(sc.spec.scene) && <div style={{position: 'absolute', top: (v ? 120 : 44) * u, left: (v ? 60 : 96) * u, fontFamily: MONO, fontSize: (v ? 22 : 17) * u, letterSpacing: 4 * u, color: C.dim}}>
-      WHO IS WORLD RUGBY? · {chap[1].toUpperCase()}</div>}
+      {series} · {chap[1].toUpperCase()}</div>}
     {captions && <Captions tl={tl} />}
   </AbsoluteFill>;
 };

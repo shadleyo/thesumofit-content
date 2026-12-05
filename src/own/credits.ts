@@ -1,0 +1,15 @@
+// Filled from the asset manifests at the end of production (see /home/claude/wo-doc).
+export const CREDITS = [
+  '#WHO OWNS RUGBY?', 'The investors, the loans and the price fans pay', '',
+  '#NARRATION', 'Narration generated with ElevenLabs · voice: George', 'The narration is AI-generated', '',
+  '#MUSIC AND SOUND', 'Original score and sound effects generated with ElevenLabs', '',
+  '#GRAPHICS', 'Original motion graphics', 'Map data: Natural Earth, via world-atlas (ISC licence)', 'Typefaces: Fraunces, Inter, IBM Plex Mono (SIL Open Font Licence)', '',
+  '#PRIMARY SOURCES', 'CVC Capital Partners releases', 'Competition and Markets Authority, CVC / Six Nations decision, 14 Jul 2021', 'Cour des comptes, Fédération française de rugby 2018-2024, Feb 2026',
+  'RFU, Scottish Rugby and WRU annual reports', 'Rugby Australia annual report 2023', 'New Zealand Rugby / Silver Lake releases', 'House of Commons DCMS Committee, Jan 2023', '',
+  '#REPORTING', 'Daily Maverick · NZ Herald · 1News · RNZ · The Roar · Irish Times / Financial Times', 'Irish Examiner · The Scotsman · Sky Sports · ITV News · SportsPro · Sportcal',
+  'Nation.Cymru · City AM · ESPN · PINA · Calcio e Finanza · Leonard Curtis / Loughborough University', 'Full source list with links in the description', '',
+  '#PICTURES', "Photo · Biglo · CC BY-SA 3.0 · Wikimedia Commons", "Photo · Hpeterswald · CC BY-SA 4.0 · Wikimedia Commons", "Footage · Polygoon Hollands Nieuws / Beeld en Geluid, 1938 · Public domain · Wikimedia Commons", "Footage · Squirrel_photos / Pixabay", "Footage · Natures_Embrace / Pixabay", "Footage · Touam (Hervé Agnoux) · CC BY-SA 4.0 · Wikimedia Commons", "Footage · borystr74 / Pixabay", "Footage · Strainu · CC BY-SA 3.0 · Wikimedia Commons", "Footage · Sarah Bennett · CC BY 3.0 · Wikimedia Commons", "Footage · DRONESTOCKCLIPS / Pixabay", "Footage · Yago_Trillo / Pixabay", "Footage · Benoît Prieur · CC0 · Wikimedia Commons", "Footage · Superchilum · CC BY-SA 4.0 · Wikimedia Commons", "Footage · Superchilum · CC BY-SA 4.0 · Wikimedia Commons", "Footage · NaBUru38 · CC BY-SA 4.0 · Wikimedia Commons", "Footage · Vishart35 / Pixabay", "Footage · MagicTV / Pixabay", "Footage · Benoît Prieur · CC0 · Wikimedia Commons", "Photo · Kiwi Flickr · CC BY 2.0 · Wikimedia Commons", "Photo · Leglo09 · CC BY-SA 2.0 · Wikimedia Commons", "Photo · Akonnchiroll · CC BY 4.0 · Wikimedia Commons", "Photo · Vclaw · CC BY-SA 3.0 · Wikimedia Commons", "Photo · galkiux · Public domain · Wikimedia Commons", "Photo · Dominic Nelson · CC BY-SA 4.0 · Wikimedia Commons", "Photo · brewbooks (cropped by Blackcat) · CC BY-SA 2.0 · Wikimedia Commons", 'Footage marked illustrative does not show the people or events described', 'Photos may be cropped', '',
+  '#RIGHT OF REPLY', 'Questions have been prepared for CVC, Six Nations Rugby,', 'the unions, NZR and SA Rugby. They had not been sent when this cut was made.', '',
+  '#A NOTE', 'Figures are shown as published, with their period and currency.', 'Logos are trademarks of their owners. The Sum of It is not affiliated with', 'any union, league or investor named in this film.', '',
+  '#THE SUM OF IT', 'December 2026',
+];
