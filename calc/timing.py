@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"GyokeresAdmitted": [
+  ("var got it",         ["var got", "thats the", "but the score", "heres how"]),
+  ("arsenal against",    ["arsenal against", "two all josko", "heads for goal", "the ball hits"]),
+  ("referee john",       ["referee john", "var darren", "and backs", "brooks never"]),
+  ("this week pro",      ["this week", "their verdict", "var should", "brooks should"]),
+  ("but the letter",     ["but the letter", "handball is", "one report adds", "so no apology"]),
+  ("enzo maresca",       ["enzo maresca", "they recognised", "no more than", "he wants"]),
+  ("now the numbers",    ["now the numbers", "the draw left", "a city win", "but a review", "a penalty isnt"]),
+  ("one header one",     ["one header", "one screen", "zero points", "penalty or not", "you be the", "follow for"]),
+],
 "WirtzTouchline": [
   ("no camera angle",    ["no camera", "so the goal"]),
   ("liverpool against",  ["liverpool against", "dominik", "touchline", "or does he", "sunderland say it"]),
