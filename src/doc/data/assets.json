@@ -284,5 +284,43 @@
  "p_durban": {
   "file": "own/img/p_durban.jpg",
   "credit": "Photo: Financial Times · CC BY 2.0 · Wikimedia Commons"
+ },
+ "p_refpen": {
+  "file": "gb/img/p_refpen.jpg",
+  "credit": "Photo: OnTask · CC BY-SA 2.0 · Wikimedia Commons"
+ },
+ "p_card": {
+  "file": "gb/img/p_card.jpg",
+  "credit": "Photo: David Molloy Photography · CC BY 2.0 · Wikimedia Commons"
+ },
+ "p_word": {
+  "file": "gb/img/p_word.jpg",
+  "credit": "Photo: Peter Evans · CC BY-SA 2.0 · Wikimedia Commons"
+ },
+ "p_touch": {
+  "file": "gb/img/p_touch.jpg",
+  "credit": "Photo: OnTask · CC BY 2.0 · Wikimedia Commons"
+ },
+ "p_scrumsig": {
+  "file": "gb/img/p_scrumsig.jpg",
+  "credit": "Photo: Henning Schlottmann · CC BY-SA 4.0 · Wikimedia Commons"
+ },
+ "v_monitors": {
+  "file": "gb/vid/v_monitors.mp4",
+  "credit": "Footage: 1tamara2 / Pixabay",
+  "video": true,
+  "duration": 20.0
+ },
+ "v_control": {
+  "file": "gb/vid/v_control.mp4",
+  "credit": "Footage: thekreativecompany / Pixabay",
+  "video": true,
+  "duration": 6
+ },
+ "v_stopwatch": {
+  "file": "gb/vid/v_stopwatch.mp4",
+  "credit": "Footage: mootlak / Pixabay",
+  "video": true,
+  "duration": 20.0
  }
 }
