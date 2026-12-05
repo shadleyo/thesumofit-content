@@ -617,5 +617,13 @@
     "format": "tactic board #22 (board.tsx, football-touchline pitch)",
     "sources": "ESPN, Goal, GiveMeSport, Football Insider, Dave, IFAB Law 9 (cross-verified: 2-1, Wirtz 9', Isidor 33', Barcola 90+5', goal given, VAR no conclusive evidence, Sunderland 9 points). In/out disputed (Sunderland: out; VAR: inconclusive). Webb admission: Sunderland's account, one report (Goal), no public PGMOL statement. Le Bris quote: one report (GiveMeSport). Positions illustrative.",
     "metadata": "metadata/WirtzTouchline.json"
+  },
+  "GyokeresAdmitted": {
+    "youtube": null,
+    "status": "built 2026-12-05, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as WirtzTouchline and earlier. Metadata ready in metadata/GyokeresAdmitted.json; re-render with ./render-sum.sh GyokeresAdmitted. Supersedes the unpublished GyokeresTuckedIn (same incident, now with Pro Ref's admission).",
+    "title": "Pro Ref admits VAR got Gyökeres handball wrong. Why it's still 2-2",
+    "sources": "AP, Sky Sports, ESPN (via SportsView), The Telegraph, The Mirror (cross-verified: Pro Ref letter to City says VAR should have recommended an on-field review, decision subjective, no penalty verdict, no apology; Maresca quote; 6-point gap after the draw, 3 had City won). Letter itself not published. 'Not an error of process': one report (Sky Sports). Minute 96' vs 97' differs. Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board"
   }
 }
