@@ -228,7 +228,7 @@ export const Nation: React.FC<{c: Ctx}> = ({c}) => {
     <Stage>
       <div style={{width: 120 * u * o, height: 10 * u, background: s.col}} />
       <div style={{fontFamily: MONO, fontSize: 30 * u, letterSpacing: 8 * u, color: C.cream, marginTop: 24 * u, opacity: o}}>{s.nation.toUpperCase()}</div>
-      <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: (v ? 190 : 220) * u, color: C.cream, lineHeight: 1, marginTop: 20 * u, opacity: appear(c.f, 8, 20), transform: `translateX(${(1 - appear(c.f, 8, 20)) * -40 * u}px)`}}>{s.big}</div>
+      <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: (v ? 190 : 220) * u * Math.min(1, 7.5 / s.big.length), color: C.cream, lineHeight: 1, marginTop: 20 * u, whiteSpace: 'nowrap', opacity: appear(c.f, 8, 20), transform: `translateX(${(1 - appear(c.f, 8, 20)) * -40 * u}px)`}}>{s.big}</div>
       <div style={{fontFamily: SANS, fontSize: (v ? 36 : 38) * u, color: C.cream, marginTop: 24 * u, maxWidth: 1100 * u, lineHeight: 1.35, opacity: appear(c.f, 18, 20)}}>{s.line}</div>
     </Stage>
     <Credit k={s.img || s.vid} />
