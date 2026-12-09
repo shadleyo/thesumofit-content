@@ -635,5 +635,15 @@
     "sources": "Sky Sports, Goal, Sports Mole, Football London, SI, Britbrief, Premier League Match Centre (cross-verified: 3-0, both no-penalty calls checked and confirmed by VAR, Match Centre/VAR wording, Kerkez 23', Alonso 'I saw the handball', Chelsea 6th three points behind Liverpool). Van Dijk minute 2' vs 3' differs; Kerkez arm contact disputed; Hackett penalty verdict is one report (Football Insider). Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #24 (board.tsx, football-box pitch, two incidents)"
+  },
+  "NorrisPenalty": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-09, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as ChelseaDenied and earlier. Metadata ready in metadata/NorrisPenalty.json; re-render with ./render-sum.sh NorrisPenalty. Topical: McLaren's right of review was pending at build time; if it is decided before publishing, the 'PENDING' beat needs updating.",
+    "title": "Norris's 5-second penalty: two points, one place, millions",
+    "sources": "Formula1.com, Sky Sports, ESPN, RacingNews365, Racer, TSN, crash.net, GPFans, GPblog (cross-verified: lap 57 of 58, Turn 6, axle-ahead-of-mirror ruling, 1.1s to 0.3s over seven corners, 'should generally concede', 5s mitigated, P4 to P5, level before race, 485-484, right of review lodged 8 Dec, pending). Prize money differs: ~$9m (ESPN, TSN), ~$10m (Sky), ~$11m (GPFans). Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #25 (board.tsx, track pitch)"
   }
 }
