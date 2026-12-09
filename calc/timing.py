@@ -6,6 +6,18 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"NorrisPenalty": [
+  ("two points one",     ["two points", "one place", "and millions", "heres how"]),
+  ("abu dhabi the",      ["abu dhabi", "lap fifty-seven", "george russell", "into turn"]),
+  ("the stewards say",   ["the stewards say", "front axle", "a legitimate"]),
+  ("norris goes off",    ["norris goes off", "he rejoins", "his team"]),
+  ("over the next",      ["over the next", "the gap falls", "russell passes"]),
+  ("the stewards a",     ["the stewards a", "should generally", "five seconds", "norris drops"]),
+  ("now the numbers",    ["now the numbers", "on the road", "the penalty cost", "red bull take", "four eighty-five"]),
+  ("third is worth",     ["third is worth", "reports differ", "nine ten"]),
+  ("mclaren have asked", ["mclaren have", "thats still"]),
+  ("one corner two",     ["one corner", "two points", "right call", "you be the", "follow for"]),
+],
 "ChelseaDenied": [
   ("two penalty shouts", ["two penalty", "zero penalties", "and chelsea", "heres how"]),
   ("chelsea against",    ["chelsea against", "inside the first", "danny welbeck", "and goes down"]),
