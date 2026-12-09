@@ -795,7 +795,7 @@ const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
 };
 
 // ---------- the film ----------
-export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]; chapterBar?: boolean; extra?: Record<string, React.FC<{c: Ctx}>>; series?: string}> = ({tl, captions, credits, chapterBar = true, extra, series = 'WHO IS WORLD RUGBY?'}) => {
+export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]; chapterBar?: boolean; extra?: Record<string, React.FC<{c: Ctx}>>; series?: string; tint?: React.ReactNode; noBar?: string[]}> = ({tl, captions, credits, chapterBar = true, extra, series = 'WHO IS WORLD RUGBY?', tint, noBar = []}) => {
   const f = useCurrentFrame();
   const {u, v} = useLayout();
   const fps = tl.fps;
@@ -810,12 +810,13 @@ export const Film: React.FC<{tl: Timeline; captions?: boolean; credits: string[]
   const showSrc = sc.spec.src && !['stats'].includes(sc.spec.scene);
   return <AbsoluteFill style={{background: C.bg}}>
     <Backdrop />
+    {tint}
     {sc.spec.bg && <AbsoluteFill style={{opacity: Math.min(fadeIn, fadeOut)}}><Bg bg={sc.spec.bg} f={f - start} dur={end - start} /></AbsoluteFill>}
     <AbsoluteFill style={{opacity: Math.min(fadeIn, fadeOut)}}>
       {Comp ? <Comp c={c} /> : <EndCredits c={c} credits={credits} />}
       {showSrc && <SourceLabel t={sc.spec.src} o={appear(c.f, 8, 20)} />}
     </AbsoluteFill>
-    {chapterBar && chap && !['chapter', 'title', 'end'].includes(sc.spec.scene) && <div style={{position: 'absolute', top: (v ? 120 : 44) * u, left: (v ? 60 : 96) * u, fontFamily: MONO, fontSize: (v ? 22 : 17) * u, letterSpacing: 4 * u, color: C.dim}}>
+    {chapterBar && chap && !['chapter', 'title', 'end', ...noBar].includes(sc.spec.scene) && <div style={{position: 'absolute', top: (v ? 120 : 44) * u, left: (v ? 60 : 96) * u, fontFamily: MONO, fontSize: (v ? 22 : 17) * u, letterSpacing: 4 * u, color: C.dim}}>
       {series} · {chap[1].toUpperCase()}</div>}
     {captions && <Captions tl={tl} />}
   </AbsoluteFill>;
