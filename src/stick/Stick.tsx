@@ -75,13 +75,11 @@ const Slam: React.FC<{c: Ctx}> = ({c}) => {
   const hit = 14;
   const pIn = appear(c.f, 0, 16);
   const w = interpolate(c.f, [4, hit], [0, 1], clamp);
-  const scale = interpolate(w, [0, 1], [1.9, 1]);
-  const shake = c.f > hit && c.f < hit + 18 ? Math.sin(c.f * 2.7) * (hit + 18 - c.f) * 0.9 * u : 0;
-  const flash = interpolate(c.f, [hit, hit + 10], [0.35, 0], clamp);
+  const scale = interpolate(w, [0, 1], [1.35, 1]);
   const chip = c.steps.length ? prog(c, 1, 16) : appear(c.f, 30, 16);
   const sign = interpolate(c.f, [hit + 4, hit + 16], [0, 1], clamp);
-  return <AbsoluteFill style={{transform: `translateX(${shake}px)`}}>
-    <AbsoluteFill style={{background: `radial-gradient(ellipse at 28% 50%, ${G.green} 0%, ${G.deep} 55%, #030805 100%)`, opacity: pIn * 0.92}} />
+  return <AbsoluteFill>
+    <AbsoluteFill style={{background: `radial-gradient(ellipse at 28% 50%, ${G.green} 0%, ${G.deep} 55%, #030805 100%)`, opacity: 0.92}} />
     <div style={{position: 'absolute', left: W * 0.08, top: 0, bottom: 0, width: W * 0.36, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
       <div style={{position: 'relative', opacity: pIn, transform: `scale(${0.9 + 0.1 * pIn})`}}>
         {s.photo ? <Portrait name={s.photo} size={500 * u} ring={G.gold} /> : null}
@@ -94,7 +92,6 @@ const Slam: React.FC<{c: Ctx}> = ({c}) => {
       <div style={{marginTop: 10 * u}}><Chip t={s.chip} tone={s.chipTone ?? 'gold'} size={72 * u} o={chip} /></div>
       <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 42 * u, color: G.white, marginTop: 34 * u, opacity: chip}}>{s.who}</div>
     </div>
-    <AbsoluteFill style={{background: '#fff', opacity: flash}} />
     {s.photo === 'Rassie Erasmus' && <div style={{position: 'absolute', left: 96 * u, bottom: 40 * u, fontFamily: MONO, fontSize: 14 * u, color: C.dim}}>{A[PHOTO['Rassie Erasmus']]?.credit}</div>}
   </AbsoluteFill>;
 };
