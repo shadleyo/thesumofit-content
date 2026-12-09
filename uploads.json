@@ -507,7 +507,7 @@
     "sources": "NL Times, TuFutbolero/Mundo Deportivo, Goal, beIN SPORTS, 101 Great Goals, LaLiga match centre, IFAB VAR protocol (cross-verified foul on Mijnans, VAR on-field review, booking, Perišić 32', 0-1 HT, 5-1). Archivo VAR's backing is single-sourced via Goal and labelled as one account; award minute 28'-30' shown as disputed. Positions illustrative."
   },
   "GyokeresHandball": {
-    "status": "built 2026-11-26, NOT published: scheduled cloud run had no browser (Chrome tools unavailable). Windsor.ai YouTube upload_video is connected to The Sum of It (UCLoGSs8IWyo6DT0hv8HVlLQ) but needs a public video URL, and this session can't create GitHub releases to host one.",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/GyokeresHandball-post.md. NOT yet published (no YouTube/TikTok record). Earlier: built 2026-11-26, NOT published: scheduled cloud run had no browser (Chrome tools unavailable). Windsor.ai YouTube upload_video is connected to The Sum of It (UCLoGSs8IWyo6DT0hv8HVlLQ) but needs a public video URL, and this session can't create GitHub releases to host one.",
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
@@ -518,7 +518,7 @@
     "metadata": "metadata/GyokeresHandball.json"
   },
   "DorguKeeper": {
-    "status": "built 2026-11-27, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball. Rendered mp4 + thumbnail staged; metadata ready.",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/DorguKeeper-post.md. NOT yet published (no YouTube/TikTok record). Earlier: built 2026-11-27, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball. Rendered mp4 + thumbnail staged; metadata ready.",
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
@@ -529,7 +529,7 @@
     "metadata": "metadata/DorguKeeper.json"
   },
   "OpendaPenalty": {
-    "status": "built 2026-11-28, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball and DorguKeeper. Rendered mp4 + thumbnail staged; metadata ready.",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/OpendaPenalty-post.md. NOT yet published (no YouTube/TikTok record). Earlier: built 2026-11-28, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball and DorguKeeper. Rendered mp4 + thumbnail staged; metadata ready.",
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
@@ -573,7 +573,7 @@
     "metadata": "metadata/DupontTears.json"
   },
   "GyokeresTuckedIn": {
-    "status": "built 2026-11-30, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper and OpendaPenalty. Metadata ready; the rendered mp4 lived only in this run's container (re-render with ./render-sum.sh GyokeresTuckedIn).",
+    "status": "SUPERSEDED by GyokeresAdmitted (same incident) - not to be posted. Earlier: built 2026-11-30, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper and OpendaPenalty. Metadata ready; the rendered mp4 lived only in this run's container (re-render with ./render-sum.sh GyokeresTuckedIn).",
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
@@ -587,7 +587,7 @@
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
-    "status": "built 2026-12-02, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper, OpendaPenalty and GyokeresTuckedIn. Metadata ready in metadata/BellinghamSim.json; re-render with ./render-sum.sh BellinghamSim.",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/BellinghamSim-post.md. NOT yet published (no YouTube/TikTok record). Earlier: built 2026-12-02, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as GyokeresHandball, DorguKeeper, OpendaPenalty and GyokeresTuckedIn. Metadata ready in metadata/BellinghamSim.json; re-render with ./render-sum.sh BellinghamSim.",
     "sources": "ESPN, beIN, SuperSport, Futbol Chronicle and OneFootball (Yahoo), Madrid Universal (Yahoo), AfricaSoccer, YSScores, Goal, K24, 101 Great Goals, realmadrid.com, GSFN (Yahoo), IFAB Law 12. Cross-verified: 1-2, penalty given 86' and cancelled after monitor review, second yellow for simulation 88', referee Soto Grado, VAR Figueroa Vázquez, released audio lines, Madrid's one-angle complaint, Mourinho quotes, ten-match run ended. Disputed: contact (officials vs Bellingham/Mourinho), Alavés player identity (Valentini vs Rebbach). Appeal dismissed: one report (COPE via GSFN). Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board"
@@ -611,7 +611,7 @@
     "format": "short"
   },
   "WirtzTouchline": {
-    "status": "rendered, not published (4 Dec scheduled run had no browser access)",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/WirtzTouchline-post.md. NOT yet published (no YouTube/TikTok record). Earlier: rendered, not published (4 Dec scheduled run had no browser access)",
     "title": "Wirtz's goal vs Sunderland: was the ball already out?",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #22 (board.tsx, football-touchline pitch)",
@@ -620,7 +620,7 @@
   },
   "GyokeresAdmitted": {
     "youtube": null,
-    "status": "built 2026-12-05, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as WirtzTouchline and earlier. Metadata ready in metadata/GyokeresAdmitted.json; re-render with ./render-sum.sh GyokeresAdmitted. Supersedes the unpublished GyokeresTuckedIn (same incident, now with Pro Ref's admission).",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/GyokeresAdmitted-post.md. NOT yet published (no YouTube/TikTok record). Earlier: built 2026-12-05, NOT published: scheduled cloud run had no browser (Chrome tools unavailable), same as WirtzTouchline and earlier. Metadata ready in metadata/GyokeresAdmitted.json; re-render with ./render-sum.sh GyokeresAdmitted. Supersedes the unpublished GyokeresTuckedIn (same incident, now with Pro Ref's admission).",
     "title": "Pro Ref admits VAR got Gyökeres handball wrong. Why it's still 2-2",
     "sources": "AP, Sky Sports, ESPN (via SportsView), The Telegraph, The Mirror (cross-verified: Pro Ref letter to City says VAR should have recommended an on-field review, decision subjective, no penalty verdict, no apology; Maresca quote; 6-point gap after the draw, 3 had City won). Letter itself not published. 'Not an error of process': one report (Sky Sports). Minute 96' vs 97' differs. Positions illustrative.",
     "playlist": "Sport, by the numbers",
@@ -630,7 +630,7 @@
     "youtube": null,
     "youtube_published": null,
     "tiktok_published": null,
-    "status": "built 2026-12-08 (voiced after Shadley raised the ElevenLabs key quota), NOT published: cloud session has no browser (Chrome tools unavailable). Metadata ready in metadata/ChelseaDenied.json; re-render with ./render-sum.sh ChelseaDenied.",
+    "status": "re-voiced and re-rendered 2026-12-09 for manual posting; posting prompt in metadata/ChelseaDenied-post.md. NOT yet published (no YouTube/TikTok record). Earlier: built 2026-12-08 (voiced after Shadley raised the ElevenLabs key quota), NOT published: cloud session has no browser (Chrome tools unavailable). Metadata ready in metadata/ChelseaDenied.json; re-render with ./render-sum.sh ChelseaDenied.",
     "title": "Chelsea denied two penalties v Liverpool: right calls?",
     "sources": "Sky Sports, Goal, Sports Mole, Football London, SI, Britbrief, Premier League Match Centre (cross-verified: 3-0, both no-penalty calls checked and confirmed by VAR, Match Centre/VAR wording, Kerkez 23', Alonso 'I saw the handball', Chelsea 6th three points behind Liverpool). Van Dijk minute 2' vs 3' differs; Kerkez arm contact disputed; Hackett penalty verdict is one report (Football Insider). Positions illustrative.",
     "playlist": "Sport, by the numbers",
