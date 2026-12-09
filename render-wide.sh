@@ -8,7 +8,7 @@ for i in $(seq 0 $((PARTS-1))); do
   A=$((i*STEP)); B=$(( (i+1)*STEP - 1 )); [ $B -ge $TOTAL ] && B=$((TOTAL-1))
   F=out/wide/$ID-p$i.mp4
   if [ ! -s $F ]; then
-    npx remotion render src/index.ts Wide-$ID out/wide/$ID-p$i.tmp.mp4 --frames=$A-$B --muted --browser-executable=/tmp/chromium --concurrency=2 --crf=18 >/dev/null 2>&1 && mv out/wide/$ID-p$i.tmp.mp4 $F || { echo "FAILED part $i"; exit 1; }
+    npx remotion render src/index.ts Wide-$ID out/wide/$ID-p$i.tmp.mp4 --frames=$A-$B --muted --browser-executable=/tmp/chromium --concurrency=1 --crf=18 >/dev/null 2>&1 && mv out/wide/$ID-p$i.tmp.mp4 $F || { echo "FAILED part $i"; exit 1; }
   fi
   echo "file '$(pwd)/$F'" >> out/wide/list.txt; echo "part $i done ($A-$B)"
 done
