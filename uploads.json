@@ -645,5 +645,15 @@
     "sources": "Formula1.com, Sky Sports, ESPN, RacingNews365, Racer, TSN, crash.net, GPFans, GPblog (cross-verified: lap 57 of 58, Turn 6, axle-ahead-of-mirror ruling, 1.1s to 0.3s over seven corners, 'should generally concede', 5s mitigated, P4 to P5, level before race, 485-484, right of review lodged 8 Dec, pending). Prize money differs: ~$9m (ESPN, TSN), ~$10m (Sky), ~$11m (GPFans). Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #25 (board.tsx, track pitch)"
+  },
+  "SuarezScreen": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-10, NOT published (no browser this run); posting prompt in metadata/SuarezScreen-post.md. Metadata in metadata/SuarezScreen.json; re-render with ./render-sum.sh SuarezScreen. '8th, provisional' is Sporting's position after Tuesday's MD6 games.",
+    "title": "Suárez down, VAR screen, no penalty: ball first, or penalty?",
+    "sources": "Record, A Bola, Football Italia, Sportingpedia, ziare.com, Rádio Comercial, Sport TV, Pollar (cross-verified: 0-0, Suárez down after Hermoso challenge, Kovács on-field review, no penalty, ball-first reasoning, Malen and Suárez goals offside, Sporting 11 pts 8th provisional, Barcelona (H)/Man City (A) left). UEFA 'No 22 played the ball' wording via Record only, translated. Minute 36' vs 38' differs; ball first vs penalty disputed (UEFA/referee vs A Bola analyst Henriques, Fonseca). Position provisional after Tuesday. Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #26 (board.tsx, football-box pitch)"
   }
 }
