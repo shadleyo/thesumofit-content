@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"SuarezScreen": [
+  ("one screen one",     ["one screen", "one touch", "zero penalties", "heres how"]),
+  ("roma against",       ["roma against", "thirty-six minutes", "sporting break", "runs at", "and goes down"]),
+  ("referee",            ["referee", "var sends", "he watches", "no penalty"]),
+  ("uefas explanation",  ["uefas explanation", "number twenty-two", "played the ball"]),
+  ("not everyone",       ["not everyone", "a bolas", "pedro henriques", "sporting coach", "some things"]),
+  ("then both sides",    ["then both", "malen for", "after the hour", "both offside"]),
+  ("now the numbers",    ["now the numbers", "nil-nil", "sporting reach", "eighth for now", "the top eight", "ninth to"]),
+  ("a scored penalty",   ["a scored", "three points", "thirteen not", "two games left"]),
+  ("one challenge",      ["one challenge", "one screen", "zero penalties", "ball first", "you be the", "follow for"]),
+],
 "NorrisPenalty": [
   ("two points one",     ["two points", "one place", "and millions", "heres how"]),
   ("abu dhabi the",      ["abu dhabi", "lap fifty-seven", "george russell", "into turn"]),
