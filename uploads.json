@@ -655,5 +655,33 @@
     "sources": "Record, A Bola, Football Italia, Sportingpedia, ziare.com, Rádio Comercial, Sport TV, Pollar (cross-verified: 0-0, Suárez down after Hermoso challenge, Kovács on-field review, no penalty, ball-first reasoning, Malen and Suárez goals offside, Sporting 11 pts 8th provisional, Barcelona (H)/Man City (A) left). UEFA 'No 22 played the ball' wording via Record only, translated. Minute 36' vs 38' differs; ball first vs penalty disputed (UEFA/referee vs A Bola analyst Henriques, Fonseca). Position provisional after Tuesday. Positions illustrative.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #26 (board.tsx, football-box pitch)"
+  },
+  "HumeByline": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-11, NOT published (no browser this run); posting prompt in metadata/HumeByline-post.md",
+    "title": "Was the ball already out? The VAR call that won the Tyne-Wear derby",
+    "tiktok_caption": "Zero camera angles proved it was out. So the penalty stood. Newcastle 0-1 Sunderland. In, or out? #premierleague #nufc #safc #var #thesumofit",
+    "tags": [
+      "Newcastle vs Sunderland",
+      "Newcastle 0-1 Sunderland",
+      "Tyne-Wear derby",
+      "Trai Hume penalty",
+      "Amar Dedic",
+      "Wilson Isidor",
+      "Paul Tierney",
+      "VAR",
+      "ball out of play",
+      "Law 9",
+      "Premier League VAR",
+      "Premier League 2026",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "Sky Sports, NBC Sports, PL Match Centre via The Mag/Yahoo, nacionale, Particle, The Ref's Verdict (cross-verified: 0-1, 45+4 incident, on-field no penalty overturned after VAR review, penalty + yellow, Tierney/Howard, Danso cross from right byline, VAR 'no conclusive evidence' wording, Hume 45+5, Dedic 2nd yellow 45+7, Opta first sub sent off in PL first half, 69% possession, 16 corners, Sunderland 12 pts 18th above Man Utd). Ball in/out DISPUTED: Jaissle 'out or not 100% clear' (Sky only), The Mag's Dixon 'clearly out' vs Gallagher/Sky Ref Watch 'overhanging' (via Sunderland Echo, The Mag). What-if arithmetic only. Positions illustrative.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #27 (board.tsx, football-box pitch)",
+    "metadata": "metadata/HumeByline.json"
   }
 }
