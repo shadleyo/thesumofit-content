@@ -6,6 +6,18 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"HumeByline": [
+  ("zero camera angles", ["zero camera", "so the penalty", "and this time"]),
+  ("newcastle against",  ["newcastle against", "first-half stoppage", "kevin danso", "was the ball"]),
+  ("in the box",         ["in the box", "isidor goes", "referee paul", "no penalty"]),
+  ("var sends",          ["var sends", "he gives", "a yellow", "on the byline", "no conclusive"]),
+  ("under law nine",     ["under law", "former referee", "its overhanging", "newcastle boss", "the ball was out", "or it was"]),
+  ("trai hume",          ["trai hume", "one-nil", "then dedics", "opta"]),
+  ("now the numbers",    ["now the numbers", "sixty-nine per", "sixteen corners", "no goal", "sunderland twelve", "eighteenth", "above manchester"]),
+  ("no penalty with",    ["no penalty with", "nil-nil", "ten points", "below united"]),
+  ("four days",          ["four days", "the same law", "wirtzs goal", "same words"]),
+  ("one byline",         ["one byline", "zero conclusive", "in or out", "you be the", "follow for"]),
+],
 "SuarezScreen": [
   ("one screen one",     ["one screen", "one touch", "zero penalties", "heres how"]),
   ("roma against",       ["roma against", "thirty-six minutes", "sporting break", "runs at", "and goes down"]),
