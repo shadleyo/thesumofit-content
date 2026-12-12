@@ -683,5 +683,15 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #27 (board.tsx, football-box pitch)",
     "metadata": "metadata/HumeByline.json"
+  },
+  "MartinezPenalty": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "researched, scripted and built (recipe + timing plan) 2026-12-12, NOT VOICED, NOT RENDERED, NOT published: ElevenLabs returned 401 payment_issue (subscription past due) on both the API key and the connector; no browser this run either. To finish: python3 calc/voice.py MartinezPenalty onwK4e9ZLuTAKqWW03F9 -> python3 calc/timing.py MartinezPenalty -> register martinezPenalty in src/Root.tsx -> ./render-sum.sh MartinezPenalty -> QA. Posting prompt in metadata/MartinezPenalty-post.md.",
+    "format": "tactic board #28 (board.tsx, football-box pitch)",
+    "title": "Hand on the ball first, still a penalty? Dortmund v Inter, by the numbers",
+    "playlist": "Sport, by the numbers",
+    "sources": "Goal, Football Italia via Yahoo, Particle, italien.news, dongqiudi, OneFootball via Yahoo, nigfooty (pre-match table) — cross-verified: 2-1, Dimarco 44', keeper hand on ball first then collision, Oliver on-field penalty, VAR upheld, Guirassy pen, Beier stoppage-time winner, BVB 13 pts 6th, Inter 9. Minute DISPUTED (60' vs 63'). Kobel quote ONE OUTLET (Goal). What-if arithmetic only. Positions illustrative."
   }
 }

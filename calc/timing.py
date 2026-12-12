@@ -6,6 +6,19 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"MartinezPenalty": [
+  ("one hand on",        ["one hand", "then the collision", "penalty", "heres how"]),
+  ("dortmund against",   ["dortmund against", "inter lead", "around the hour", "maximilian beier"]),
+  ("inter keeper",       ["inter keeper", "he gets a hand", "then he takes"]),
+  ("referee michael",    ["referee michael", "var checks", "the penalty stands"]),
+  ("law twelve",         ["law twelve", "careless", "it says nothing"]),
+  ("inters manuel",      ["inters manuel", "doesnt it matter", "even dortmunds", "i dont think", "dortmund coach", "a clear penalty"]),
+  ("serhou guirassy",    ["serhou guirassy", "one-all", "then in stoppage", "two-one"]),
+  ("now the numbers",    ["now the numbers", "thirteen points", "sixth", "the top eight", "inter still"]),
+  ("no penalty with",    ["no penalty with", "one-all", "dortmund eleven", "inter ten"]),
+  ("the night before",   ["the night before", "uefa said", "no penalty", "same competition"]),
+  ("one hand on",        ["one hand", "one collision", "one penalty", "ball first", "you be the", "follow for"]),
+],
 "HumeByline": [
   ("zero camera angles", ["zero camera", "so the penalty", "and this time"]),
   ("newcastle against",  ["newcastle against", "first-half stoppage", "kevin danso", "was the ball"]),
