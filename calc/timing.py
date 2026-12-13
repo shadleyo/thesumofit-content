@@ -6,6 +6,19 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"PalmerColwill": [
+  ("two var checks",     ["two var", "six minutes apart", "one point each", "heres how"]),
+  ("manchester city",    ["manchester city", "two-all", "the ball breaks", "cole palmer scores"]),
+  ("referee sam",        ["referee sam", "no goal"]),
+  ("var paul",           ["var paul", "palmer is onside", "dias played", "goal given", "chelsea lead"]),
+  ("law eleven",         ["law eleven", "not when"]),
+  ("six minutes later",  ["six minutes later", "chelsea keeper", "levi colwill", "the ball drops", "into his own"]),
+  ("behind colwill",     ["behind colwill", "was it a push", "var checks that", "no foul", "no offside", "three-all"]),
+  ("chelsea boss",       ["chelsea boss", "i have seen", "city boss", "they told me"]),
+  ("now the numbers",    ["now the numbers", "eleven minutes", "no winner", "on saturday night", "three points behind", "chelsea seventh"]),
+  ("arithmetic only",    ["arithmetic only", "palmers goal off", "city win", "the own goal off", "chelsea win"]),
+  ("two checks six",     ["two checks", "six minutes", "one behind", "push or no", "you be the", "follow for"]),
+],
 "MartinezPenalty": [
   ("one hand on",        ["one hand", "then the collision", "penalty", "heres how"]),
   ("dortmund against",   ["dortmund against", "inter lead", "around the hour", "maximilian beier"]),
