@@ -693,5 +693,32 @@
     "title": "Hand on the ball first, still a penalty? Dortmund v Inter, by the numbers",
     "playlist": "Sport, by the numbers",
     "sources": "Goal, Football Italia via Yahoo, Particle, italien.news, dongqiudi, OneFootball via Yahoo, nigfooty (pre-match table) — cross-verified: 2-1, Dimarco 44', keeper hand on ball first then collision, Oliver on-field penalty, VAR upheld, Guirassy pen, Beier stoppage-time winner, BVB 13 pts 6th, Inter 9. Minute DISPUTED (60' vs 63'). Kobel quote ONE OUTLET (Goal). What-if arithmetic only. Positions illustrative."
+  },
+  "PalmerColwill": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-13, NOT published (no browser this run); posting prompt in metadata/PalmerColwill-post.md. Re-render with ./render-sum.sh PalmerColwill.",
+    "title": "Two VAR checks, six minutes apart: Man City 3-3 Chelsea, by the numbers",
+    "tiktok_caption": "Offside overturned. Then a push, or no push? Two VAR checks, six minutes apart. Man City 3-3 Chelsea. You be the referee. #premierleague #mancity #chelsea #var #thesumofit",
+    "tags": [
+      "Man City vs Chelsea",
+      "Man City 3-3 Chelsea",
+      "Cole Palmer offside",
+      "Levi Colwill own goal",
+      "Marc Guehi push",
+      "Emiliano Martinez",
+      "Paul Tierney VAR",
+      "Sam Barrott",
+      "Premier League VAR",
+      "offside law",
+      "Law 11",
+      "Premier League 2026",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #29 (board.tsx, football-box pitch)",
+    "sources": "ESPN, The 42, Telegraph via Yahoo, Football London via AOL, Channels TV, britbrief, PL Match Centre (via Football London/britbrief), Sportbible (table) — cross-verified: 3-3, Palmer 78' on-field offside overturned by VAR (Dias playing him on), own goal six minutes later (Gvardiol cross, Martinez/Colwill collision), VAR no foul (Guehi) / no offside (Gvardiol), 11 min added, City 2nd 3 pts behind Arsenal, Chelsea 7th. Guehi push DISPUTED. Alonso and Maresca quotes ONE OUTLET (ESPN). Own-goal minute not given anywhere. What-if arithmetic only. Positions illustrative."
   }
 }
