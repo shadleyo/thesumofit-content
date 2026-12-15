@@ -748,5 +748,32 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #30 (board.tsx, football-box pitch)",
     "sources": "Sky Sports, FotMob, NBC Sports, ESPN VAR Review, Football Insider, Roundtable Sports via Yahoo, Misryoum — cross-verified: 4-1, Havertz pen 9', Hill 32', Odegaard pen 52', Guimaraes 56', Odegaard 75'; pen 1 (Adams on Tzolis) given on field, VAR no overturn; pen 2 (Adams on Calafiori) play on, VAR on-field review, given; Madley/Salisbury; winless run ended, six points clear. Pen 1 DISPUTED (Hackett vs ESPN VAR Review/FotMob). Hackett quote ONE OUTLET (Football Insider). Foul minutes differ across reports; goal minutes only. ESPN header '3-3' treated as slip. What-if arithmetic only. Positions illustrative."
+  },
+  "RyanPunch": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-15, NOT published (no browser this run); posting prompt in metadata/RyanPunch-post.md. Re-render with ./render-sum.sh RyanPunch.",
+    "title": "Ryan punched the ball, then Martínez: why VAR gave Alavés a 102nd-minute penalty",
+    "tiktok_caption": "3-0 up. Keeper punches the ball... and the man. VAR gives a 102nd-minute penalty and Alavés draw 3-3 with ten men. Ball first, or penalty? #laliga #levante #alaves #var #thesumofit",
+    "tags": [
+      "Levante vs Alaves",
+      "Levante 3-3 Alaves",
+      "Mathew Ryan",
+      "Toni Martinez hat-trick",
+      "Petar Ratkov hat-trick",
+      "Antonio Sivera red card",
+      "Busquets Ferrer",
+      "LaLiga VAR",
+      "VAR penalty",
+      "Law 12 reckless",
+      "goalkeeper punch penalty",
+      "LaLiga 2026",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #31 (board.tsx, football-box pitch)",
+    "sources": "AFP via theScore, Ajel, Sofascore, El Goldigital, El Debate, DAZN, Nostresport, Flashscore.es — cross-verified: 3-3, Ratkov 5'/18'/51', Martinez 56' + pen + pen 90+12 (102'), Sivera red 90+3, Ryan punches ball then catches Martinez's face, no call on field, VAR review, penalty + yellow for Ryan, referee Busquets Ferrer; Brugue and Martinez quotes (AFP, DAZN). Penalty DISPUTED (Brugue vs Martinez/Sanchez Flores/officials). Referee-audio lines ONE OUTLET EACH (Nostresport; Noticias de Alava headline). Minutes/table differ across reports; not shown. What-if arithmetic only. Positions illustrative."
   }
 }
