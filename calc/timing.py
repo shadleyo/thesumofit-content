@@ -6,6 +6,21 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"RyanPunch": [
+  ("three-nil up",        ["three-nil up", "then the keeper", "and the man", "heres how"]),
+  ("levante against",     ["levante against", "petar ratkov", "three-nil six"]),
+  ("toni martínez pulls", ["toni martínez pulls", "then a penalty", "three-two"]),
+  ("in stoppage time",    ["in stoppage", "antonio sivera", "alavés are down"]),
+  ("deeper into",         ["deeper into", "a long ball", "levante keeper", "punches it clear", "his fist"]),
+  ("referee mateo",       ["referee mateo", "var sends", "penalty and a"]),
+  ("on the released",     ["on the released", "clearly plays", "but strikes"]),
+  ("law twelve",          ["law twelve", "reckless means"]),
+  ("levantes roger",      ["levantes roger", "i have watched", "martínez a clear"]),
+  ("ninety plus",         ["ninety plus", "martínez scores", "his hat-trick", "three-all"]),
+  ("now the numbers",     ["now the numbers", "two hat-tricks", "a three-goal", "against ten", "levante take"]),
+  ("arithmetic only",     ["arithmetic only", "no penalty nothing", "three-two", "levante three points", "alavés none"]),
+  ("one punch",           ["one punch", "ball then face", "one penalty", "ball first", "you be the", "follow for"]),
+],
 "AdamsPenalties": [
   ("two penalties same",  ["two penalties", "same defender", "one given live", "heres how"]),
   ("arsenal against",     ["arsenal against", "early on", "tyler adams", "tzolis goes down"]),
