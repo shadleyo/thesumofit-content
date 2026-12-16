@@ -6,6 +6,21 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"SouleDerby": [
+  ("a derby goal",          ["a derby goal", "ruled out", "earlier in", "heres how"]),
+  ("lazio against",         ["lazio against", "noslin scores", "malen equalises", "one-all"]),
+  ("end of the first",      ["end of the", "paulo dybala", "lazios oliver", "roma win it", "matías soulé", "two-one roma"]),
+  ("then var",              ["then var", "referee fabio", "the dybala handball", "goal ruled out"]),
+  ("romas case",            ["romas case", "the referees call"]),
+  ("the var protocol",      ["the var protocol", "including how"]),
+  ("former referee",        ["former referee", "that phase", "but the goal"]),
+  ("roma coach",            ["roma coach", "straight red"]),
+  ("seventy-three minutes", ["seventy-three", "roma keeper", "penalty", "zaccagni scores", "two-one lazio"]),
+  ("gasperini the handball",["gasperini the", "lazio regained"]),
+  ("now the numbers",       ["now the numbers", "one goal off", "one coach", "lazio thirty-nine", "six clear"]),
+  ("arithmetic only",       ["arithmetic only", "if the goal", "two-all", "lazio thirty-seven", "a gap of"]),
+  ("one handball one",      ["one handball", "one touch", "same attack", "you be the", "follow for"]),
+],
 "RyanPunch": [
   ("three-nil up",        ["three-nil up", "then the keeper", "and the man", "heres how"]),
   ("levante against",     ["levante against", "petar ratkov", "three-nil six"]),
