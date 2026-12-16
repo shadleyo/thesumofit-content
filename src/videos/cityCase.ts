@@ -22,10 +22,10 @@ const scenes: WBody[] = [
     {label: 'CHARGES', value: '115', color: 'alert'},
     {label: 'SEASONS COVERED', value: '9'},
   ], punch: '2009 to *2018.*'},
-  {type: 'rank', kicker: 'The 115 charges', max: 60, rows: [
+  {type: 'rank', kicker: 'The 115 charges', max: 60, footnote: 'Pay details: *players and managers.* PSR: *profit and sustainability.*', rows: [
     {label: 'Financial info', value: 54, display: '54'},
-    {label: 'Player & manager pay', value: 14, display: '14'},
-    {label: 'Profit & sustainability', value: 7, display: '7'},
+    {label: 'Pay details', value: 14, display: '14'},
+    {label: 'PSR rules', value: 7, display: '7'},
     {label: 'UEFA rules', value: 5, display: '5'},
     {label: 'Not co-operating', value: 35, display: '35', color: 'alert'},
   ]},

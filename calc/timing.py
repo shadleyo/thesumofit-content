@@ -14,7 +14,7 @@ PLAN = {
   ("november twenty-eighteen", ["der spiegel", "in twenty-twenty uefa", "then the court", "and cuts the"]),
   ("by then the",            ["by then", "it began"]),
   ("february twenty-twenty-three", ["one hundred and fifteen", "covering nine", "from two thousand"]),
-  ("fifty-four for",         ["fifty-four for", "fourteen on", "seven under", "five under", "and thirty-five"]),
+  ("fifty-four for",         ["fifty-four for", "fourteen on", "seven under", "five under", "and thirty-five", ("end", "and thirty-five")]),
   ("the hearing ran",        ["forty-two days", "then came", "from the start", ("end", "nine months")]),
   ("chapter two",            []),
   ("on the twenty-ninth",    ["all eighty", "thirty-four of", "one hundred and fourteen out"]),
