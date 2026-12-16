@@ -775,5 +775,34 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #31 (board.tsx, football-box pitch)",
     "sources": "AFP via theScore, Ajel, Sofascore, El Goldigital, El Debate, DAZN, Nostresport, Flashscore.es — cross-verified: 3-3, Ratkov 5'/18'/51', Martinez 56' + pen + pen 90+12 (102'), Sivera red 90+3, Ryan punches ball then catches Martinez's face, no call on field, VAR review, penalty + yellow for Ryan, referee Busquets Ferrer; Brugue and Martinez quotes (AFP, DAZN). Penalty DISPUTED (Brugue vs Martinez/Sanchez Flores/officials). Referee-audio lines ONE OUTLET EACH (Nostresport; Noticias de Alava headline). Minutes/table differ across reports; not shown. What-if arithmetic only. Positions illustrative."
+  },
+  "SouleDerby": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-16, NOT published (no browser this run); posting prompt in metadata/SouleDerby-post.md. Re-render with ./render-sum.sh SouleDerby.",
+    "title": "Soulé's derby goal, ruled out for a handball earlier in the move: same attack, or a new one?",
+    "tiktok_caption": "2-1 Roma... until VAR found a Dybala handball at the start of the move. Lazio touched it in between. Same attack, or a new one? #seriea #lazio #roma #var #thesumofit",
+    "tags": [
+      "Lazio vs Roma",
+      "Lazio 2-1 Roma",
+      "Rome derby",
+      "Derby della Capitale",
+      "Matias Soule disallowed goal",
+      "Paulo Dybala handball",
+      "Oliver Provstgaard",
+      "Gasperini red card",
+      "Fabio Maresca",
+      "attacking possession phase",
+      "Serie A VAR",
+      "Zaccagni penalty",
+      "Serie A 2026",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #32 (board.tsx, football-box pitch)",
+    "sources": "AP via TSN, Goal, Football Italia, nacionale, notizie.it — cross-verified: 2-1, Noslin 4', Malen 31', Zaccagni pen 73' (Svilar on Rovella), Soule goal end of first half ruled out after VAR/monitor for Dybala handball at start of move, Roma's Provstgaard-touch new-phase argument, Gasperini straight red, Lazio 39 pts unbeaten, +6 on Roma. New-phase question DISPUTED. Rocchi and Gasperini quotes ONE OUTLET EACH (Football Italia). Soule goal minute differs; not shown. What-if arithmetic only. Positions illustrative.",
+    "metadata": "metadata/SouleDerby.json"
   }
 }
