@@ -6,6 +6,20 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"CityDeduction": [
+  ("could man citys",       ["could man", "theres a number", "heres how"]),
+  ("after fifteen games",   ["after fifteen", "city second", "united nineteenth", "in the drop"]),
+  ("in september",          ["in september", "a hundred and fourteen", "city deny"]),
+  ("the full decision",     ["the full decision", "nine hundred", "over eight hundred", "disguised as"]),
+  ("the punishment hasnt",  ["the punishment", "two finance", "rob wilson", "kieran maguire"]),
+  ("now the numbers",       ["now the numbers", "city finish", "eighteenth place", "united about"]),
+  ("take forty-two",        ["take forty-two", "they drop into", "take forty-four", "they fall below"]),
+  ("but heres the catch",   ["but heres", "that only saves", "right now thats", "united still"]),
+  ("for scale",             ["for scale", "is thirty", "luton town"]),
+  ("and the clock",         ["and the clock", "citys appeal", "with a decision", "then a separate", "no date"]),
+  ("arithmetic only",       ["arithmetic only", "if nothing lands"]),
+  ("forty-two points to",   ["forty-two points to", "one place for", "will the punishment", "follow for"]),
+],
 "SouleDerby": [
   ("a derby goal",          ["a derby goal", "ruled out", "earlier in", "heres how"]),
   ("lazio against",         ["lazio against", "noslin scores", "malen equalises", "one-all"]),

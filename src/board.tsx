@@ -37,7 +37,8 @@ export type BoardRecipe = {
   id: string; audio?: string; dur: number; series: string; match: string; note: string;
   teams: {a: string; b: string; aColor?: string; bColor?: string};
   dots: Dot[]; ball: KF[]; captions: Caption[]; overlays: Overlay[]; bigs: Big[];
-  pitch?: 'rugby' | 'football' | 'football-box' | 'football-touchline' | 'track';  // default rugby (try line + 22); football: halfway + centre circle;
+  pitch?: 'rugby' | 'football' | 'football-box' | 'football-touchline' | 'track' | 'plain';  // plain: stripes only, no markings (points ladders, tables)
+   // default rugby (try line + 22); football: halfway + centre circle;
   // football-box: the goal end (goal line at y=0, goal centred at x=16.9, six-yard box, 16.5 m penalty-area edge, spot, D);
   // football-touchline: plain stripes with only the touchline on the right (x = 31), for ball-in/out-of-play calls;
   // track: an F1 straight (carbon/cyan HUD palette instead of the grass pitches). No ball is drawn for 'track'.
@@ -155,6 +156,16 @@ const FootballTouchline: React.FC<{P: Theme}> = ({P}) => (
   </AbsoluteFill>
 );
 
+// Plain: stripes only, no markings. For numbers-led boards (e.g. a points ladder) where pitch lines would mislead.
+const PlainPitch: React.FC<{P: Theme}> = ({P}) => (
+  <AbsoluteFill>
+    <AbsoluteFill style={{background: P.bg}} />
+    {Array.from({length: 11}).map((_, i) => (
+      <div key={i} style={{position: 'absolute', left: 0, right: 0, top: Y(-5 + i * 5), height: 5 * M, background: i % 2 ? P.pitch : P.stripe}} />
+    ))}
+  </AbsoluteFill>
+);
+
 // F1 straight: dark asphalt, white track-limit lines, red/white kerbing on the apex edge, a turn-number readout.
 // Reuses the same X/Y coordinate frame as the pitches so dots, paths and overlays need no special-casing.
 const TrackSurface: React.FC<{label?: string}> = ({label = 'TRACK LIMIT'}) => (
@@ -213,7 +224,7 @@ export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
   return (
     <AbsoluteFill style={{background: P.bg}}>
       {r.audio && <Audio src={staticFile(r.audio)} />}
-      {isTrack ? <TrackSurface label={r.trackLabel} /> : r.pitch === 'football' ? <FootballPitch P={P} /> : r.pitch === 'football-box' ? <FootballBox P={P} /> : r.pitch === 'football-touchline' ? <FootballTouchline P={P} /> : <Pitch P={P} />}
+      {isTrack ? <TrackSurface label={r.trackLabel} /> : r.pitch === 'football' ? <FootballPitch P={P} /> : r.pitch === 'football-box' ? <FootballBox P={P} /> : r.pitch === 'football-touchline' ? <FootballTouchline P={P} /> : r.pitch === 'plain' ? <PlainPitch P={P} /> : <Pitch P={P} />}
       {isTrack && <HUDCorners />}
       {P.glow && <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 60% at 50% 48%, rgba(255,255,255,0.045) 0%, transparent 55%, rgba(0,0,0,0.7) 100%)'}} />}
       {P.glow && <AbsoluteFill style={{background: 'linear-gradient(180deg, #030303 0px, rgba(3,3,3,0.92) 420px, transparent 560px)'}} />}
