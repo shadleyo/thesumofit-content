@@ -17,7 +17,8 @@ export type WChapter = {type: 'chapter'; n: string; title: string; sub?: string}
 export type WPeople = {type: 'people'; kicker: string; footnote?: string; people: {name: string; color?: C; tag: string; note: string; statLabel: string; stat: string}[]};
 export type WRace = {type: 'race'; kicker: string; xLabel: string; xStart: number; xEnd: number; xTicks: number[]; yMax: number; yTicks: number[];
   series: {name: string; color?: C; data: Record<string, number>; startAt?: number; cents?: boolean}[];
-  notes?: {at: number; text: string; x: number; yValue: number; color?: C; dy?: number}[]; marker?: number; xTickLabels?: Record<string, string>};
+  notes?: {at: number; text: string; x: number; yValue: number; color?: C; dy?: number}[]; marker?: number; xTickLabels?: Record<string, string>;
+  unit?: 'pts'};  // unit 'pts': plain whole numbers (league points) instead of dollars
 export type WReveal = {type: 'reveal'; kicker: string; items: {label: string; value: string; color?: C}[]; punch: string};
 export type WRank = {type: 'rank'; kicker: string; title?: string; max: number; rows: {label: string; value: number; display: string; color?: C}[]; footnote?: string};
 export type WList = {type: 'list'; kicker: string; items: string[]};
@@ -116,7 +117,7 @@ const Race: React.FC<{s: WRace}> = ({s}) => {
           <div key={se.name} style={{borderTop: `5px solid ${col(se.color)}`, paddingTop: 14, marginTop: 44}}>
             <div style={{fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: P.sub}}>{se.name.toUpperCase()}</div>
             <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 84, letterSpacing: -2, color: col(se.color), fontVariantNumeric: 'tabular-nums lining-nums'}}>
-              {se.cents ? '$' + valAt(se.data, Math.max(x, se.startAt ?? s.xStart)).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) : usd(valAt(se.data, x))}
+              {se.cents ? '$' + valAt(se.data, Math.max(x, se.startAt ?? s.xStart)).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) : s.unit === 'pts' ? String(Math.round(valAt(se.data, x))) : usd(valAt(se.data, x))}
             </div>
           </div>
         ))}
@@ -135,7 +136,7 @@ const Race: React.FC<{s: WRace}> = ({s}) => {
           {s.yTicks.map((v) => (
             <g key={v}>
               <line x1={CX} x2={CX + CW} y1={py(v)} y2={py(v)} stroke={v === 0 ? P.ink : P.rule} strokeWidth={v === 0 ? 2.5 : 1.5} />
-              {v > 0 && <text x={CX + CW + 14} y={py(v) + 8} fill={P.sub} fontFamily="DM Mono" fontSize={22}>{tick(v)}</text>}
+              {v > 0 && <text x={CX + CW + 14} y={py(v) + 8} fill={P.sub} fontFamily="DM Mono" fontSize={22}>{s.unit === 'pts' ? String(v) : tick(v)}</text>}
             </g>
           ))}
           {s.xTicks.map((t) => <text key={t} x={px(t)} y={CY + CH + 40} fill={P.sub} fontFamily="DM Mono" fontSize={22} textAnchor="middle">{s.xTickLabels?.[String(t)] ?? t}</text>)}

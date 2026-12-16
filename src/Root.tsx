@@ -20,6 +20,7 @@ import {WideVideo, wideDuration, WideThumb} from './wide';
 import {ep1} from './videos/ep1';
 import {ep1Teaser} from './videos/ep1teaser';
 import {ep2} from './videos/ep2';
+import {cityCase} from './videos/cityCase';
 import {ep2Teaser} from './videos/ep2teaser';
 import {avalanche, zeroTrap, stopPaying, lumpSum, holiday, blackFriday, realRaise} from './videos/batch6';
 import {rateHikes, bondExtra} from './videos/batch7';
@@ -101,6 +102,8 @@ export const Root: React.FC = () => (
     ))}
     <Composition id="Wide-Ep1" component={WideVideo} defaultProps={{recipe: ep1}} durationInFrames={wideDuration(ep1)} fps={30} width={1920} height={1080} />
     <Composition id="WideThumb-Ep1" component={WideThumb} durationInFrames={1} fps={30} width={1280} height={720} />
+    <Composition id="Wide-CityCase" component={WideVideo} defaultProps={{recipe: cityCase}} durationInFrames={wideDuration(cityCase)} fps={30} width={1920} height={1080} />
+    <Composition id="WideThumb-CityCase" component={WideThumb} defaultProps={{ep: 'SPORT, BY THE NUMBERS', left: {tag: 'CITY INTO THE BOTTOM 3', name: 'Deduction', value: '−42'}, right: {tag: 'MAN UNITED NOW', name: 'Table', value: '19th'}, title: 'City punished.', titleEm: 'United safe?'}} durationInFrames={1} fps={30} width={1280} height={720} />
     <Composition id="Wide-Ep2" component={WideVideo} defaultProps={{recipe: ep2}} durationInFrames={wideDuration(ep2)} fps={30} width={1920} height={1080} />
     <Composition id="WideThumb-Ep2" component={WideThumb} defaultProps={{ep: 'EPISODE 2', left: {tag: 'PAID A FIXED $150', name: 'Jo', value: '$2,798'}, right: {tag: 'PAID THE MINIMUM', name: 'Sam', value: '$8,100'}, title: 'Interest works', titleEm: 'both ways.'}} durationInFrames={1} fps={30} width={1280} height={720} />
     <Composition id="SumAvatar" component={SumAvatar} durationInFrames={1} fps={30} width={800} height={800} />

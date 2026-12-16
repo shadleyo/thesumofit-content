@@ -1,0 +1,25 @@
+{
+  "id": "CityCase",
+  "format": "long-form 16:9 (wide.tsx), ~9:36",
+  "playlist": "Sport, by the numbers",
+  "title": "Could Man City's punishment keep Man United up? The full sum",
+  "description": "Could Manchester City's punishment keep Manchester United up? We did the sum properly: the case, the verdict, the 958-page decision, every big points deduction in English football, the relegation maths, and the clock.\n\nChapters\n0:00 The idea doing the rounds\n0:36 1. How we got here\n1:58 2. The verdict\n3:41 3. What could the punishment be?\n5:09 4. The maths\n7:04 5. The clock\n7:58 6. Beyond the table\n8:59 7. The sum\n\nThe short answer: on current form (Sky Sports table after 15 games, 14 December 2026), a deduction of about 42 points drops City into the bottom three. But that only saves the club in 18th, which is Ipswich, not United. United are 19th, a point behind, with 23 games left. And no report we read says which season a deduction would apply to.\n\nProjections are points per game × 38. That's arithmetic, not a forecast. City deny wrongdoing and are appealing, and no sanction has been set.\n\nSources\n- Verdict: Premier League statement, 29 September 2026. 114 of 115 charges proven: all 80 financial charges and 34 of 35 co-operation charges (Mirror, OhMyFootball, Wikipedia summary).\n- Full decision, 958 pages, published 6 December 2026 (Mirror, Sports Illustrated, OhMyFootball). £830m+ recorded as sponsorship (Sky Sports, OhMyFootball). £900m+ is a different measure, combining inflated income and costs kept off the books (Guardian). Mancini £8.866m (Mirror, OhMyFootball).\n- The February 2010 \"tagging\" email: one outlet, Sports Illustrated.\n- Richard Masters quotes: Sky Sports. City's response: Sky Sports, Sports Illustrated, Euronews.\n- Expert ranges, both made before the verdict: Rob Wilson, 20 to 40 (via Goal, Jan 2025); Kieran Maguire, 40 to 60 (via Goal, Feb 2026).\n- Past deductions: Goal and Flashscore.\n- Appeal timetable: Euronews and Sky News. Two lines come from one outlet each: \"either side can appeal a sanction\" (Sky News) and \"no route to CAS\" (Euronews).\n- Compensation claims: the Guardian (via Sports Illustrated). The £800m figure is Daily Mail speculation.\n- Titles: Sports Illustrated.\n- Table: Sky Sports, 14 December 2026.\n\nEvery figure is shown on screen with its source. Positions and projections are arithmetic only. No view is taken on the commission or on any individual.\n\nFollow for the next sum.\n\n#mancity #manutd #premierleague #115charges",
+  "tags": [
+    "Man City 115 charges",
+    "Man City verdict",
+    "Man City points deduction",
+    "Man United relegation",
+    "Premier League table 2026-27",
+    "958-page decision",
+    "Man City appeal",
+    "Kieran Maguire",
+    "Luton points deduction",
+    "biggest points deduction",
+    "Premier League relegation maths",
+    "Man City sanction",
+    "The Sum of It",
+    "Sport by the numbers"
+  ],
+  "thumbnail": "out/wide/CityCase-thumb.png (render: npx remotion still src/index.ts WideThumb-CityCase)",
+  "sources": "See research/2026-12-16-city-deduction-sources.md. Cross-verified verdict, 958 pages, £830m, Mancini, appeal dates, Luton -30, table. One outlet each, labelled: SI email; Sky News sanction-appeal; Euronews CAS; Daily Mail £800m (speculation); Everton/Forest via Goal. Projections arithmetic only."
+}
