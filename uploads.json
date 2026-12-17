@@ -804,5 +804,33 @@
     "format": "tactic board #32 (board.tsx, football-box pitch)",
     "sources": "AP via TSN, Goal, Football Italia, nacionale, notizie.it — cross-verified: 2-1, Noslin 4', Malen 31', Zaccagni pen 73' (Svilar on Rovella), Soule goal end of first half ruled out after VAR/monitor for Dybala handball at start of move, Roma's Provstgaard-touch new-phase argument, Gasperini straight red, Lazio 39 pts unbeaten, +6 on Roma. New-phase question DISPUTED. Rocchi and Gasperini quotes ONE OUTLET EACH (Football Italia). Soule goal minute differs; not shown. What-if arithmetic only. Positions illustrative.",
     "metadata": "metadata/SouleDerby.json"
+  },
+  "GyokeresAudio": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-17, NOT published (no browser this run); posting prompt in metadata/GyokeresAudio-post.md. Re-render with ./render-sum.sh GyokeresAudio. Same incident as unpublished GyokeresAdmitted (this one adds the released VAR audio, Webb's 'should have been a penalty' and the KMI 5-0) - Shadley to choose whether to post both.",
+    "title": "\"Natural position\": the VAR audio from Gyökeres's handball, and why Webb says it was a penalty",
+    "tiktok_caption": "\"His arms are always in a natural position.\" Now Webb says it should have been a penalty, and the panel voted 5-0. Still 2-2. Natural, or not? #premierleague #arsenal #mancity #var #thesumofit",
+    "tags": [
+      "Gyokeres handball",
+      "Arsenal vs Man City",
+      "Arsenal 2-2 Man City",
+      "VAR audio",
+      "Match Officials Mic'd Up",
+      "Howard Webb",
+      "Darren England",
+      "John Brooks",
+      "Key Match Incidents Panel",
+      "Premier League VAR",
+      "natural position handball",
+      "Josko Gvardiol",
+      "Premier League 2026",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #33 (board.tsx, football-box pitch)",
+    "sources": "Sky Sports, Evening Standard via Yahoo, All Football/dongqiudi, NowArsenal, ManCityCore — cross-verified: audio released on Mic'd Up 15 Dec, Webb 'should have been a penalty kick', left-arm focus / right-arm angles not examined, 'misjudgement', KMI 5-0 clear and obvious error, England 'left hand's tucked in' / 'always in a natural position', Hopton 'maybe it could be the right'. '5x natural' = Sky Sports' count (labelled). Minute differs by report; shown as stoppage time. Same incident as unpublished GyokeresAdmitted. Positions illustrative."
   }
 }
