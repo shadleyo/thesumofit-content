@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"GyokeresAudio": [
+  ("natural position the", ["natural position", "the var said", "now the referees", "heres how"]),
+  ("arsenal against",      ["arsenal against", "two all josko", "heads for goal", "the ball hits"]),
+  ("referee john",         ["referee john", "var darren", "this week we"]),
+  ("england looks at",     ["england looks", "left hands", "his assistant", "or maybe"]),
+  ("england again",        ["england again", "always in a", "im happy", "no screen", "no penalty"]),
+  ("two weeks ago",        ["two weeks ago", "now howard", "this should have", "the ball hits the right", "a misjudgement"]),
+  ("the referees own",     ["the referees own", "voted five", "a clear and"]),
+  ("now the numbers",      ["now the numbers", "sixteen days", "and the score", "a penalty isnt", "but it was"]),
+  ("one header two",       ["one header", "two arms", "five votes", "zero points", "natural or not", "you be the", "follow for"]),
+],
 "CityCase": [
   ("manchester united are nineteenth", ["manchester united are", "manchester city are", "and theres a"]),
   ("that idea is",           ["dock city", "and united are", "the verdict the"]),
