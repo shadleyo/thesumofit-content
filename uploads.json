@@ -832,5 +832,33 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #33 (board.tsx, football-box pitch)",
     "sources": "Sky Sports, Evening Standard via Yahoo, All Football/dongqiudi, NowArsenal, ManCityCore — cross-verified: audio released on Mic'd Up 15 Dec, Webb 'should have been a penalty kick', left-arm focus / right-arm angles not examined, 'misjudgement', KMI 5-0 clear and obvious error, England 'left hand's tucked in' / 'always in a natural position', Hopton 'maybe it could be the right'. '5x natural' = Sky Sports' count (labelled). Minute differs by report; shown as stoppage time. Same incident as unpublished GyokeresAdmitted. Positions illustrative."
+  },
+  "JoshuaFuryCards": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-18, NOT published (no browser this run); posting prompt in metadata/JoshuaFuryCards-post.md. Re-render with ./render-sum.sh JoshuaFuryCards.",
+    "title": "Joshua v Fury: two judges said Joshua by four, one said a draw",
+    "tiktok_caption": "116-112. 116-112. 114-114. The judges agreed on only 5 of the 12 rounds, and the draw didn't change a thing. You be the judge. #boxing #joshuafury #anthonyjoshua #tysonfury #thesumofit",
+    "tags": [
+      "Joshua vs Fury",
+      "Anthony Joshua",
+      "Tyson Fury",
+      "Joshua Fury scorecards",
+      "Michael Alexander judge",
+      "114-114 scorecard",
+      "majority decision",
+      "WBA heavyweight title",
+      "Principality Stadium Cardiff",
+      "boxing judges",
+      "CompuBox punch stats",
+      "Battle of Britain boxing",
+      "heavyweight boxing 2026",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #34 (board.tsx, plain pitch, scorecard grid)",
+    "sources": "Heavy, Evening Standard via AOL, Honour & Glory: round-by-round cards (Gray 116-112, Latham 116-112, Alexander 114-114). Totals also confirmed by Nacionale, Al Jazeera, Gulf News. CompuBox 158-90 and 10 of 12 rounds, via GiveMeSport and Heavy. Fury quote from Heavy and Nacionale. Cross-verified throughout. Swing scenarios are our arithmetic. Judges' first names vary, so surnames only."
   }
 }
