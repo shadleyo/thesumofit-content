@@ -6,6 +6,18 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"JoshuaFuryCards": [
+  ("one fight three",      ["one fight", "three judges", "two gave", "one called", "heres how"]),
+  ("cardiff the",          ["cardiff the", "anthony joshua", "for the vacant", "in front of"]),
+  ("twelve rounds no",     ["twelve rounds", "each round"]),
+  ("judge gray",           ["judge gray", "four to fury", "onesixteen to", "judge latham", "same score", "judge michael", "six rounds each", "onefourteen apiece", "a draw"]),
+  ("now the numbers",      ["now the numbers", "all three agree", "one three and", "eleven and twelve", "the other seven"]),
+  ("rounds two five",      ["rounds two", "only alexander"]),
+  ("the punch count",      ["the punch count", "joshua landed", "fury ninety", "joshua outlanded"]),
+  ("so did the",           ["so did the", "two cards", "thats a majority", "move one round", "move one to", "joshua wins either"]),
+  ("and furys own",        ["and furys own", "he was just"]),
+  ("five rounds agreed",   ["five rounds agreed", "seven split", "one draw", "you be the", "follow for"]),
+],
 "GyokeresAudio": [
   ("natural position the", ["natural position", "the var said", "now the referees", "heres how"]),
   ("arsenal against",      ["arsenal against", "two all josko", "heads for goal", "the ball hits"]),
