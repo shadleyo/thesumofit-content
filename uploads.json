@@ -860,5 +860,32 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #34 (board.tsx, plain pitch, scorecard grid)",
     "sources": "Heavy, Evening Standard via AOL, Honour & Glory: round-by-round cards (Gray 116-112, Latham 116-112, Alexander 114-114). Totals also confirmed by Nacionale, Al Jazeera, Gulf News. CompuBox 158-90 and 10 of 12 rounds, via GiveMeSport and Heavy. Fury quote from Heavy and Nacionale. Cross-verified throughout. Swing scenarios are our arithmetic. Judges' first names vary, so surnames only."
+  },
+  "ChelseaVerdict": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-19, NOT published (no browser this run); posting prompt in metadata/ChelseaVerdict-post.md. Re-render with ./render-sum.sh ChelseaVerdict. Follow-up to unpublished ChelseaDenied (same match; this one adds the KMI panel's 4-1 / 3-2 verdict) - Shadley to choose whether to post both.",
+    "title": "Chelsea v Liverpool: the panel says penalty, 4-1. VAR's error? 3-2",
+    "tiktok_caption": "VAR said \"small amount of contact\". The panel said penalty, 4-1, and a VAR error, 3-2. One vote. Penalty, or not? #premierleague #chelsea #liverpool #var #thesumofit",
+    "tags": [
+      "Chelsea vs Liverpool",
+      "Chelsea 3-0 Liverpool",
+      "Van Dijk Welbeck",
+      "Van Dijk penalty",
+      "KMI panel",
+      "Key Match Incidents panel",
+      "Premier League VAR error",
+      "Simon Hooper",
+      "Craig Pawson",
+      "Kerkez handball",
+      "clear and obvious error",
+      "Premier League 2026-27",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #35 (board.tsx, football-box pitch), follow-up to ChelseaDenied",
+    "sources": "BBC Sport (via Yahoo), Sports Mole, Brit Brief, SI, Empire of the Kop: KMI panel 4-1 penalty on-field, 3-2 clear and obvious error for VAR, panel wording, the corner 'gateway', referee Hooper, VAR Pawson (cross-verified). Kerkez: panel backed call 4-1 (BBC, Sports Mole, Brit Brief) vs 'not assessed' (SI): shown as differing. Van Dijk minute 2' vs 3': shown as differing. '10th VAR error' is the BBC's count (single source, labelled)."
   }
 }
