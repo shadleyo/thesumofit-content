@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"ChelseaVerdict": [
+  ("on the day",           ["on the day", "small amount", "eleven days", "says it was", "heres how"]),
+  ("chelsea against",      ["chelsea against", "inside three", "virgil van", "and catches"]),
+  ("referee simon",        ["referee simon", "var craig", "small amount", "play on"]),
+  ("this week the",        ["this week", "five members", "their wording", "van dijk makes"]),
+  ("the vote should",      ["the vote", "four to one", "should var", "three to two", "a clear and", "by one vote"]),
+  ("why could var",        ["why could", "because a corner", "the panel says"]),
+  ("the second shout",     ["the second shout", "no conclusive", "four to one", "one report says"]),
+  ("now the numbers",      ["now the numbers", "it was nilnil", "chelsea won", "and by the", "tenth var"]),
+  ("one tackle four",      ["one tackle", "four to one", "three to two", "one vote from", "penalty or not", "you be the", "follow for"]),
+],
 "JoshuaFuryCards": [
   ("one fight three",      ["one fight", "three judges", "two gave", "one called", "heres how"]),
   ("cardiff the",          ["cardiff the", "anthony joshua", "for the vacant", "in front of"]),
