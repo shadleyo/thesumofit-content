@@ -862,10 +862,10 @@
     "sources": "Heavy, Evening Standard via AOL, Honour & Glory: round-by-round cards (Gray 116-112, Latham 116-112, Alexander 114-114). Totals also confirmed by Nacionale, Al Jazeera, Gulf News. CompuBox 158-90 and 10 of 12 rounds, via GiveMeSport and Heavy. Fury quote from Heavy and Nacionale. Cross-verified throughout. Swing scenarios are our arithmetic. Judges' first names vary, so surnames only."
   },
   "ChelseaVerdict": {
-    "youtube": null,
-    "youtube_published": null,
-    "tiktok_published": null,
-    "status": "built 2026-12-19, NOT published (no browser this run); posting prompt in metadata/ChelseaVerdict-post.md. Re-render with ./render-sum.sh ChelseaVerdict. Follow-up to unpublished ChelseaDenied (same match; this one adds the KMI panel's 4-1 / 3-2 verdict) - Shadley to choose whether to post both.",
+    "youtube": "PhBe-2yn9pc",
+    "youtube_published": "2026-12-20",
+    "tiktok_published": "2026-12-20",
+    "status": "published 2026-12-20 via vidIQ (first automated-pipeline test; re-voiced and re-rendered for it)",
     "title": "Chelsea v Liverpool: the panel says penalty, 4-1. VAR's error? 3-2",
     "tiktok_caption": "VAR said \"small amount of contact\". The panel said penalty, 4-1, and a VAR error, 3-2. One vote. Penalty, or not? #premierleague #chelsea #liverpool #var #thesumofit",
     "tags": [
@@ -886,13 +886,16 @@
     ],
     "playlist": "Sport, by the numbers",
     "format": "tactic board #35 (board.tsx, football-box pitch), follow-up to ChelseaDenied",
-    "sources": "BBC Sport (via Yahoo), Sports Mole, Brit Brief, SI, Empire of the Kop: KMI panel 4-1 penalty on-field, 3-2 clear and obvious error for VAR, panel wording, the corner 'gateway', referee Hooper, VAR Pawson (cross-verified). Kerkez: panel backed call 4-1 (BBC, Sports Mole, Brit Brief) vs 'not assessed' (SI): shown as differing. Van Dijk minute 2' vs 3': shown as differing. '10th VAR error' is the BBC's count (single source, labelled)."
+    "sources": "BBC Sport (via Yahoo), Sports Mole, Brit Brief, SI, Empire of the Kop: KMI panel 4-1 penalty on-field, 3-2 clear and obvious error for VAR, panel wording, the corner 'gateway', referee Hooper, VAR Pawson (cross-verified). Kerkez: panel backed call 4-1 (BBC, Sports Mole, Brit Brief) vs 'not assessed' (SI): shown as differing. Van Dijk minute 2' vs 3': shown as differing. '10th VAR error' is the BBC's count (single source, labelled).",
+    "tiktok_url": "https://www.tiktok.com/@thesumofit.money/video/7721468908179393800",
+    "published_via": "vidiq",
+    "vidiq_post_id": "31d4b6ac-7990-472f-8ff9-d5284e53da12"
   },
   "UdogiePenalty": {
     "youtube": null,
-    "youtube_published": null,
-    "tiktok_published": null,
-    "status": "built 2026-12-20, NOT published (no browser this run); posting prompt in metadata/UdogiePenalty-post.md. Re-render with ./render-sum.sh UdogiePenalty.",
+    "youtube_published": "2026-12-20",
+    "tiktok_published": "2026-12-20",
+    "status": "live on YouTube and TikTok (posted by Shadley, 20 Dec 2026; IDs not recorded). An unpublished vidIQ draft 99523be0-dac6-46fd-b437-4d8108ed0a6a exists: never publish it.",
     "title": "Udogie down, VAR says minimal contact: penalty, dive or play on?",
     "tiktok_caption": "Spurs: clear penalty. Aldridge: dive. VAR: minimal contact, below the threshold. One touch, three verdicts. You be the ref. #premierleague #tottenham #liverpool #var #thesumofit",
     "tags": [
@@ -913,6 +916,7 @@
     ],
     "sources": "Sky Sports, Football London (via AOL), To The Lane And Back (quoting Sky/BBC), Inside Futbol: score and goal minutes, Barcola-Udogie contact at 1-1, Kavanagh play on, VAR check with no intervention, De Zerbi 'clear penalty', Maddison on Kavanagh (cross-verified). Penalty vs dive vs minimal contact: shown as disputed. Single source, labelled: VAR's reason as relayed on Sky; Redknapp (Sky); Aldridge (LFC TV via Inside Futbol); Pro Ref no comment (Sky). Incident minute not reported.",
     "playlist": "Sport, by the numbers",
-    "format": "tactic board (board.tsx, football-box pitch)"
+    "format": "tactic board (board.tsx, football-box pitch)",
+    "published_via": "manual"
   }
 }
