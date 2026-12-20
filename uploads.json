@@ -887,5 +887,32 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #35 (board.tsx, football-box pitch), follow-up to ChelseaDenied",
     "sources": "BBC Sport (via Yahoo), Sports Mole, Brit Brief, SI, Empire of the Kop: KMI panel 4-1 penalty on-field, 3-2 clear and obvious error for VAR, panel wording, the corner 'gateway', referee Hooper, VAR Pawson (cross-verified). Kerkez: panel backed call 4-1 (BBC, Sports Mole, Brit Brief) vs 'not assessed' (SI): shown as differing. Van Dijk minute 2' vs 3': shown as differing. '10th VAR error' is the BBC's count (single source, labelled)."
+  },
+  "UdogiePenalty": {
+    "youtube": null,
+    "youtube_published": null,
+    "tiktok_published": null,
+    "status": "built 2026-12-20, NOT published (no browser this run); posting prompt in metadata/UdogiePenalty-post.md. Re-render with ./render-sum.sh UdogiePenalty.",
+    "title": "Udogie down, VAR says minimal contact: penalty, dive or play on?",
+    "tiktok_caption": "Spurs: clear penalty. Aldridge: dive. VAR: minimal contact, below the threshold. One touch, three verdicts. You be the ref. #premierleague #tottenham #liverpool #var #thesumofit",
+    "tags": [
+      "Liverpool vs Tottenham",
+      "Liverpool 2-1 Tottenham",
+      "Udogie penalty",
+      "Barcola Udogie",
+      "Chris Kavanagh",
+      "De Zerbi penalty",
+      "Spurs penalty VAR",
+      "Premier League VAR",
+      "minimal contact VAR",
+      "Gakpo winner",
+      "John Aldridge dive",
+      "Premier League 2026-27",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "Sky Sports, Football London (via AOL), To The Lane And Back (quoting Sky/BBC), Inside Futbol: score and goal minutes, Barcola-Udogie contact at 1-1, Kavanagh play on, VAR check with no intervention, De Zerbi 'clear penalty', Maddison on Kavanagh (cross-verified). Penalty vs dive vs minimal contact: shown as disputed. Single source, labelled: VAR's reason as relayed on Sky; Redknapp (Sky); Aldridge (LFC TV via Inside Futbol); Pro Ref no comment (Sky). Incident minute not reported.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board (board.tsx, football-box pitch)"
   }
 }
