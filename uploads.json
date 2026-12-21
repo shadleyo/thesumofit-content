@@ -918,5 +918,31 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board (board.tsx, football-box pitch)",
     "published_via": "manual"
+  },
+  "MaguirePenalty": {
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "title": "Arsenal 3-2 Man Utd: was Gabriel's tug on Maguire really a penalty?",
+    "tiktok_caption": "Referee: holding. Arteta: not seen it in 24 years. VAR: confirmed. Arsenal won by one goal. Holding, or normal contact? #premierleague #arsenal #manutd #var #thesumofit",
+    "tags": [
+      "Arsenal vs Man Utd",
+      "Arsenal 3-2 Manchester United",
+      "Gabriel Maguire penalty",
+      "Maguire penalty",
+      "Jarred Gillett",
+      "James Bell VAR",
+      "Arteta penalty",
+      "Bruno Fernandes penalty",
+      "Premier League VAR",
+      "holding penalty",
+      "Keith Hackett",
+      "Premier League 2026-27",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "ESPN, Sky Sports, Goal, Football Insider, GiveMeSport (via Yardbarker): 3-2, 2-0 at the time, 45+2' (ESPN 45'), Fernandes free kick, Gabriel holding Maguire, Gillett penalty + yellow, VAR Bell confirmed, Fernandes scored (cross-verified). Holding vs soft/normal contact: shown as disputed. Single source, labelled: Match Centre wording (GiveMeSport); Arteta (Sky); ESPN review; Hackett (Football Insider).",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #36 (board.tsx, football-box pitch)",
+    "vidiq_post_id": "05cddcdf-79ff-4a85-a298-b8ab71a00f39",
+    "published_via": "vidiq (pending approval)"
   }
 }
