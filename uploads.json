@@ -920,7 +920,7 @@
     "published_via": "manual"
   },
   "MaguirePenalty": {
-    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "status": "published 2026-12-21 via vidIQ",
     "title": "Arsenal 3-2 Man Utd: was Gabriel's tug on Maguire really a penalty?",
     "tiktok_caption": "Referee: holding. Arteta: not seen it in 24 years. VAR: confirmed. Arsenal won by one goal. Holding, or normal contact? #premierleague #arsenal #manutd #var #thesumofit",
     "tags": [
@@ -943,6 +943,10 @@
     "playlist": "Sport, by the numbers",
     "format": "tactic board #36 (board.tsx, football-box pitch)",
     "vidiq_post_id": "05cddcdf-79ff-4a85-a298-b8ab71a00f39",
-    "published_via": "vidiq (pending approval)"
+    "published_via": "vidiq",
+    "youtube": "SiWuv1tAhy4",
+    "youtube_published": "2026-12-21",
+    "tiktok_published": "2026-12-21",
+    "tiktok_url": "https://www.tiktok.com/@thesumofit.money/video/7721615667916475700"
   }
 }
