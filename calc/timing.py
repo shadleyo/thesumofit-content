@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"MaguirePenalty": [
+  ("one tug two",          ["one tug", "the referee", "mikel arteta", "heres how"]),
+  ("arsenal against",      ["arsenal against", "arsenal twonil", "firsthalf stoppage", "bruno fernandes"]),
+  ("harry maguire in",     ["harry maguire", "gabriel right", "contact", "maguire goes"]),
+  ("referee jarred",       ["referee jarred", "and books", "var james", "penalty confirmed"]),
+  ("the premier",          ["the premier", "gabriel holding"]),
+  ("fernandes scores",     ["fernandes scores", "twoone at", "arsenal go"]),
+  ("then the verdicts",    ["then the", "arteta a", "gary neville", "espns var", "former referees", "well done"]),
+  ("now the numbers",      ["now the numbers", "twonil at", "one var", "zero screens", "and the final", "one goal"]),
+  ("one hold two",         ["one hold", "two readings", "one goal in", "holding or", "you be the", "follow for"]),
+],
 "UdogiePenalty": [
   ("one clip three",       ["one clip", "spurs say", "a liverpool", "var says", "heres how"]),
   ("liverpool against",    ["liverpool against", "oneall late", "james maddison", "destiny udogie"]),

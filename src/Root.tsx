@@ -56,6 +56,7 @@ import {cityDeduction} from './videos/cityDeduction';
 import {joshuaFuryCards} from './videos/joshuaFuryCards';
 import {chelseaVerdict} from './videos/chelseaVerdict';
 import {udogiePenalty} from './videos/udogiePenalty';
+import {maguirePenalty} from './videos/maguirePenalty';
 import {bellinghamSim} from './videos/bellinghamSim';
 import {tarkowskiRed} from './videos/tarkowskiRed';
 import {brokenLine} from './videos/brokenLine';
@@ -101,7 +102,7 @@ export const Root: React.FC = () => (
       <Composition key={'S' + r.id} id={'Sum-' + r.id} component={SumVideo} defaultProps={{recipe: {...r, series: SERIES[r.id]}}}
         durationInFrames={sumDuration(r)} fps={30} width={1080} height={1920} />
     ))}
-    {[penaltyTry, arendseOffside, knockOnCall, wieseRed, bogleTel, moodieTouch, boksBackline, verstappenRussell, lakaiSteal, vegasMax, yoroRed, psvPenalty, gyokeresHandball, dorguKeeper, opendaPenalty, colesYellow, arendseHipDrop, dupontTears, gyokeresTuckedIn, bellinghamSim, tarkowskiRed, brokenLine, wirtzTouchline, gyokeresAdmitted, chelseaDenied, norrisPenalty, suarezScreen, humeByline, martinezPenalty, palmerColwill, adamsPenalties, ryanPunch, souleDerby, cityDeduction, gyokeresAudio, joshuaFuryCards, chelseaVerdict, udogiePenalty].map((b) => (
+    {[penaltyTry, arendseOffside, knockOnCall, wieseRed, bogleTel, moodieTouch, boksBackline, verstappenRussell, lakaiSteal, vegasMax, yoroRed, psvPenalty, gyokeresHandball, dorguKeeper, opendaPenalty, colesYellow, arendseHipDrop, dupontTears, gyokeresTuckedIn, bellinghamSim, tarkowskiRed, brokenLine, wirtzTouchline, gyokeresAdmitted, chelseaDenied, norrisPenalty, suarezScreen, humeByline, martinezPenalty, palmerColwill, adamsPenalties, ryanPunch, souleDerby, cityDeduction, gyokeresAudio, joshuaFuryCards, chelseaVerdict, udogiePenalty, maguirePenalty].map((b) => (
       <Composition key={'B' + b.id} id={'Sum-' + b.id} component={BoardVideo} defaultProps={{recipe: b}} durationInFrames={boardDuration(b)} fps={30} width={1080} height={1920} />
     ))}
     <Composition id="Wide-Ep1" component={WideVideo} defaultProps={{recipe: ep1}} durationInFrames={wideDuration(ep1)} fps={30} width={1920} height={1080} />

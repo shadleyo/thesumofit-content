@@ -268,3 +268,19 @@
   - "ONE REPORT · INSIDE FUTBOL": John Aldridge on LFC TV, "one of the worst dives I've seen for a long time".
   - "ONE REPORT · SKY SPORTS": Pro Ref had not commented when contacted.
 - NOT used: minute of incident (not reported; TTLAB "just before" 83', Inside Futbol "as the final ten minutes began" — spoken "late on", kicker "minute not reported"); VAR official (not named anywhere); De Zerbi "wait for the excuse like last season" and Hull remarks; Aldridge "should be booked"; Iraola response (Sportskeeda unreadable); racist abuse of Udogie reported by Goal (separate matter, not touched). Positions illustrative. No view taken on the officials.
+## MaguirePenalty (tactic board #36, football-box pitch), Arsenal 3-2 Manchester United, Emirates, Premier League round 16, Sun 20 Dec 2026 — built 21 Dec 2026 (scheduled run, ~05:00 UTC)
+- Calendar: priority 2 (PL/La Liga VAR) live; Sat 19 Dec's flashpoint already built (UdogiePenalty). Sunday's most-discussed call: United's first-half stoppage-time penalty for Gabriel holding Maguire, at 2-0, in a game Arsenal won by one goal. Priorities 1, 3, 5, 7 past; 4 stale; 6/8 no bigger officiating row found.
+- CROSS-VERIFIED:
+  - Arsenal 3-2 Man Utd, Sun 20 Dec 2026, Emirates: ESPN VAR review https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology ; Sky Sports https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty
+  - Arsenal 2-0 up at the time (Tzolis, Hincapie): Football Insider https://www.footballinsider247.com/manchester-united/replays-clearly-show-ex-refs-chief-reacts-to-man-uniteds-controversial-penalty-vs-arsenal ; Goal https://www.goal.com/en-za/news/controversial-penalty-brings-manchester-united-back-to-life-against-arsenal/bltd81e38404f2de82e (2-1 at half-time, United's goal the penalty); GiveMeSport via Yardbarker https://www.yardbarker.com/soccer/articles/premier_league_statement_released_on_arsenal_vs_man_utd_penalty_drama/s1_17898_44739965
+  - 45+2' (Goal, Football Insider, Match Centre post via GiveMeSport; ESPN lists 45'). From a Fernandes free kick (Sky, Goal). Gabriel on Maguire, holding (ESPN, Football Insider, GMS, Goal "grabbed Harry Maguire's shirt"). Gabriel booked (GMS, Football Insider).
+  - Referee Jarred Gillett (ESPN, Sky, Football Insider, GMS); VAR James Bell (ESPN, Football Insider) checked and confirmed (ESPN, Football Insider, GMS, Sky "Gillett and VAR decided").
+  - Fernandes scored (Sky, Goal 45+4', GMS).
+  - Gary Neville: "When I saw it the first time, I thought it was really soft." (Sky; GMS reports him calling it soft.)
+- DISPUTED, shown: holding (Gillett, Bell, Hackett) vs soft / normal contact (Arteta, Neville, ESPN review): Maguire dot `disputed`, "holding?" label, "Holding, or normal contact?".
+- SINGLE-SOURCED, labelled on screen:
+  - "ONE REPORT · GIVEMESPORT": Match Centre wording "Gabriel holding Harry Maguire".
+  - Sky Sports: Arteta "a really sad incident" and "in 24 years that I've been in this league, I haven't seen it" (label "ARTETA, NEVILLE: SKY").
+  - ESPN VAR review (Andy Davies): "poor and surprising", "nothing more than normal football contact" (self-labelled "ESPN VAR review").
+  - "ONE REPORT · FOOTBALL INSIDER": Keith Hackett "replays show clearly that Maguire is being held"; "Well done, Gillett."
+- NOT used: Haaland Snapchat "How on earth is that a pen?" (GMS only); Senderos/Domi (Goal only, broadcast pundits); Keane "stupid" and Wright paraphrases; ESPN's account of the PL explanation ("lower end of the threshold") — paraphrase only; Havertz goal minute and United's second scorer (not needed); league positions (Sky: Arsenal six clear, United bottom — not needed). Positions illustrative. No view taken on the officials.
