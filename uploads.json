@@ -978,5 +978,30 @@
     "youtube_published": "2026-12-22",
     "tiktok_published": "2026-12-22",
     "tiktok_url": "https://www.tiktok.com/@thesumofit.money/video/7721994809451466005"
+  },
+  "GetafePenalty": {
+    "title": "Getafe 1-0 Levante: VAR got it wrong, say Spain's referees. What the penalty changed",
+    "tiktok_caption": "VAR gave the penalty. Two days later, Spain's referees' committee said it shouldn't have stepped in. Take it away and Getafe go from 16th to 19th. Handball, or play on? #laliga #getafe #levante #var #thesumofit",
+    "tags": [
+      "Getafe vs Levante",
+      "Getafe 1-0 Levante",
+      "LaLiga VAR",
+      "Enes Unal penalty",
+      "Ivan Romero handball",
+      "Zaid Romero",
+      "Munuera Montero",
+      "CTA Tiempo de Revision",
+      "VAR error",
+      "handball law",
+      "LaLiga relegation",
+      "LaLiga 2026-27",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "EFE (via Infobae, iusport), El Desmarque, Las Provincias (via 1001RSS), El Gol Digital, Vavel, 7M: penalty, VAR review, CTA verdict (cross-verified). Table: El Gol Digital, La Grada, Promedios. No-penalty table is our calculation, labelled. Single source, labelled: VAR audio wording and Levante's post (EFE). Disputed, shown: arm up before or after contact; minute (85' to 90').",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #38 (board.tsx, football-box pitch)",
+    "vidiq_post_id": "ce16a7f8-bdea-4b27-bf87-77d348e31b2b",
+    "status": "drafted in vidIQ, awaiting Shadley's yes"
   }
 }
