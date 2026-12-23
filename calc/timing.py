@@ -6,6 +6,18 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"GetafePenalty": [
+  ("spains referees",      ["spains referees", "one penalty", "three points", "zero given", "heres how"]),
+  ("getafe against",       ["getafe against", "both teams", "its nilnil", "and its almost"]),
+  ("a corner",             ["a corner", "getafes zaid", "it hits", "who has"]),
+  ("referee jos",          ["referee jos", "plays on", "then var", "he gives", "enes", "onenil"]),
+  ("on the audio",         ["on the audio", "hes facing", "but the arm", "and then goes", "levantes reply", "could it", "after the collision"]),
+  ("what the law",         ["what the law", "its handball", "makes the body"]),
+  ("then two days",        ["then two", "whether to", "highly open", "the referees decision", "var should"]),
+  ("now the numbers",      ["now the numbers", "getafe sixteen", "sixteenth", "levante thirteen", "eighteenth", "in the bottom"]),
+  ("no penalty with",      ["no penalty", "with nothing", "nilnil", "three teams", "on goal", "celta", "levante are", "and getafe", "nineteenth"]),
+  ("one arm",              ["one arm", "two points", "one point", "handball or", "you be the", "follow for"]),
+],
 "AlyssonRed": [
   ("one tackle two",       ["one tackle", "two cards", "first its", "then the referee", "heres how"]),
   ("chelsea against",      ["chelsea against", "villa are twonil", "but theyve", "since the"]),
