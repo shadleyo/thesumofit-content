@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"DorguPenalty": [
+  ("should it have",       ["should it", "three to two", "should var", "four to one", "heres how"]),
+  ("crystal palace",       ["crystal palace", "palace are", "about fifteen"]),
+  ("a united corner",      ["a united", "patrick dorgu", "palaces jaydee", "contact", "dorgu goes down"]),
+  ("referee simon",        ["referee simon", "var paul", "then bryan", "it ends"]),
+  ("ten days",             ["ten days", "five members", "three say", "and blocked", "two say"]),
+  ("so why was",           ["so why", "because the panel", "it wasnt clear"]),
+  ("now the numbers",      ["now the numbers", "united are", "for the first", "eleven points", "palace have", "and sit"]),
+  ("now give united",      ["now give", "say they", "and nothing", "twotwo", "united twelve", "eighteenth", "palace ten", "twentieth", "they swap"]),
+  ("one corner",           ["one corner", "three to two", "four to one", "two places", "penalty or", "you be the", "follow for"]),
+],
 "GetafePenalty": [
   ("spains referees",      ["spains referees", "one penalty", "three points", "zero given", "heres how"]),
   ("getafe against",       ["getafe against", "both teams", "its nilnil", "and its almost"]),
