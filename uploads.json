@@ -1008,5 +1008,31 @@
     "youtube_published": "2026-12-23",
     "tiktok_published": "2026-12-23",
     "tiktok_url": "https://www.tiktok.com/@thesumofit.money/video/7722473052990459156"
+  },
+  "DorguPenalty": {
+    "title": "Man United's penalty at Palace: the panel says yes, 3-2. VAR's silence? Right, 4-1",
+    "tiktok_caption": "The panel says Man United should have had a penalty at Palace, 3-2. It also says VAR was right to stay out, 4-1. Score it and the two clubs swap places in the table. Penalty, or play on? #premierleague #manutd #crystalpalace #var #thesumofit",
+    "tags": [
+      "Crystal Palace vs Man United",
+      "Man United penalty",
+      "Patrick Dorgu",
+      "Jaydee Canvot",
+      "KMI panel",
+      "Key Match Incidents panel",
+      "VAR error",
+      "Simon Hooper",
+      "Paul Howard VAR",
+      "Premier League VAR",
+      "Man United bottom at Christmas",
+      "Premier League table",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "ESPN, Goal, SI, Brit Brief, Evening Standard, The Peoples Person: incident and KMI panel votes (cross-verified). Dissent wording: Evening Standard, Brit Brief. Table: Sky Sports, Energy Radio. With-penalty table is our calculation, labelled. No exact minute reported, shown.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #39 (board.tsx, football-box pitch)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "vidiq_post_id": "742a52bf-5603-490f-aa69-cea132fb0369",
+    "vidiq_revision": "05869be1-8e857605"
   }
 }
