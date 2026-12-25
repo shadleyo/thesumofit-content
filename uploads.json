@@ -1034,5 +1034,32 @@
     "status": "drafted in vidIQ, awaiting Shadley's yes",
     "vidiq_post_id": "742a52bf-5603-490f-aa69-cea132fb0369",
     "vidiq_revision": "05869be1-8e857605"
+  },
+  "FoucheRed": {
+    "title": "Fouché's red card was rescinded. The Stormers had already played 20 minutes a man down",
+    "tiktok_caption": "A red card, then four days later no red card. The Stormers had already played 20 minutes a man down, when a yellow would have been 10. What did it cost them? Yellow, or red? #rugby #urc #stormers #lionsrugby #thesumofit",
+    "tags": [
+      "Neethling Fouché",
+      "Fouche red card",
+      "Stormers vs Lions",
+      "Stormers 57-15 Lions",
+      "red card rescinded",
+      "20 minute red card",
+      "URC 2026-27",
+      "United Rugby Championship",
+      "PJ Botha",
+      "Griffin Colby",
+      "Law 9.20",
+      "rugby laws",
+      "South African rugby",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "rugby365, SA Rugby Magazine, IOL, ruggas: card and panel decision (cross-verified). rugby365, SA Rugby Magazine: no Lions points in the 20 minutes. AFREEQUE: 3-0 rest of half (sequences agree). World Rugby: law. Extra-minutes sum is ours, labelled. Conflicts shown: 20' or 21'; Lions coach's three tries.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #40 (board.tsx, plain pitch)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "vidiq_post_id": "b2788633-93c9-4d42-9aef-8d4958601534",
+    "vidiq_revision": "177ec68f-81816df4"
   }
 }
