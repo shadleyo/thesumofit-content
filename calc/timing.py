@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"FoucheRed": [
+  ("a red card then",      ["a red card", "then four", "no red", "so what", "heres how"]),
+  ("the stormers against", ["the stormers", "a south", "twenty minutes", "the stormers lead"]),
+  ("a ruck",               ["a ruck", "the lions pj", "stormers prop", "contact", "no arms"]),
+  ("referee griffin",      ["referee griffin", "then it goes", "and yellow", "a twentyminute", "match is over", "a man short"]),
+  ("what does the",        ["what does", "you cant", "and charging", "without binding"]),
+  ("then the disciplinary", ["then the", "three members", "no contact", "no breach", "the red card", "yellow was", "red card rescinded"]),
+  ("now the numbers",      ["now the numbers", "a yellow", "this red", "thats ten", "and on a", "the last"]),
+  ("so what did the",      ["so what", "nothing", "the match reports", "threenil", "final score"]),
+  ("one cleanout",         ["one cleanout", "ten extra", "zero points", "yellow or", "you be the", "follow for"]),
+],
 "DorguPenalty": [
   ("should it have",       ["should it", "three to two", "should var", "four to one", "heres how"]),
   ("crystal palace",       ["crystal palace", "palace are", "about fifteen"]),
