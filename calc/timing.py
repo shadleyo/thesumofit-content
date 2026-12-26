@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"SecondYellows": [
+  ("two second yellows same", ["two second", "same round", "var wiped", "and let", "heres how"]),
+  ("sunday stadium",       ["sunday", "crystal palace", "dario", "now he", "second yellow", "hes off"]),
+  ("then var sends",       ["then var", "it was diarra", "card rescinded", "and before", "scores again"]),
+  ("monday stamford",      ["monday", "aston villa", "is already", "fiftyfive", "plays the ball", "pushes him", "second yellow", "and this time"]),
+  ("what the rule",        ["what the", "var can", "but only", "the bbcs", "it must"]),
+  ("so run both",          ["so run", "was the one", "wiped", "did commit", "soft or"]),
+  ("then the verdicts",    ["then the", "gary neville", "villa captain", "unai emery"]),
+  ("now the price",        ["now the price", "one goal before", "one goal after", "a second red", "so two", "leeds and"]),
+  ("one rule two",         ["one rule", "two second", "one wiped", "one kept", "should too", "you be the", "follow for"]),
+],
 "FoucheRed": [
   ("a red card then",      ["a red card", "then four", "no red", "so what", "heres how"]),
   ("the stormers against", ["the stormers", "a south", "twenty minutes", "the stormers lead"]),
