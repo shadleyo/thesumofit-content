@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"HenryNoBall": [
+  ("two wickets two",      ["two wickets", "two front", "one third", "the first batter", "the second", "heres how"]),
+  ("perth the first",      ["perth", "new zealands", "pat cummins", "phillips pulls", "onehanded", "hes out"]),
+  ("then the tv",          ["then the", "checks the", "cummins is", "no ball", "phillips stays", "seventynine"]),
+  ("boxing day",           ["boxing", "australias", "matt henry", "tom latham", "second slip"]),
+  ("holdstock checks",     ["holdstock", "this time", "a sliver", "fair ball", "clayton is", "the crowd"]),
+  ("what the law",         ["what the", "some part", "on the ground", "or raised", "and the crease", "so touching", "a sliver"]),
+  ("then the verdicts",    ["then the", "ricky", "i cant see", "jason", "darren", "kerry"]),
+  ("now the price",        ["now the price", "phillips got", "clayton got", "off twelve"]),
+  ("one law one",          ["one law", "one umpire", "two opposite", "was there", "you be the", "follow for"]),
+],
 "SecondYellows": [
   ("two second yellows same", ["two second", "same round", "var wiped", "and let", "heres how"]),
   ("sunday stadium",       ["sunday", "crystal palace", "dario", "now he", "second yellow", "hes off"]),

@@ -31,13 +31,16 @@ export type Overlay =
   | {type: 'path'; from: number; to: number; pts: [number, number][]; color?: string}
   | {type: 'zone'; from: number; to: number; x: number; y: number; w: number; h: number}
   | {type: 'card'; from: number; to: number; x: number; y: number; color?: 'yellow' | 'red'}
-  | {type: 'burst'; from: number; to: number; x: number; y: number};
+  | {type: 'burst'; from: number; to: number; x: number; y: number}
+  // cricket front-foot close-up, seen from above, bowling left to right. kf: [frame, heel position in px from the popping crease
+  // (the BACK edge of the white line); negative = behind it]. top: screen y. lift: heel raised between these frames. Illustrative only.
+  | {type: 'crease'; from: number; to: number; top: number; kf: [number, number][]; lift?: [number, number]; disputed?: boolean; bootColor?: string; tag?: string};
 export type Big = {from: number; to: number; y: number; lines: {at: number; text: string; tone?: 'cream' | 'gold' | 'red' | 'navy'; size?: number; strike?: number}[]};
 export type BoardRecipe = {
   id: string; audio?: string; dur: number; series: string; match: string; note: string;
   teams: {a: string; b: string; aColor?: string; bColor?: string};
   dots: Dot[]; ball: KF[]; captions: Caption[]; overlays: Overlay[]; bigs: Big[];
-  pitch?: 'rugby' | 'football' | 'football-box' | 'football-touchline' | 'track' | 'plain';  // plain: stripes only, no markings (points ladders, tables)
+  pitch?: 'rugby' | 'football' | 'football-box' | 'football-touchline' | 'track' | 'plain' | 'cricket';  // plain: stripes only, no markings (points ladders, tables)
    // default rugby (try line + 22); football: halfway + centre circle;
   // football-box: the goal end (goal line at y=0, goal centred at x=16.9, six-yard box, 16.5 m penalty-area edge, spot, D);
   // football-touchline: plain stripes with only the touchline on the right (x = 31), for ball-in/out-of-play calls;
@@ -167,6 +170,48 @@ const PlainPitch: React.FC<{P: Theme}> = ({P}) => (
   </AbsoluteFill>
 );
 
+// Cricket: grass with the 22-yard pitch down the middle (x = 15.5, bowling stumps at y = 0, batting stumps at y = 20.1).
+// Popping creases 1.22 m in front of the stumps. A red ball is drawn.
+const CX = 15.5;
+const CricketPitch: React.FC<{P: Theme}> = ({P}) => (
+  <AbsoluteFill>
+    <PlainPitch P={P} />
+    <div style={{position: 'absolute', left: X(CX - 1.9), width: 3.8 * M, top: Y(-1.3), height: 22.7 * M, background: '#B9A67C', opacity: 0.92}} />
+    {[[0, 1.22], [20.12, -1.22]].map(([y, d]) => (
+      <React.Fragment key={y}>
+        <div style={{position: 'absolute', left: X(CX - 1.32), width: 2.64 * M, top: Y(y) - 2, height: 4, background: '#fff'}} />
+        <div style={{position: 'absolute', left: X(CX - 1.9), width: 3.8 * M, top: Y(y + d) - 2, height: 4, background: '#fff'}} />
+        {[-1, 0, 1].map((k) => <div key={k} style={{position: 'absolute', left: X(CX) + k * 9 - 4, top: Y(y) - 4, width: 8, height: 8, borderRadius: 4, background: P.ink}} />)}
+      </React.Fragment>
+    ))}
+  </AbsoluteFill>
+);
+
+const CreaseCloseUp: React.FC<{P: Theme; f: number; v: number; o: Extract<Overlay, {type: 'crease'}>}> = ({P, f, v, o}) => {
+  const W = 960, H = 430, C = 520, LINE = 64;  // C: back edge of the white line
+  let heel = o.kf[0][1];
+  for (let i = 1; i < o.kf.length; i++) if (f > o.kf[i - 1][0]) heel = interpolate(f, [o.kf[i - 1][0], o.kf[i][0]], [o.kf[i - 1][1], o.kf[i][1]], {...clamp, easing: Easing.out(Easing.quad)});
+  const lift = o.lift ? vis(f, o.lift[0], o.lift[1]) : 0;
+  const mono = {fontFamily: MONO, fontSize: 21, letterSpacing: 3} as const;
+  return (
+    <div style={{position: 'absolute', left: 60, top: o.top, width: W, height: H, borderRadius: 14, overflow: 'hidden', background: '#BBA77B', border: `4px solid ${P.cream}`, opacity: v, boxShadow: '0 12px 30px rgba(0,0,0,0.35)'}}>
+      <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
+        <rect x={C} y={0} width={LINE} height={H} fill="#FBFAF5" />
+        <g transform={`translate(${C + heel},${H / 2 + 6})`}>
+          <path d="M8,0 C8,-52 60,-62 120,-52 C170,-44 200,-66 270,-66 C340,-66 384,-36 384,2 C384,44 336,66 270,62 C200,58 170,42 120,48 C60,56 8,50 8,0 Z" fill="rgba(0,0,0,0.28)" transform={`translate(${6 + lift * 12},${10 + lift * 22})`} />
+          <path d="M0,0 C0,-52 52,-62 112,-52 C162,-44 192,-66 262,-66 C332,-66 376,-36 376,2 C376,44 328,66 262,62 C192,58 162,42 112,48 C52,56 0,50 0,0 Z" fill={o.bootColor ?? '#F7F5EF'} fillOpacity={o.disputed ? 0.8 : 1} stroke={P.ink} strokeWidth={5} strokeDasharray={o.disputed ? '14 10' : undefined} />
+          {[150, 185, 220].map((x) => <line key={x} x1={x} y1={-24} x2={x + 14} y2={24} stroke={P.ink} strokeWidth={5} strokeLinecap="round" opacity={0.65} />)}
+        </g>
+        <line x1={C} y1={0} x2={C} y2={H} stroke={P.red} strokeWidth={5} strokeDasharray="16 10" />
+      </svg>
+      <div style={{...mono, position: 'absolute', left: 24, top: 18, color: P.ink}}>BEHIND THE LINE</div>
+      <div style={{...mono, position: 'absolute', right: 24, top: 18, color: P.ink}}>IN FRONT →</div>
+      <div style={{...mono, position: 'absolute', right: W - C + 16, bottom: 16, color: P.red, fontWeight: 500}}>THE CREASE = BACK EDGE</div>
+      <div style={{...mono, position: 'absolute', right: 24, bottom: 16, color: P.ink, fontSize: 18}}>{o.tag ?? 'ILLUSTRATIVE'}</div>
+    </div>
+  );
+};
+
 // F1 straight: dark asphalt, white track-limit lines, red/white kerbing on the apex edge, a turn-number readout.
 // Reuses the same X/Y coordinate frame as the pitches so dots, paths and overlays need no special-casing.
 const TrackSurface: React.FC<{label?: string}> = ({label = 'TRACK LIMIT'}) => (
@@ -225,7 +270,7 @@ export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
   return (
     <AbsoluteFill style={{background: P.bg}}>
       {r.audio && <Audio src={staticFile(r.audio)} />}
-      {isTrack ? <TrackSurface label={r.trackLabel} /> : r.pitch === 'football' ? <FootballPitch P={P} /> : r.pitch === 'football-box' ? <FootballBox P={P} /> : r.pitch === 'football-touchline' ? <FootballTouchline P={P} /> : r.pitch === 'plain' ? <PlainPitch P={P} /> : <Pitch P={P} />}
+      {isTrack ? <TrackSurface label={r.trackLabel} /> : r.pitch === 'football' ? <FootballPitch P={P} /> : r.pitch === 'football-box' ? <FootballBox P={P} /> : r.pitch === 'football-touchline' ? <FootballTouchline P={P} /> : r.pitch === 'plain' ? <PlainPitch P={P} /> : r.pitch === 'cricket' ? <CricketPitch P={P} /> : <Pitch P={P} />}
       {isTrack && <HUDCorners />}
       {P.glow && <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 60% at 50% 48%, rgba(255,255,255,0.045) 0%, transparent 55%, rgba(0,0,0,0.7) 100%)'}} />}
       {P.glow && <AbsoluteFill style={{background: 'linear-gradient(180deg, #030303 0px, rgba(3,3,3,0.92) 420px, transparent 560px)'}} />}
@@ -266,12 +311,13 @@ export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
         );
       })}
       {/* ball (F1 track has no ball) */}
-      {!isTrack && <div style={{position: 'absolute', left: X(bx) - 15, top: Y(by) - ((r.roundBall ?? r.pitch?.startsWith('football')) ? 15 : 11), width: 30, height: (r.roundBall ?? r.pitch?.startsWith('football')) ? 30 : 22, borderRadius: '50%', background: '#fff', border: `3px solid ${P.ink}`, opacity: sp(r.ball[0][0] - 6) * (r.ballUntil ? interpolate(f, [r.ballUntil - 12, r.ballUntil], [1, 0], clamp) : 1), boxShadow: '0 3px 8px rgba(0,0,0,0.4)'}} />}
+      {!isTrack && <div style={{position: 'absolute', left: X(bx) - 15, top: Y(by) - ((r.roundBall ?? (r.pitch === 'cricket' || r.pitch?.startsWith('football'))) ? 15 : 11), width: 30, height: (r.roundBall ?? (r.pitch === 'cricket' || r.pitch?.startsWith('football'))) ? 30 : 22, borderRadius: '50%', background: r.pitch === 'cricket' ? '#B3122A' : '#fff', border: `3px solid ${r.pitch === 'cricket' ? '#fff' : P.ink}`, opacity: sp(r.ball[0][0] - 6) * (r.ballUntil ? interpolate(f, [r.ballUntil - 12, r.ballUntil], [1, 0], clamp) : 1), boxShadow: '0 3px 8px rgba(0,0,0,0.4)'}} />}
       {/* labels, cards, bursts above the players */}
       {r.overlays.map((o, i) => {
         const v = vis(f, o.from, o.to); if (v <= 0) return null;
         const s = sp(o.from);
         if (o.type === 'label') return <div key={i} style={{position: 'absolute', left: X(o.x), top: Y(o.y), opacity: v, transform: 'translate(-50%,-50%)'}}><Chip P={P} text={o.text} tone={o.tone} size={o.size ?? 34} s={s} /></div>;
+        if (o.type === 'crease') return <CreaseCloseUp key={i} P={P} f={f} v={v} o={o} />;
         if (o.type === 'card') return <div key={i} style={{position: 'absolute', left: X(o.x) - 26, top: Y(o.y) - 38, width: 52, height: 76, borderRadius: 7, background: o.color === 'red' ? P.red : P.yellow, border: `3px solid ${P.ink}`, opacity: v, transform: `rotate(${-10 + 10 * s}deg) scale(${s})`, boxShadow: '0 6px 14px rgba(0,0,0,0.4)'}} />;
         if (o.type === 'burst') return <div key={i} style={{position: 'absolute', left: X(o.x) - 60, top: Y(o.y) - 60, width: 120, height: 120, borderRadius: 60, border: `${P.glow ? 4 : 8}px solid ${P.burst}`, boxShadow: P.glow ? '0 0 30px rgba(255,255,255,0.5)' : undefined, opacity: v * (1 - interpolate(f, [o.from, o.from + 26], [0, 1], clamp) * 0.6), transform: `scale(${0.4 + interpolate(f, [o.from, o.from + 26], [0, 1.2], clamp)})`}} />;
         return null;
