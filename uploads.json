@@ -1097,5 +1097,33 @@
     "tiktok_published": "2026-12-26",
     "tiktok_url": "https://www.tiktok.com/@thesumofit.money/video/7723521476518841607",
     "published_via": "vidiq"
+  },
+  "HenryNoBall": {
+    "title": "Two front feet, one third umpire: why Phillips was called back and Clayton was out",
+    "tiktok_caption": "Same third umpire, two front feet. Phillips was called back and made 26 more. Clayton was out for 1. Was there a sliver of boot behind the line? #cricket #ausvnz #boxingdaytest #noball #thesumofit",
+    "tags": [
+      "Jack Clayton no ball",
+      "Matt Henry no ball",
+      "Boxing Day Test 2026",
+      "Australia vs New Zealand",
+      "Pat Cummins no ball",
+      "Glenn Phillips",
+      "Adrian Holdstock",
+      "third umpire",
+      "front foot no ball",
+      "Ricky Ponting",
+      "MCG Test",
+      "cricket laws",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "ABC, Cricket Times, Nation Press, News Beep: Clayton dismissal and Holdstock's call (cross-verified). ABC, AAP, Crex: Phillips no ball on 53, made 79 (cross-verified). CricketNews, Archyde: Holdstock TV umpire in Perth. ICC clauses 7 and 21.5.2: law. 26 extra runs is our sum. Margin at the MCG unmeasured and disputed, shown.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #42 (board.tsx, cricket pitch + crease close-up)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2026-12-27",
+    "vidiq_post_id": "ebed6c7c-ebba-4e4f-9aa7-80962cb83253",
+    "vidiq_revision": "42eeff9c-dff608e7",
+    "published_via": "vidiq (pending approval)"
   }
 }
