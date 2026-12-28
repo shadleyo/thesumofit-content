@@ -1125,5 +1125,34 @@
     "vidiq_post_id": "ebed6c7c-ebba-4e4f-9aa7-80962cb83253",
     "vidiq_revision": "42eeff9c-dff608e7",
     "published_via": "vidiq (pending approval)"
+  },
+  "HavertzArm": {
+    "title": "Did Havertz's goal come off his arm? Rule it out, and Man United are in the bottom three",
+    "tiktok_caption": "Did it hit Havertz's arm? VAR said nothing conclusive. Rule the goal out and Palace gain two points, and Man United drop into the bottom three. Goal, or handball? #premierleague #arsenal #crystalpalace #var #thesumofit",
+    "tags": [
+      "Kai Havertz handball",
+      "Havertz goal",
+      "Crystal Palace vs Arsenal",
+      "Crystal Palace 1-1 Arsenal",
+      "VAR controversy",
+      "Thomas Frank VAR",
+      "John Brooks VAR",
+      "Paul Tierney",
+      "handball law",
+      "Premier League table",
+      "Man United bottom three",
+      "Roy Keane",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "Sky, ESPN, Yardbarker: goals (cross-verified). BBC, Yardbarker, Brit Brief: VAR check (cross-verified). FA Law 12: law. Sky: table after 17. Smith and Keane quotes: BBC only. Counterfactual table is our sum, labelled. Whether the ball touched the arm is disputed, shown.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #43 (board.tsx, football-box pitch)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2026-12-28",
+    "stale_after": "2026-12-30 19:30 GMT (Palace, Man United and Fulham kick off; the table is after 17 games)",
+    "vidiq_post_id": "abea775c-e646-418c-9b3b-14df4ad7b9ba",
+    "vidiq_revision": "4b264826-7cbf441f",
+    "published_via": "vidiq (pending approval)"
   }
 }
