@@ -361,3 +361,18 @@ Calendar slot: priority 4 (Test cricket umpiring/DRS flashpoints). The calendar'
 - DISPUTED, shown: whether any of Henry's boot was behind the line (dashed boot, "DISPUTED"; two commentators each way).
 - No outlet gives a measured margin at the MCG: foot positions labelled illustrative / not to scale. Fielding positions illustrative.
 - NOT used: Wisden's comparison piece (page would not load); on-field umpire Paleker "as close as it could possibly be" (Archyde only); fan images; any claim the two margins were equal. No view taken on the officials.
+
+## HavertzArm (tactic board #43, football-box pitch), Premier League round 17: Crystal Palace 1-1 Arsenal, Selhurst Park, Sun 27 Dec 2026 — built 28 Dec 2026 (scheduled run)
+Calendar slot: priority 2 (Premier League weekend VAR calls).
+- CROSS-VERIFIED:
+  - Havertz 71' from Odegaard's lofted pass, past Henderson; Disasi header 80' from Kamada's free kick; 1-1: Sky https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606 ; ESPN https://www.espn.com/soccer/report/_/gameId/401878735 ; Yardbarker https://www.yardbarker.com/soccer/articles/crystal_palace_vs_arsenal_premier_league_explain_why_havertzs_goal_stood/s1_17898_44767099
+  - "We've [got] absolutely nothing conclusive on possible handball", from the Premier League Match Centre post: BBC via Yahoo https://sports.yahoo.com/soccer/articles/var-needs-more-cameras-frank-230436578.html ; https://www.nowarsenal.com/latest-news/premier-league-release-official-statement-on-kai-havertz-goal-v-crystal-palace/ ; Yardbarker
+  - VAR John Brooks, referee Paul Tierney: Yardbarker ; Brit Brief https://britbrief.co.uk/sports/football/frank-fumes-over-clear-havertz-handball-in-palace-draw.html
+  - Frank "It's clear that it hits his arm": Brit Brief ; Hayters via Yahoo https://sports.yahoo.com/soccer/articles/clear-hits-arm-frank-frustrated-214700045.html
+  - Law 12, scoring "immediately after the ball has touched their hand/arm, even if accidental": FA https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-12---fouls-and-misconduct ; quoted by BBC
+  - Table after 17: Utd 17th 14 (-12), Fulham 18th 13 (-12), Palace 19th 13 (-16), Ipswich 20th 13 (-17): Sky https://www.skysports.com/football/crystal-palace-vs-arsenal/table/7008379296317574232 ; ESPN and BBC agree on points and order
+- ONE REPORT (BBC): Smith "it does touch his arm" / "the last angle we saw you couldn't tell"; Keane "I agree with VAR on this one", both said on Sky Sports.
+- OUR SUM, labelled: goal out, nothing else changed: Palace win 1-0, 15 pts, 17th; Utd 14, 18th; Fulham 19th; Ipswich 20th. (Arsenal's lead over City would be 3, not 4.)
+- DISPUTED, shown: whether the ball touched the arm. BBC says replays showed it did; VAR nothing conclusive; pundits split.
+- NOT used: ESPN's "controlled it with his knee"; Dowman simulation booking; Arsenal's next fixture (sources conflict). Position of the control not reported: illustrative. No view taken on the officials.
+- STALE RISK: "after 17 games" table is dated by round 18 (from 29 Dec); the KMI panel or Pro Ref may rule on the call.

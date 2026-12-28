@@ -6,6 +6,17 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"HavertzArm": [
+  ("one touch did",        ["one touch", "did it", "the answer", "and it could", "heres how"]),
+  ("selhurst park",        ["selhurst", "crystal palace", "seventyone"]),
+  ("martin odegaard",      ["martin", "over the top", "kai", "he brings", "then he", "onenil"]),
+  ("var john",             ["var john", "he tells", "absolutely", "the goal stands", "nine minutes", "it ends"]),
+  ("what the law",         ["what the", "if you score", "hand or", "its a handball", "even if", "so theres", "did it"]),
+  ("then the verdicts",    ["then the", "palace manager", "its clear", "alan smith", "it does", "but he", "roy keane", "i agree"]),
+  ("now the table",        ["now the table", "united are", "palace are"]),
+  ("now rule that",        ["now rule", "and say", "palace win", "fifteen points", "united drop", "into the"]),
+  ("one touch two",        ["one touch", "two points", "two clubs", "goal or", "you be the", "follow for"]),
+],
 "HenryNoBall": [
   ("two wickets two",      ["two wickets", "two front", "one third", "the first batter", "the second", "heres how"]),
   ("perth the first",      ["perth", "new zealands", "pat cummins", "phillips pulls", "onehanded", "hes out"]),
