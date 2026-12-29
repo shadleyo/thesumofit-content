@@ -1154,5 +1154,33 @@
     "vidiq_post_id": "abea775c-e646-418c-9b3b-14df4ad7b9ba",
     "vidiq_revision": "4b264826-7cbf441f",
     "published_via": "vidiq (pending approval)"
+  },
+  "GomezMinute": {
+    "title": "Gomez was off for one minute. Hull scored in 47 seconds. Would the old rule have saved Liverpool?",
+    "tiktok_caption": "Told to leave the pitch for one minute. Hull scored in 47 seconds. And Joe Gomez says he never asked for treatment. Fair rule, or free goal? #premierleague #liverpool #hullcity #football #thesumofit",
+    "tags": [
+      "Joe Gomez",
+      "Hull City vs Liverpool",
+      "Hull 1-1 Liverpool",
+      "John Egan goal",
+      "one minute injury rule",
+      "Premier League new rules",
+      "Law 5 injuries",
+      "Darren England referee",
+      "Andoni Iraola",
+      "Jamie Carragher",
+      "Dermot Gallagher",
+      "Liverpool controversy",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "Sky, Standard, GiveMeSport, 101 Great Goals, BBC copy: goals, stoppage, no foul (cross-verified). IFAB, FA: Law 5. 47 seconds: Sky only, labelled. Who caught Gomez (Crooks or Ansah): disputed, shown. 47 - 30 = 17 is our sum; restart time not reported, said so.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #44 (board.tsx, football-box pitch, clock overlay)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2026-12-29",
+    "vidiq_post_id": "40a8908c-38e8-4b25-8fce-4976a30a3a9b",
+    "vidiq_revision": "6b07f46a-a55d7daf",
+    "published_via": "vidiq (pending approval)"
   }
 }
