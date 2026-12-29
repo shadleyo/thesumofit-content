@@ -34,7 +34,10 @@ export type Overlay =
   | {type: 'burst'; from: number; to: number; x: number; y: number}
   // cricket front-foot close-up, seen from above, bowling left to right. kf: [frame, heel position in px from the popping crease
   // (the BACK edge of the white line); negative = behind it]. top: screen y. lift: heel raised between these frames. Illustrative only.
-  | {type: 'crease'; from: number; to: number; top: number; kf: [number, number][]; lift?: [number, number]; disputed?: boolean; bootColor?: string; tag?: string};
+  | {type: 'crease'; from: number; to: number; top: number; kf: [number, number][]; lift?: [number, number]; disputed?: boolean; bootColor?: string; tag?: string}
+  // seconds bar, 0 to max. kf: [frame, seconds] drives the fill and the readout; marks appear at their frame; span brackets a stretch.
+  | {type: 'clock'; from: number; to: number; top: number; max: number; title: string; kf: [number, number][];
+     marks?: {at: number; sec: number; text: string; tone?: 'gold' | 'red' | 'cream'}[]; span?: {at: number; a: number; b: number; text: string}};
 export type Big = {from: number; to: number; y: number; lines: {at: number; text: string; tone?: 'cream' | 'gold' | 'red' | 'navy'; size?: number; strike?: number}[]};
 export type BoardRecipe = {
   id: string; audio?: string; dur: number; series: string; match: string; note: string;
@@ -212,6 +215,37 @@ const CreaseCloseUp: React.FC<{P: Theme; f: number; v: number; o: Extract<Overla
   );
 };
 
+const ClockBar: React.FC<{P: Theme; f: number; v: number; o: Extract<Overlay, {type: 'clock'}>}> = ({P, f, v, o}) => {
+  const W = 960, L = 50, BW = W - 2 * L, H = 330, BY = 176;
+  let sec = o.kf[0][1];
+  for (let i = 1; i < o.kf.length; i++) if (f > o.kf[i - 1][0]) sec = interpolate(f, [o.kf[i - 1][0], o.kf[i][0]], [o.kf[i - 1][1], o.kf[i][1]], clamp);
+  const px = (n: number) => L + (n / o.max) * BW;
+  const mono = {fontFamily: MONO, fontSize: 22, letterSpacing: 2, position: 'absolute', whiteSpace: 'nowrap'} as const;
+  const tone = {gold: P.gold, red: '#FF5A6E', cream: P.cream};
+  const spanV = o.span ? interpolate(f, [o.span.at, o.span.at + 14], [0, 1], clamp) : 0;
+  return (
+    <div style={{position: 'absolute', left: 60, top: o.top, width: W, height: H, borderRadius: 14, background: P.navy, border: `3px solid ${P.cream}`, opacity: v, boxShadow: '0 12px 30px rgba(0,0,0,0.35)'}}>
+      <div style={{...mono, left: L, top: 26, color: P.cream}}>{o.title}</div>
+      <div style={{position: 'absolute', right: L, top: 10, fontFamily: SERIF, fontWeight: 700, fontSize: 60, color: P.cream}}>{Math.round(sec)}s</div>
+      <div style={{position: 'absolute', left: L, top: BY, width: BW, height: 34, background: 'rgba(255,255,255,0.14)', borderRadius: 6}} />
+      <div style={{position: 'absolute', left: L, top: BY, width: (sec / o.max) * BW, height: 34, background: P.gold, borderRadius: 6}} />
+      {o.span && spanV > 0 && <>
+        <div style={{position: 'absolute', left: px(o.span.a), top: BY, width: (px(o.span.b) - px(o.span.a)) * spanV, height: 34, background: P.red}} />
+        <div style={{...mono, left: px((o.span.a + o.span.b) / 2), top: BY + 3, transform: 'translateX(-50%)', color: '#fff', opacity: spanV}}>{o.span.text}</div>
+      </>}
+      {[0, o.max].map((n) => <div key={n} style={{...mono, left: px(n), top: BY + 46, transform: 'translateX(-50%)', color: P.sub}}>{n}</div>)}
+      {(o.marks ?? []).map((m, i) => {
+        const a = interpolate(f, [m.at, m.at + 10], [0, 1], clamp); if (a <= 0) return null;
+        return <React.Fragment key={i}>
+          <div style={{position: 'absolute', left: px(m.sec) - 3, top: BY - 26, width: 6, height: 86, background: tone[m.tone ?? 'cream'], opacity: a}} />
+          <div style={{...mono, left: px(m.sec), top: BY - 60, transform: 'translateX(-50%)', color: tone[m.tone ?? 'cream'], opacity: a}}>{m.text}</div>
+          <div style={{...mono, left: px(m.sec), top: BY + 66, transform: 'translateX(-50%)', color: tone[m.tone ?? 'cream'], opacity: a, fontSize: 30}}>{m.sec}</div>
+        </React.Fragment>;
+      })}
+    </div>
+  );
+};
+
 // F1 straight: dark asphalt, white track-limit lines, red/white kerbing on the apex edge, a turn-number readout.
 // Reuses the same X/Y coordinate frame as the pitches so dots, paths and overlays need no special-casing.
 const TrackSurface: React.FC<{label?: string}> = ({label = 'TRACK LIMIT'}) => (
@@ -317,6 +351,7 @@ export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
         const v = vis(f, o.from, o.to); if (v <= 0) return null;
         const s = sp(o.from);
         if (o.type === 'label') return <div key={i} style={{position: 'absolute', left: X(o.x), top: Y(o.y), opacity: v, transform: 'translate(-50%,-50%)'}}><Chip P={P} text={o.text} tone={o.tone} size={o.size ?? 34} s={s} /></div>;
+        if (o.type === 'clock') return <ClockBar key={i} P={P} f={f} v={v} o={o} />;
         if (o.type === 'crease') return <CreaseCloseUp key={i} P={P} f={f} v={v} o={o} />;
         if (o.type === 'card') return <div key={i} style={{position: 'absolute', left: X(o.x) - 26, top: Y(o.y) - 38, width: 52, height: 76, borderRadius: 7, background: o.color === 'red' ? P.red : P.yellow, border: `3px solid ${P.ink}`, opacity: v, transform: `rotate(${-10 + 10 * s}deg) scale(${s})`, boxShadow: '0 6px 14px rgba(0,0,0,0.4)'}} />;
         if (o.type === 'burst') return <div key={i} style={{position: 'absolute', left: X(o.x) - 60, top: Y(o.y) - 60, width: 120, height: 120, borderRadius: 60, border: `${P.glow ? 4 : 8}px solid ${P.burst}`, boxShadow: P.glow ? '0 0 30px rgba(255,255,255,0.5)' : undefined, opacity: v * (1 - interpolate(f, [o.from, o.from + 26], [0, 1], clamp) * 0.6), transform: `scale(${0.4 + interpolate(f, [o.from, o.from + 26], [0, 1.2], clamp)})`}} />;

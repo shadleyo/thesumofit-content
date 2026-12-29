@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"GomezMinute": [
+  ("one minute off",       ["one minute", "fortyseven", "and he says", "heres how"]),
+  ("boxing day hull",      ["boxing", "liverpool lead", "almost an"]),
+  ("a hull cross",         ["a hull cross", "joe gomez", "caught by", "reports disagree", "referee darren", "he gives no", "gomez gets", "but england", "for one minute"]),
+  ("play restarts its",    ["play restarts", "its eleven", "sorba", "john egan", "oneone", "skys count", "fortyseven"]),
+  ("what the law",         ["what the", "if play", "you can come", "treated or", "last season", "it was thirty", "his way", "there wasnt"]),
+  ("then the verdicts",    ["then the", "liverpool manager", "a lot of", "jamie", "its absolutely", "former referee", "the referee has", "one hundred"]),
+  ("now the sum",          ["now the", "would the", "take thirty", "seventeen", "so play", "no report"]),
+  ("a win is",             ["a win", "a draw", "fair rule", "or free", "you be the", "follow for"]),
+],
 "HavertzArm": [
   ("one touch did",        ["one touch", "did it", "the answer", "and it could", "heres how"]),
   ("selhurst park",        ["selhurst", "crystal palace", "seventyone"]),

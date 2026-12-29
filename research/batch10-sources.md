@@ -376,3 +376,20 @@ Calendar slot: priority 2 (Premier League weekend VAR calls).
 - DISPUTED, shown: whether the ball touched the arm. BBC says replays showed it did; VAR nothing conclusive; pundits split.
 - NOT used: ESPN's "controlled it with his knee"; Dowman simulation booking; Arsenal's next fixture (sources conflict). Position of the control not reported: illustrative. No view taken on the officials.
 - STALE RISK: "after 17 games" table is dated by round 18 (from 29 Dec); the KMI panel or Pro Ref may rule on the call.
+
+## GomezMinute (tactic board #44, football-box pitch + new 'clock' overlay), Premier League round 17: Hull City 1-1 Liverpool, MKM Stadium, Sat 26 Dec 2026 — built 29 Dec 2026 (scheduled run)
+Calendar slot: priority 2 (Premier League weekend decisions).
+- CROSS-VERIFIED:
+  - Mac Allister 45+1', Egan 60' from Sorba Thomas's cross at the back post, 1-1, Gomez off at the time: Sky https://www.skysports.com/football/hull-city-vs-liverpool/8435814897537915232 ; 101 Great Goals https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury/ ; Standard via AOL https://www.aol.co.uk/articles/100-per-cent-liverpool-double-105752000.html ; GiveMeSport https://www.givemesport.com/liverpool-hull-city-ex-pl-referee-verdict-joe-gomez-off-pitch/
+  - Referee Darren England stopped play, gave no foul, ordered Gomez off for a minute, no treatment: Sky news https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win ; Standard ; BBC copy https://www.ghanamma.com/2026/12/27/referee-made-lot-of-mistakes-in-a-row-liverpool-angry-at-hull-goal/
+  - Law 5, "may only re-enter one minute after play has restarted": IFAB https://www.theifab.com/laws/latest/the-referee/ ; FA https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-5---the-referee ; "whether or not" assessed: Premier League/Pro Ref handbook 2026/27
+  - Card for the opponent is the exception that could have applied: IFAB; Graham Scott (The Athletic) via Standard and GiveMeSport. (Law 5 has other exceptions, e.g. goalkeepers and team-mate collisions; not relevant here.)
+  - 30 seconds in the Premier League last season: BBC copy ; GOAL via Yahoo https://sports.yahoo.com/soccer/articles/absolute-nonsense-jamie-carragher-slams-094623962.html
+  - Quotes: Iraola "a lot of mistakes in a row" (Sky, BBC); Carragher "absolutely ridiculous" (GOAL, GiveMeSport); Gallagher "The referee has followed the protocol 100%" (Brit Brief https://britbrief.co.uk/sports/football/joe-gomez-told-to-get-up-after-hull-goal-leaves-liverpool-down-to-10.html ; K24). Darren Cann (BBC) also "100% correct".
+  - Gomez "I got kicked but I didn't ask for treatment": BBC copy, Brit Brief.
+- ONE REPORT (Sky; SportsJOE credits Sky): the goal came 47 seconds after Gomez was told to leave. Labelled as Sky's count, spoken and on screen.
+- DISPUTED, shown: who caught Gomez. Matt Crooks (BBC, Standard, GiveMeSport, Sky's match page) or Ilyas Ansah (Sky's news report, Carragher, 101 Great Goals). Dashed "?" dot.
+- OUR SUM, labelled: 47 - 30 = 17. Under the old 30 seconds Gomez could only have been back in time if play restarted within 17 seconds of him being told to go. No report found gives the restart time, so the video does not say the old rule would have saved Liverpool.
+- NOT used: volley or header (sources conflict); how play restarted (Yahoo's live blog says a Hull corner, others silent); the assistant referee's apology (Iraola's account only); league positions; the Van de Ven precedent (not checked in full). Positions illustrative. No view taken on the officials.
+- STALE RISK: low. Would need a second look only if the league or IFAB changes the rule or Pro Ref rules on the stoppage. Checked 29 Dec: no such report; Liverpool not pursuing it.
+- ALSO CONSIDERED: Fulham 0-4 Brighton, 1st minute, Tete's shirt pull on De Cuyper, VAR "I see a fleeting hold", no penalty (Gallagher and Hackett: penalty). Good reserve topic: the KMI panel's round 17 verdicts are still to come.
