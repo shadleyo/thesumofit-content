@@ -1177,10 +1177,12 @@
     "sources": "Sky, Standard, GiveMeSport, 101 Great Goals, BBC copy: goals, stoppage, no foul (cross-verified). IFAB, FA: Law 5. 47 seconds: Sky only, labelled. Who caught Gomez (Crooks or Ansah): disputed, shown. 47 - 30 = 17 is our sum; restart time not reported, said so.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #44 (board.tsx, football-box pitch, clock overlay)",
-    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "status": "published on YouTube 2026-12-29 via vidIQ; TikTok NOT posted (vidIQ free-plan TikTok limit reached), retry pending; playlist add pending (Windsor quota used up)",
     "built": "2026-12-29",
     "vidiq_post_id": "40a8908c-38e8-4b25-8fce-4976a30a3a9b",
     "vidiq_revision": "6b07f46a-a55d7daf",
-    "published_via": "vidiq (pending approval)"
+    "published_via": "vidiq",
+    "youtube": "BWvMG3ekCv8",
+    "youtube_published": "2026-12-29"
   }
 }
