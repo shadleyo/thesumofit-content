@@ -408,4 +408,4 @@ Calendar slot: priority 2 (Premier League weekly decisions).
 - CONFLICT, shown: minute of the elbow, 35' (SPORTbible, Express Gazette) or 38' (Yahoo live blog). Hence "more than fifty minutes with ten men".
 - OUR SUM, labelled: volley goes in, nothing else changes: City 1-0, 37 points, Arsenal's lead 3 to 1.
 - NOT used: who ripped Haaland's shirt (sources conflict: Branthwaite or Tarkowski); the armband; Haaland's 14 touches; fan posts. The Mail article itself was not read in full. Positions illustrative. No view taken on the officials.
-- STALE RISK: the points gap changes once Arsenal play at Fulham (30 Dec, 20:30). Video says "Arsenal's lead drops from three to one", description dates it. An FA charge or KMI panel ruling would need a second look.
+- STALE RISK: the points gap changes once Arsenal play at Fulham (30 Dec, 19:30 GMT per the round 17 log; Complete Sports lists 20:30, time zone not given). Video says "Arsenal's lead drops from three to one", description dates it. An FA charge or KMI panel ruling would need a second look.
