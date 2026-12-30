@@ -62,6 +62,7 @@ import {secondYellows} from './videos/secondYellows';
 import {henryNoBall} from './videos/henryNoBall';
 import {havertzArm} from './videos/havertzArm';
 import {gomezMinute} from './videos/gomezMinute';
+import {haalandElbow} from './videos/haalandElbow';
 import {getafePenalty} from './videos/getafePenalty';
 import {dorguPenalty} from './videos/dorguPenalty';
 import {foucheRed} from './videos/foucheRed';
@@ -110,7 +111,7 @@ export const Root: React.FC = () => (
       <Composition key={'S' + r.id} id={'Sum-' + r.id} component={SumVideo} defaultProps={{recipe: {...r, series: SERIES[r.id]}}}
         durationInFrames={sumDuration(r)} fps={30} width={1080} height={1920} />
     ))}
-    {[penaltyTry, arendseOffside, knockOnCall, wieseRed, bogleTel, moodieTouch, boksBackline, verstappenRussell, lakaiSteal, vegasMax, yoroRed, psvPenalty, gyokeresHandball, dorguKeeper, opendaPenalty, colesYellow, arendseHipDrop, dupontTears, gyokeresTuckedIn, bellinghamSim, tarkowskiRed, brokenLine, wirtzTouchline, gyokeresAdmitted, chelseaDenied, norrisPenalty, suarezScreen, humeByline, martinezPenalty, palmerColwill, adamsPenalties, ryanPunch, souleDerby, cityDeduction, gyokeresAudio, joshuaFuryCards, chelseaVerdict, udogiePenalty, maguirePenalty, alyssonRed, getafePenalty, dorguPenalty, foucheRed, secondYellows, henryNoBall, havertzArm, gomezMinute].map((b) => (
+    {[penaltyTry, arendseOffside, knockOnCall, wieseRed, bogleTel, moodieTouch, boksBackline, verstappenRussell, lakaiSteal, vegasMax, yoroRed, psvPenalty, gyokeresHandball, dorguKeeper, opendaPenalty, colesYellow, arendseHipDrop, dupontTears, gyokeresTuckedIn, bellinghamSim, tarkowskiRed, brokenLine, wirtzTouchline, gyokeresAdmitted, chelseaDenied, norrisPenalty, suarezScreen, humeByline, martinezPenalty, palmerColwill, adamsPenalties, ryanPunch, souleDerby, cityDeduction, gyokeresAudio, joshuaFuryCards, chelseaVerdict, udogiePenalty, maguirePenalty, alyssonRed, getafePenalty, dorguPenalty, foucheRed, secondYellows, henryNoBall, havertzArm, gomezMinute, haalandElbow].map((b) => (
       <Composition key={'B' + b.id} id={'Sum-' + b.id} component={BoardVideo} defaultProps={{recipe: b}} durationInFrames={boardDuration(b)} fps={30} width={1080} height={1920} />
     ))}
     <Composition id="Wide-Ep1" component={WideVideo} defaultProps={{recipe: ep1}} durationInFrames={wideDuration(ep1)} fps={30} width={1920} height={1080} />

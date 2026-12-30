@@ -6,6 +6,16 @@ FPS = 30
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 PLAN = {
+"HaalandElbow": [
+  ("one elbow no",         ["one elbow", "no card", "then the man", "heres how"]),
+  ("everton against",      ["everton", "nilnil", "late in"]),
+  ("a loose ball",         ["a loose", "erling", "haaland is", "he falls", "his elbow", "tarkowski goes", "referee chris", "no card", "var doesnt"]),
+  ("tarkowski quoted",     ["tarkowski quoted", "id have", "five weeks", "he was sent", "it cost"]),
+  ("what the law",         ["what the", "careless", "reckless", "endanger", "and if", "a deliberate", "unless the"]),
+  ("then the verdicts",    ["then the", "manchester citys", "an accidental", "onefootball", "lucky not", "but probably", "football insider", "one of three"]),
+  ("now the sum",          ["now the", "four minutes", "haaland volleys", "tarkowski heads", "if that", "city win", "thats two", "arsenals lead", "but send", "he isnt", "city play"]),
+  ("no card yellow",       ["no card", "yellow", "or red", "you be the", "follow for"]),
+],
 "GomezMinute": [
   ("one minute off",       ["one minute", "fortyseven", "and he says", "heres how"]),
   ("boxing day hull",      ["boxing", "liverpool lead", "almost an"]),

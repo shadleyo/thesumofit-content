@@ -48,6 +48,7 @@ export type BoardRecipe = {
   // football-box: the goal end (goal line at y=0, goal centred at x=16.9, six-yard box, 16.5 m penalty-area edge, spot, D);
   // football-touchline: plain stripes with only the touchline on the right (x = 31), for ball-in/out-of-play calls;
   // track: an F1 straight (carbon/cyan HUD palette instead of the grass pitches). No ball is drawn for 'track'.
+  pitchSwitch?: {at: number; pitch: 'football' | 'football-box'};  // change the football markings from this frame (keep dots and ball faded out across it)
   trackLabel?: string;  // overlay label on the track surface, e.g. 'TURN 14'. Default 'TRACK LIMIT'.
   theme?: 'pitch' | 'black';  // default 'pitch'; 'black' = premium dark scheme for All Blacks videos
   roundBall?: boolean;  // force a football on boards without football markings (e.g. 'plain')
@@ -296,6 +297,7 @@ export const boardDuration = (r: BoardRecipe) => r.dur;
 export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
   useFonts();
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
+  const pitch = r.pitchSwitch && f >= r.pitchSwitch.at ? r.pitchSwitch.pitch : r.pitch;
   const isTrack = r.pitch === 'track';
   const P: Theme = isTrack ? TRACK : THEMES[r.theme ?? 'pitch'];
   const sp = (a: number) => spring({frame: f - a, fps, config: {damping: 200, mass: 0.8}});
@@ -304,7 +306,7 @@ export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
   return (
     <AbsoluteFill style={{background: P.bg}}>
       {r.audio && <Audio src={staticFile(r.audio)} />}
-      {isTrack ? <TrackSurface label={r.trackLabel} /> : r.pitch === 'football' ? <FootballPitch P={P} /> : r.pitch === 'football-box' ? <FootballBox P={P} /> : r.pitch === 'football-touchline' ? <FootballTouchline P={P} /> : r.pitch === 'plain' ? <PlainPitch P={P} /> : r.pitch === 'cricket' ? <CricketPitch P={P} /> : <Pitch P={P} />}
+      {isTrack ? <TrackSurface label={r.trackLabel} /> : pitch === 'football' ? <FootballPitch P={P} /> : pitch === 'football-box' ? <FootballBox P={P} /> : pitch === 'football-touchline' ? <FootballTouchline P={P} /> : pitch === 'plain' ? <PlainPitch P={P} /> : pitch === 'cricket' ? <CricketPitch P={P} /> : <Pitch P={P} />}
       {isTrack && <HUDCorners />}
       {P.glow && <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 60% at 50% 48%, rgba(255,255,255,0.045) 0%, transparent 55%, rgba(0,0,0,0.7) 100%)'}} />}
       {P.glow && <AbsoluteFill style={{background: 'linear-gradient(180deg, #030303 0px, rgba(3,3,3,0.92) 420px, transparent 560px)'}} />}
