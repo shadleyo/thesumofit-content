@@ -1184,5 +1184,34 @@
     "published_via": "vidiq",
     "youtube": "BWvMG3ekCv8",
     "youtube_published": "2026-12-29"
+  },
+  "HaalandElbow": {
+    "title": "Haaland's elbow, no card. Then Tarkowski headed his shot off the line. What did it cost City?",
+    "tiktok_caption": "Haaland's elbow, Tarkowski's face, no card. Then Tarkowski headed Haaland's shot off the line. No card, yellow, or red? #premierleague #mancity #everton #haaland #thesumofit",
+    "tags": [
+      "Erling Haaland elbow",
+      "James Tarkowski",
+      "Haaland Tarkowski",
+      "Everton vs Man City",
+      "Everton 0-0 Man City",
+      "Chris Kavanagh",
+      "VAR controversy",
+      "Haaland red card",
+      "violent conduct law",
+      "Law 12",
+      "Premier League title race",
+      "Arsenal lead",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "SPORTbible, GOAL, Express Gazette, Yahoo live blog, Guardian: elbow, treatment, no card, no VAR intervention (cross-verified). Man City, Guardian, Flashscore, Complete Sports: off the line, 49'. FA Law 12: law. Tarkowski quote: Daily Mail only, labelled. Minute of the elbow 35' or 38': conflict shown. Points sum is ours, labelled.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #45 (board.tsx, football then football-box via pitchSwitch)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2026-12-30",
+    "stale_after": "2026-12-30 20:30 GMT (Arsenal play at Fulham; the points gap is as it stood after Tuesday's game). Recheck also for an FA charge or KMI ruling.",
+    "vidiq_post_id": "f469714c-cb13-4030-9f3d-25f918f8d0df",
+    "vidiq_revision": "751ed1b3-a29a0a8d",
+    "published_via": "vidiq (pending approval)"
   }
 }
