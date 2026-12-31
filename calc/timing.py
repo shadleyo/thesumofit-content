@@ -1090,6 +1090,16 @@ PLAN = {
    ("eight years on",       ["four players have", "one captain is", "still denying it"]),
    ("same scandal",         ["same scandal", "follow for the next"]),
  ],
+ "MingsMcAtee": [
+   ("two tackles",          ["two tackles", "same referee", "one red card", "one yellow", "villa lost both"]),
+   ("aston villa against",  ["aston villa", "villa lead", "forty minutes"]),
+   ("tyrone mings",         ["tyrone mings", "and catches him", "referee andy", "var sends him", "var says shin", "madley says ankle", "both say serious", "its a red"]),
+   ("now go back",          ["now go back", "villa against", "oneone", "andy madley again", "james mcatee", "yellow card", "this time", "maatsen cant", "and villa have"]),
+   ("what the law",         ["what the law", "reckless", "excessive force", "red then"]),
+   ("then the verdicts",    ["then the verdicts", "villa manager", "why is one", "jamie carragher", "it is a red", "keith hackett", "yellow was correct", "and the leagues", "its list", "this tackle"]),
+   ("now the sum",          ["now the sum", "villa with eleven", "scored three", "villa with ten", "scored none", "as it stood", "they got zero"]),
+   ("two reds",             ["two reds", "two yellows", "or was he", "you be the referee", "follow for"]),
+ ],
  "StoreCard": [
    ("a thousand",         ["a thousand", "if you only", "how long"]),
    ("meet sam",           ["sam pays the", "alex pays a", ("+", 265)]),
