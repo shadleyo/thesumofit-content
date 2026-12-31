@@ -1236,11 +1236,15 @@
     "sources": "Sky, GOAL, Yahoo, Empire of the Kop, Sports Mole, Opta Analyst: both matches and cards (cross-verified). KMI Panel Round 4 PDF (primary). FA Law 12. Carragher, Hackett: one outlet each. Shin or ankle: conflict shown. The 11 v 10 sum is ours, labelled.",
     "playlist": "Sport, by the numbers",
     "format": "tactic board #46 (board.tsx, football pitch)",
-    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "status": "published on YouTube 2026-12-31 via vidIQ; TikTok delivered to the app's drafts only (deliveredAsDraft), Shadley to finish it in the app with the caption. Never re-publish.",
     "built": "2026-12-31",
     "stale_after": "No fixed date. Recheck for a Villa appeal against Mings' red card, or the KMI panel's round 18 verdicts.",
     "vidiq_post_id": "9f07b206-fb41-4d6b-b866-c2f4d4616135",
     "vidiq_revision": "8e05ad86-d7522dbe",
-    "published_via": "vidiq (pending approval)"
+    "published_via": "vidiq",
+    "youtube": "KSv1GDOobIE",
+    "youtube_published": "2026-12-31",
+    "tiktok_published": null,
+    "tiktok_url": null
   }
 }
