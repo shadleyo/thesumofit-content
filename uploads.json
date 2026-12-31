@@ -1213,5 +1213,34 @@
     "vidiq_post_id": "f469714c-cb13-4030-9f3d-25f918f8d0df",
     "vidiq_revision": "751ed1b3-a29a0a8d",
     "published_via": "vidiq (pending approval)"
+  },
+  "MingsMcAtee": {
+    "title": "One red, one yellow, same referee: why Emery is asking about Mings and McAtee",
+    "tiktok_caption": "Two tackles, same referee. One red, one yellow. Villa lost both games. Two reds, two yellows, or right both times? #premierleague #astonvilla #liverpool #var #thesumofit",
+    "tags": [
+      "Tyrone Mings red card",
+      "James McAtee",
+      "Ian Maatsen",
+      "Alexis Mac Allister",
+      "Unai Emery",
+      "Andy Madley",
+      "Aston Villa vs Liverpool",
+      "Aston Villa 2-5 Liverpool",
+      "Aston Villa Nottingham Forest",
+      "VAR controversy",
+      "serious foul play",
+      "KMI panel",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "Sky, GOAL, Yahoo, Empire of the Kop, Sports Mole, Opta Analyst: both matches and cards (cross-verified). KMI Panel Round 4 PDF (primary). FA Law 12. Carragher, Hackett: one outlet each. Shin or ankle: conflict shown. The 11 v 10 sum is ours, labelled.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #46 (board.tsx, football pitch)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2026-12-31",
+    "stale_after": "No fixed date. Recheck for a Villa appeal against Mings' red card, or the KMI panel's round 18 verdicts.",
+    "vidiq_post_id": "9f07b206-fb41-4d6b-b866-c2f4d4616135",
+    "vidiq_revision": "8e05ad86-d7522dbe",
+    "published_via": "vidiq (pending approval)"
   }
 }
