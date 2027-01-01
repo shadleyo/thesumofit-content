@@ -53,6 +53,7 @@ export type BoardRecipe = {
   theme?: 'pitch' | 'black';  // default 'pitch'; 'black' = premium dark scheme for All Blacks videos
   roundBall?: boolean;  // force a football on boards without football markings (e.g. 'plain')
   ballUntil?: number;  // fade the ball out by this frame
+  ball2?: KF[];  // a second ball on the pitch (appears at its first keyframe, fades with ballUntil)
   ctaFrom?: number;  // frame the subscribe end card appears (default: 5 s before the end); -1 hides it
 };
 
@@ -348,6 +349,7 @@ export const BoardVideo: React.FC<{recipe: BoardRecipe}> = ({recipe: r}) => {
       })}
       {/* ball (F1 track has no ball) */}
       {!isTrack && <div style={{position: 'absolute', left: X(bx) - 15, top: Y(by) - ((r.roundBall ?? (r.pitch === 'cricket' || r.pitch?.startsWith('football'))) ? 15 : 11), width: 30, height: (r.roundBall ?? (r.pitch === 'cricket' || r.pitch?.startsWith('football'))) ? 30 : 22, borderRadius: '50%', background: r.pitch === 'cricket' ? '#B3122A' : '#fff', border: `3px solid ${r.pitch === 'cricket' ? '#fff' : P.ink}`, opacity: sp(r.ball[0][0] - 6) * (r.ballUntil ? interpolate(f, [r.ballUntil - 12, r.ballUntil], [1, 0], clamp) : 1), boxShadow: '0 3px 8px rgba(0,0,0,0.4)'}} />}
+      {r.ball2 && !isTrack && <div style={{position: 'absolute', left: X(at(r.ball2, f)[0]) - 15, top: Y(at(r.ball2, f)[1]) - ((r.roundBall ?? (r.pitch === 'cricket' || r.pitch?.startsWith('football'))) ? 15 : 11), width: 30, height: (r.roundBall ?? (r.pitch === 'cricket' || r.pitch?.startsWith('football'))) ? 30 : 22, borderRadius: '50%', background: r.pitch === 'cricket' ? '#B3122A' : '#fff', border: `3px solid ${r.pitch === 'cricket' ? '#fff' : P.ink}`, opacity: sp(r.ball2[0][0] - 6) * (r.ballUntil ? interpolate(f, [r.ballUntil - 12, r.ballUntil], [1, 0], clamp) : 1), boxShadow: '0 3px 8px rgba(0,0,0,0.4)'}} />}
       {/* labels, cards, bursts above the players */}
       {r.overlays.map((o, i) => {
         const v = vis(f, o.from, o.to); if (v <= 0) return null;
