@@ -1246,5 +1246,34 @@
     "youtube_published": "2026-12-31",
     "tiktok_published": null,
     "tiktok_url": null
+  },
+  "BurnTwoBalls": {
+    "title": "Red card, no free kick, two balls on the pitch: what Dan Burn's tackle really cost",
+    "tiktok_caption": "Two balls on the pitch. One red card. No free kick. Dan Burn misses three games instead of one. Right call, or should two balls have saved him? #premierleague #newcastle #nffc #var #thesumofit",
+    "tags": [
+      "Dan Burn red card",
+      "Ryan Yates",
+      "Newcastle vs Nottingham Forest",
+      "Newcastle 2-2 Nottingham Forest",
+      "two balls on the pitch",
+      "Simon Hooper",
+      "Matthias Jaissle",
+      "Dermot Gallagher",
+      "VAR controversy",
+      "serious foul play",
+      "Law 12",
+      "Newcastle United",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "ESPN, Newcastle United, The Mag, nufcblog, Brit Brief: two throws, two balls (cross-verified). ESPN, Sky, Brit Brief: yellow to red. Telegraph, True Faith: throw-in restart. The Mag, Read Newcastle: four prior yellows. FA Law 12. Gallagher: via The Mag only. Conflicts shown: whose throw; whether play had stopped. 0/1/3 games sum is ours, labelled.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #47 (board.tsx, football pitch, ball2)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2027-01-01",
+    "stale_after": "No fixed date. Recheck for a Newcastle appeal against Burn's red card; best posted before Chelsea v Newcastle on 2027-01-03.",
+    "vidiq_post_id": "a8580c73-f583-4c0a-888f-565707724cdc",
+    "vidiq_revision": "4466d023-7a283d07",
+    "published_via": "vidiq (pending approval)"
   }
 }
