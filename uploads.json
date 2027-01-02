@@ -1275,5 +1275,34 @@
     "vidiq_post_id": "a8580c73-f583-4c0a-888f-565707724cdc",
     "vidiq_revision": "4466d023-7a283d07",
     "published_via": "vidiq (pending approval)"
+  },
+  "MaguireTwice": {
+    "title": "Maguire won two penalties in 10 days. The panel says one was wrong, 5-0. What did they change?",
+    "tiktok_caption": "Two penalties in ten days for Maguire. The league's panel says the first was wrong, 5-0. Points changed? Zero. Two penalties, one, or none? #premierleague #manutd #arsenal #var #thesumofit",
+    "tags": [
+      "Harry Maguire penalty",
+      "Maguire Sunderland",
+      "Maguire Arsenal",
+      "Man Utd vs Sunderland",
+      "Arsenal 3-2 Manchester United",
+      "KMI panel",
+      "Reinildo",
+      "Gabriel",
+      "Stuart Attwell",
+      "Jarred Gillett",
+      "Keith Hackett",
+      "VAR controversy",
+      "The Sum of It",
+      "Sport by the numbers"
+    ],
+    "sources": "KMI Panel Round 16 PDF (primary): 5-0 wrong, 4-1 VAR right. Sky, NBC, CaughtOffside, ESPN: Sunderland penalty, save, score (cross-verified). Laws of the Game glossary: holding. Hackett: Football Insider only, labelled. Whether either was a foul: disputed, shown. Zero points sum is ours, labelled.",
+    "playlist": "Sport, by the numbers",
+    "format": "tactic board #48 (board.tsx, football-box pitch, two scenes)",
+    "status": "drafted in vidIQ, awaiting Shadley's yes",
+    "built": "2027-01-02",
+    "stale_after": "When the KMI panel publishes its round 18 verdicts (round 17 expected about 2027-01-06, round 18 later). The video says there is no verdict yet on the second penalty.",
+    "vidiq_post_id": "85664d1c-3647-4da4-9cd4-c8a6af49d46b",
+    "vidiq_revision": "c48b6924-dc976b04",
+    "published_via": "vidiq (pending approval)"
   }
 }
